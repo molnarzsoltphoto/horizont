@@ -1,6 +1,339 @@
 {
-  "updated": "2026-11-30T04:08:15.910587+00:00",
+  "updated": "2026-11-30T16:05:59.990012+00:00",
   "articles": [
+    {
+      "category": "Jégkorong",
+      "title": "A lutriban veszítettek a Macik",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mNDhHMllrd1RrQmZsaGZlVkhaM3NRNHJwS0xLZTY1anlMeFZMLU5nWmV5aW9uX21VOUxrZ2ZjZm1Bam1Ec3ZmSGIwVFhkM3lCRGpiWElHVUtyNGFfTHNaRTlMSlZzVUxlT0xMY2x0OA?oc=5",
+      "source": "| minap.hu",
+      "published": "2026-11-30T15:54:09+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Alto delays announcing Ottawa-Montreal high-speed rail route until January",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWQ5aTRJb0lUdUFtRWUtcHkwdG1QOHJrOEtaU3hYazBidjhOa25KdkRyRnBwbnpoTmFqVWVEOWhFQVF0Q0NhSXNDNE1ZZWFlUWdHZHRWWDBaandfSGFCaktQU1BOV0VYUVZCaXlyX2tyN2U5cDA3ZDlRMW9SemRMbUIxa1pQOVI2OFdQQzh2Q2E?oc=5",
+      "source": "CBC",
+      "published": "2026-11-30T15:35:53+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Találkozót kér a VMSZ elnöke Magyar Pétertől, miután a kormány jelentősen csökkenti a Fidesz vajdasági szócsövének támogatását",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaG5rcjJNN1ZLOW5xbUtnbGpqaWhvV2R6dmJPODZDSkwyWFc5d3lEUWh5RHJjT3JwZXpLeTZXVE1CcmVpNG9kUUlpQ2JNY2pTankxSUlFUEVFQU1ncnkwdWhLRFhwZzZ5RGxjSnRiWW1yRS03RUsxU3czQ0lHNi1KUXl1emgyQk8ybHE2OEFzeWZmZ1B6WXlTTExhc0NyLUJwNWQ2MQ?oc=5",
+      "source": "| hvg.hu",
+      "published": "2026-11-30T15:18:11+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Hamarosan újra megnyitják a forgalmat a két hónapja lezárt autópálya-szakaszon",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaXVBbUpIM3pyQmNmbnNwU3MxS1ZJLUVTRWUzMnpoODRQdEVlN0ctckhfeXM4S1NCQ1NMdDNneTZsdjZIazE1ZnJQbDMxSTR4STdiVHdXVVhMOHhJcGFpN0lEcU5RcWVvVENNc3dEdGlNQk1oV2ZGZWFObU5JSEszckdCa05fR3RYX2pEa2hpc0w4THQ5WXI1TjRzeGFYQ1VPNGh5NzhsV1V2a28yRHc?oc=5",
+      "source": "Székelyhon",
+      "published": "2026-11-30T14:40:20+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Lenny Mendonca, former Newsom adviser and high-speed rail chair, dies at 65",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHpLZVc5ZVhNXzBTQldfbGFkbWRxbzVMa0ZrY2h4Y3QxV2E0X0Zka1BFTmZ6a0FpUnRMbzV6NjBqa1Y3dTNSU19hb2Ytc1VDQ1lIZ1RmMTlUQzZWbWNtSk9CaDg0cjQxM3E4UkR6UExTTE9qYmpKN0N3Y2t4Qkl0dkctREdPU0o1QUg5MGZQWG52Zjg?oc=5",
+      "source": "San Francisco Chronicle",
+      "published": "2026-11-30T14:22:29+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Vitézy Dávid: Idén közel 150 alkalommal támadtak a MÁV munkatársaira, több száz új testkamerát kapnak a jegyellenőrök",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FZElwYmptYXhLUDByY3djZ05ldnBRVTM1Y25saThkSzRZdVA1WGVrUXFQNTM3amZFWXNCZUcwNHRjTFJCSUV5OHZxbF81bjZPZHNSNVFOUVFYODMtTWh3WjZDclBpQl9hdmxCRHR2N3ZHOURmajBUV1RR?oc=5",
+      "source": "| hvg.hu",
+      "published": "2026-11-30T13:57:23+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Négyszáznál is több új testkamerát kapnak a MÁV kalauzai",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYm5FMHlldnhVSXJVUU1tWkMtVlRYLU9NaVVWU0w4V3BxdWVjR1hNbkN0ckNLdkZubWl2SllEM1pIcFJHVUlrS2p1a1VINVBsYURrVGI1UVlhc3V3MjltLTRVbllxMklsb0RwUElyM0luOHVsRGYzQ2R2d2lKSUtSTnJjMkZ0OHF6?oc=5",
+      "source": "Telex",
+      "published": "2026-11-30T13:41:39+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: jön a vagyonadó Magyarországon, Magyar Péter érzelmes beszédet mondott a parlamentben",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTlBvMEtaT3pyN0k0RHQzSVVhOS1GbDV4TlpZUk8xTVdCWG9MWUFUaTdmSE4wdXU0NEFfeWVfaTlVa25pZFpOaHRWUVVJY21jNTVlSGpFZmUtTEdWajZ6VG1VeTdtVVVtdE50TDBlbE5DWGdUV3NyUFR0ZUJQLWxnYzRpV09JVGtVMHBxNV9pU3poWFdESmliQnJ0MVFVa1N4Nk9jM1d2SmdJVWxMbXhNekt6WFpyN3R2WWNaaldlbzREdmpXQXNQN1RxU1o1aXl6NXVZbnlFVTg5bk82U0R4cjJ30gHnAUFVX3lxTE9qVkNEampjb2ZVejR5M1dKeEl0VDV0MVF6YlJrcUpjUjdLVTZJcVk5R0ZnOXJ1SDkxbk5FeGRIODRWdGpxLVBGUkJVNVY2TzY5UVFCSF9oNFpLcEdMLTJVQjAzYnB3cUNicGdPc0Uyei1aajJTUENfUXNvZnk5Rlg4VUEwOENrRTFCSldzbWlmdERpYlhoclMwWWNSQ29tSTNhQkF3VUtyUGpfcGRfRGpKSTFMWFpDemxia0gyYld6TThmZkY3NjUwaTF5S0EtamUxNUhXZXBfMWRJNXFjV2gzLTluMHFaRQ?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-11-30T13:06:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Winner for Portugal high speed rail PPP",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjdnRm1WRTMxb2xZNDJnVWx0XzZETmJhWUNwUjR2VndoZnpzSnpNVWEyV1luNmU3QzZMcTQxXy1lUmx6OEZrbTVvbzg2N2FZTWpKb1RKanctYkdEVUpsRWNVcTBDRGZJOHpRWFdMUGJnVGtKTDFOeUwtei1fQ0NuaF9IVENacjRKLUp0dUJPUW43Zw?oc=5",
+      "source": "Partnerships Bulletin",
+      "published": "2026-11-30T12:34:05+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Újra begyorsulhat a drágulás Magyarországon, és ez az euró miatt is rossz hír",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdm1ETllHa3lBdkxyem4zMkczOTFTLVRsejNIRFhCdmtwczdpaG0ydXZFVGxtcGM2dE84dzhMZjlBTG9OV0hIZmRsSXhvWEEtT01aZ3prejNYc2VTbjlNcktuajFIQkE3LThiQjNldEhKMXBtZGNyaDJ2S2JjNTM0TzlQNkh6elBXM1ZvQ2VxeXBWNE5LdEVuT1hEX0M0SWUxYjA5XzVZRndOOUUxbzk3R05tb2UxTS1BbWhLR0NVT3o2ODBxdUgwbFRn0gHKAUFVX3lxTE92bUROWUdreUF2THJ6bjMyRzM5MVMtVGx6M0hEWEJ2a3BzN2lobTJ1dkVUbG1wYzZ0Tzh3OExmOUFMb05XSEhmZGxJeG9YQS1PTVpnemt6M1hzZVNuOU1yS25qMUhCQTctOGJCM2V0SEoxcG1kY3JoMnZLYmM1MzRPOVA2SHp6UFczVm9DZXF5cFY0Tkt0RW5PWERfQzRJZTFiMDlfNVlGd045RTFvOTdHTm1vZTFNLUFtaEtHQ1VPejY4MHF1SDBsVGc?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-11-30T12:34:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Gyorsuló magyar gazdaság vár ránk",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS0djay1iRGFvZ1RUbXNrdjg1SlZuWGJsdWVmUmFrejhJUEh5Y19YVjVOYnlpSlZMdTg3MmNrMWVMNDRNdEN5WVNwYmlCbjdOT0lfdGNycXRSOEtHYktydzlGODVhUUluRWpfNTdSd3pNQUJRRURIZ1BoQjUtSVBWQ2ZKazM?oc=5",
+      "source": "Piac&Profit",
+      "published": "2026-11-30T12:04:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "New ICE high-speed rail line: Southern Hesse demands better noise protection",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFp5dmdzQmJ0N3kteHBnX3h1TVdLckk0aUl2UjZnVVlJa1hEYUlVVGNwUHpBS2dVZkZKeEVaaVdaaDF1S29iSHFxX1lMUjB2SjRGQ1lnX3gxUDYya25LVjJKYXBJSzU1WXB4MXU3VGdaTnJfamY5QkRkSEhqVWxSMTRQcFRGeFVadEFF?oc=5",
+      "source": "da.news",
+      "published": "2026-11-30T11:53:58+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "A lány kinyitotta az ajtót az induló vonaton, a központi parancs visszazárta – itt a MÁV előzetes vizsgálata a mezőkövesdi balesetről",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3hsZVVaQXVBR2lRRmsxaml3b2h3RGlZZVBDeDliTjlJWWNaS292QjJHOXpUWV9saXRKZl9YYkFETm50cV9acV9aUEV4a1pULTgyZWo5R2dYcHVaNlRKQlpPZlo3b25CMGxyZU9kUjhYSzZWMUpBbW1sVEdEeHZKLXd1NWU1RG9HZkYzRGxjUTZxQ05WR2trRm1SMUcydmF1bGNQNmhCVU1JR2tXU0twa0thcnZvUQ?oc=5",
+      "source": "Telex",
+      "published": "2026-11-30T11:34:13+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Nagy Ervin felajánlotta a lemondását, vajon elfogadja a kormány? – elemzés és parlamenti közvetítés élőben",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTlQVmY5WHRPa2IxRi1YUHhmbS0zRlQyMDZrQ18wc1dfUTRJMGhpRUJQUjZhUzRMc3JOaXktRmJhOEE1aG1YTFFaVHhoQTVBLW9qWkNCTG5DcXg1TkhqRW9NRjdmNjlSeXNybGFiT0p1UmdMTkt1VzQzMUx6UGdmalBwWHpIa1Z0amNLRmFtaw?oc=5",
+      "source": "Telex",
+      "published": "2026-11-30T11:34:13+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Kettébontja a kormány a Szociális és Gyermekvédelmi Főigazgatóságot",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRS1qcENCejdIcmVOOE90NTJwbDNmbWVIM09fSzY0cVJoQ21MMkNiQi1DSi1zd2g2aHUxc2VzSnhWNXVSY09kN2VmOTh3clNxZG9xUGVIVFpjTU5TNm9Cd3pjLVFRbzMwem5ReGo1dkRFU3FDcTdQRTY0a2dUV0dpR2htR29BMXgwVmtnMEQyeHg5OXZiY2JuSjlCWTA4cGZIWUdOU0pZb1NHYTRIVTlHLW96UnRkaHg1a3JhenhtaUJTOExqSno3YQ?oc=5",
+      "source": "Telex",
+      "published": "2026-11-30T11:24:58+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "East Japan Railway To Transfer Its \"E5\" Series Shinkansen Bullet Trains To A High-Speed Rail Project In Western India, Nikkei Reports",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZUF1OWZuLXdUVEwwelJWbFZLWDBLemdHVDBMaXZlZGJwaTdscWFNejh6M0s2M09FQ1lnb1U2cVA4QmFNTXh0NVlmYjVqd1FtTWxMay1MZllOV1Jvdi1lUmgyVkQxV1pxVlBOMS01dEZhRmlMRTA3SFJvSkJkOUJUejI5VmRrT0F4T1JnRk5kemxjOGtWU29YU1Z2LXZodERWVU15MWRILW5oUDZFbldqVHdaME9NZDBQS3lsUE5wUUlERkFjdmVOMFEyV3NnaXJpZnZpQ3VIRUhQZFFBeGxlSEhhc3hrUzlEOGlCUllzQlFXNVZwUTJYTGc0TGh3R0hZdjBhVjJMc0ZNLWdfRFZ2eTA0UTNCLVYxY1lTUlNIeGs5dlh3TEpv?oc=5",
+      "source": "TradingView",
+      "published": "2026-11-30T10:12:33+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Mezőkövesdi vonatbaleset: a MÁV szerint már mozgott a vonat, amikor a 18 éves lány megpróbált leszállni",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fM18zNWlBR1dUV2tySjVXVlpEX3FsQnMtcXl1OW9ZYnp0VjVoRmRoYm1ZRE5oRVBrUFRObXE0YkctbG1KT3BNX2p4NEhRcUpZUGRlWkpEU2lxc3c4bUhCWG5uVGlYUmlYYmZlQUx4NGRpdjQ?oc=5",
+      "source": "REFRESHER.hu",
+      "published": "2026-11-30T10:06:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Szakértő a friss KSH-adatról: baj lehet a negyedik negyedéves GDP-vel is",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHpESW9pX3cxdm1hVXRoWWV2UkZ0MnhYMHZva0luemwtUGtLSWRLMDVvOUtybWhCbGI1XzN2bGF4VG94Q2xnTkUydWJCU2NTSTBHb0pGbk1VemZwNVNfekhENkFnZGstQTBVOTcxbWR4emxoS2xLU1E1b3VpRjlPdWNOSnJxeHZWQXRZSngtczg2N3o3UWJTYkNmeWxRdjBxcGgzRDFnOHE?oc=5",
+      "source": "Mfor.hu",
+      "published": "2026-11-30T09:11:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Nyolcgólos hátrányból fordított a DEAC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Y2dDZktlNWFfSTdxcDNPS0lPcFVqdVUwaFZ1UFZ3UU5HbEtwOXFzUGVEZkd0YlItX1FabVd3dVdTVGVEdEJxUmFaTzBQdTFITVh3cUZNb0VDbTRSZVhzTW1yRGxfOExwNnJNQml2d3pkYlk?oc=5",
+      "source": "hajdupress.hu",
+      "published": "2026-11-30T09:06:52+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Meglepően alacsony infláció Franciaországban❗ Egyértelműen enyhül az inflációs nyomás, miközben a GDP csökken",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaFZaTW8zaTlqbmtrRzFhVkk4NXdmSjNGakx5bnpSd21qbE5obTNySkl1RmRiVFVpSGlTWF80ejVyZlNDRTNiRjB5dE0wYkpjNlRETlE4RldMMmtROXhwaUJVQ0lXZGlkN2RZT1pSd2V5Sll4ekI5dzRJY2w5eUlIcHNFYVNKN3BKdmNmYTRWUXFrdVkzUkRkeUtiN2hhX3kwZkNIYXV6elNQRWZVVXdYUlNLa04yWmd3c2oxVEk4RXVoNjJfZE5CeGgydzZSTjl1OVRDa0M1ekNoM3N0ZjdNMGdqTQ?oc=5",
+      "source": "XTB.com",
+      "published": "2026-11-30T08:57:27+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "A fogyasztói infláció alakulása az eurózónában (százalék, év/év)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1ROS3l5WFVBdjhZclVSR1RKTHc0QjdXVG9Cb0JUZGxGTGpYQWxsR2lZWF9LbzRSSWhvQ3AzR1Zwb2NTVk96RmZpSy0zeXVPYlZ2U2paSWRQOWwzM1dfVXhaTXNlcGV6UldJUE9aSWVSVUFwY2ZHU0hMWXJIZkdmTVFfY3kzRG4yZU5Qb3lCSTJhSG1nUlJadmtyb0FMakp4N3pnUUQ0Zk5jMlYxMUU5ME0tbw?oc=5",
+      "source": "Erste Market",
+      "published": "2026-11-30T08:53:43+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Új kétsávos felüljáró válthatja ki a ráckevei HÉV egyik legforgalmasabb közúti átjáróját",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRy1rSDFNVWlOd3Y0bVQycmFhVEl6VVpNQzJISVRxdmlkaDdnN2hzTjVkQjU0YkZ2TVY0TXNaXzdPZVNvbnBfRGczY1hKOHJMc1lsb0cyVjVQMnVENWRuUXU1cWgzcDE5aHR4am9BMlFoRVpUZ3N2R0V2a1NWZGZRbjE1ekFuaWs5bG9MU1dsR1VQLXR2b2ZEVW9tTTdiYlNRR1ZWbWdkazRRWUtwNzhDMGJoNmg0ZW5BbkE4a1l1S3h1Y2VGb1F1WUFkRDI1azJoZ2trdw?oc=5",
+      "source": "Magyar Építők",
+      "published": "2026-11-30T08:30:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Ezermilliárdos kérdés: miért költ ennyit a kormány a rezsicsökkentésre?",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ydm05WVpTLU0tLVI0Z0FkMEdXRGJRd0h4OEFHUWNrR29aRHg0Q3ZtNGJ1RjRoTnlzVlB1S2NzMk95anYzNUtKXzdVeTNsdUZfbjJ4V216ck5OeXpPcEZhSEZlU09tM2pjMkZFcHNWbUxsUDQtU2l4X0p3?oc=5",
+      "source": "Forbes Magyarország",
+      "published": "2026-11-30T08:07:22+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Göztepe vagy magyar–szlovén – sport a tévében",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFVjRGxMcWNZbkVnU0Rwc1MyVzBpRktRdlFPUEhzMFVCZG9sRUstN0dLVkNfQnVfemJJYzJxLW9OWk5TTUFfeUtBa0dSZng2QjhLSTNfSXZXbGVpZGRCbWtzRk54Sm8xNEZpaTlBYXd2MGo5QlZ0LTlOTXlaTUZWMExoNjNnQ3Rk?oc=5",
+      "source": "Infostart",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Nem műszaki hiba okozta a mezőkövesdi vonatbalesetet – megdöbbentő részleteket közölt a MÁV",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjF3WUFjdTZmdW5RWG5ySFNjMmRwTWJaeFNIemlVVjB0VEdQWUlFU0lraFBUbEN1ZWdGSXhCajJaQThleW90QVZxWjhpUklsT05wU1lqNjRnekJEbnliWGVuX1doX0RSbzZaQzlxXy1yS2lfUG5TX09PQ3dUTXJGWHB0dkZNVUtFUXlUdjd6SHpPaWotRmdHWUo2V0dKaGlQ?oc=5",
+      "source": "Economx.hu",
+      "published": "2026-11-30T07:53:43+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "MÁV: már a mozgó vonatról szállt le a mezőkövesdi tragédia áldozata",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXJSajZmZUYxM093NkVON1Ixc1V0MUpXanZOemFFTlNXT29hd095TjlMU2FNaUw4QmxoZlRUZGVZSmtPWnl1U19EYS10SnZTWjlNUlIwYWhORWJZTHZDNGlYWWVuR21ROHlzZmxraDJXNnBld0pEeDYtYV90d09wVTd4TDdESHFZblAwMjlvdw?oc=5",
+      "source": "Totalcar",
+      "published": "2026-11-30T07:50:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "A feltörekvő gazdaságok 2034-re a globális GDP több mint 50%-át tehetik ki.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1sUlNsb2M2LVRNN3UtdXVWVGlYU0FOT0lxRnVwTmRVRkhnS1I3dl9LMjBfZ014a3ZybWE0eWRodnZqcFFoNEZkMWV2Q3FFQkZnb1YwSHhwV3Z2R3FXOGV4TmpuMzFheXA1R3N4ZnREb21NRzExX3JXRHlBMTRxVTh1SkRRQXJpeDg3WjByTWZsc1BiRDd0SHdubw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-30T07:45:38+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Már a mozgó vonatról szállt volna le a lány a mezőkövesdi tragédiánál a MÁV előzetes vizsgálata szerint",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM19tX2h5ME5ldF94aE50U0kxWWFwWHpOWGd2N21hSEhXV2VnaGFZTjZWUGh4S3FKWUd2d1FSM1hMMm9tR3ZoLTF6N0licDdJZzBnZzVsWVd3S1dxRXZFZjBRd2FRT3d0LUduX1d2Q012c2txRkFHdHZSRGx6NmV5V2taRnRxVjIyM1FBU1ZLVkZoYktUTVV2Tm9lSUNxUFlZS1hUVnZlcG05bFR4NlNybnRoQ0diNlVPLUYzUWFUejR5dHVtQjJhUXMyWTNyM3VUMW1yMkh3?oc=5",
+      "source": "Dehir",
+      "published": "2026-11-30T07:40:43+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Campus life: Mezőkövesdi vonatbaleset: nem talált műszaki hibát a MÁV",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXVIT1lBeGtQU1RHbW5uZXlxZ2IxTHM4N3pGNTBYNVFXQVF5a3NnSE9oMThEcUJxQ3k1QzV1VUgzMm1IWWI4QVJmbU1mNWZhaXo1Sk5fYUtCWEh0Wmt6T1FWM0MySmwxRDRuSjRha2ZucDNZTk9pQkVIejhNLXlmVjJ5WHE?oc=5",
+      "source": "| eduline.hu",
+      "published": "2026-11-30T07:17:17+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Megjelent: csípős számok érkeztek a magyar gazdaság fontos területéről",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUkyTDNZdTVBR1lFSGg1Qm5CVGVDOVF1Y1BxUjEtMzk5VVE1dFRFZjZtSlpFSGxXdDJUUFFsVlJVUjZVYVF3ZVpHVnFXUkJfODlVLTBnMjdwbzVxYS04ZG5RNEYzdS1mSjl1SFlKQmxZSE01U1NQLWRzc3Z1NFNfaHc3SGpRdXFkb1hYUEZ1aXpjX0JuU0p4VHBSenVqTmJsUkQ4?oc=5",
+      "source": "mfor.hu",
+      "published": "2026-11-30T06:42:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Itt a mezőkövesdi vasúti baleset MÁV-os vizsgálatának eredménye: 1-3 másodpercen múlt a tragédia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlFxZEtqb2dfSGNxaDd3clFvSWN2VVFKR1ZENm9jdkhaSzB0QzFVOURXREVwNXE4QzFvSENtLUtoS3BJZGpPYlo5NTVVY2lyTl9lSENLbnd0WVNpT21JeHVkcG5tVFh2ZmkzUTJTQmhuNG1JR2JiRjhZazF6TzJiNkRYREhvaktiOFhQc0ZyeWxPZVhFbEk5dk1iOEgwNnQwVjdKUFUtcmxTelJyUy00QTRtRGI2ZjdiZG5RYkpuSkpMb3By?oc=5",
+      "source": "| hvg.hu",
+      "published": "2026-11-30T06:39:22+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Mezőkövesdi vonatbaleset: elismerte a MÁV, súlyos biztonsági kockázatot rejtenek a régi vonatok - egyetlen másodpercen múlt az áldozat élete",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQk9FbmV4SUV5Tjk3eUQ5NnpyZkNEcUtqeTdtcXFQQTRwXzlKRUlkXzkxZUlUeExMSk9CMHo4d1RGNVhLWndsdGlMU3dfWm94cXlGRHNLUWFnTUVrMU5paDJyMWZpVWtXaGlySTNFdi1pbmpfMmZfMFpiWVdURms3SklRaHVtY2hhaFd3aDFibFFkUzVfa2szWTEwREo4Q3FSdUl2U3pBRklYRkRyRHo5UTd4dXowZTNWaEJ3cVRBMlAyVkNLQlVXWUQ2V1V5d2NldEU2QThtZnRDb2VQaVQtZWdRdWN6Mk91cTNGRzFDNW4weXdKZWlfeFl2aEh1bkRIVmdiVWdpazdfSVNTbHcxbWtqV0lWUQ?oc=5",
+      "source": "Pénzcentrum",
+      "published": "2026-11-30T06:39:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "MÁV a mezőkövesdi tragédiáról: az eddigi vizsgálatok nem tártak fel műszaki meghibásodást az érintett vonaton",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGdKVHJ3cVNoT3dPMmlqVlFrajljV1lWaXA5OWRuLXRidUoxVFVpTUJncDJiMm1HRTFpMXB1NWZSbjlncEpHUnpEZzgxSk9xMDJ5aFBfYXVDbzRINnhScm1UNkpQeUViZUUtNWZFbDc3WFIySTNmb0ZrSG1CeE1HNm5xYXZvcmh1TW55RGxKRnpkeXdNaFVCSGpOcFJQMnZhRWU5a3l3UTl5N01mV2dkaHVMbVVUNXZQNUw5RktJdk5jUUE4dW9iNlJjNmZaSTg?oc=5",
+      "source": "444",
+      "published": "2026-11-30T06:37:37+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Közzétette jelentését a MÁV a mezőkövesdi balesetről",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE1wbm1OcjN1c0NmVWNQTkk2bmpRTE5kenBoVEFHQy0tWWR3MUNoeUFzeFgwamNZRHNURHFKWlNqYzdHZWFfLURRaHE4YUhNTW5VRnBqdi10QmNobGpoODQ0dG9zLWszVUR4MnQ5QjhFaUVxeWRNWmZtR3Fqa1FZU0x3cjZreWJ2XzV2ZWxtdmc3Mkg2TjJWZ2xLLS1WWXhqN0RXRtIBqgFBVV95cUxNSl96SjJXOUtWWUpUUEVGajdOQlJaZEVsZlVJQmlvYjcyR1Rkdm14Qm5neDhaekM3cHM2allTNXUyaUcxWTJ4X2FhY0lQWnlfR1RPdHZNLVpQdHZxN0xJMnpGMWhfSHlmS3k1cGVmSGV4b213eWduMXdjWHRGR2F6RlB1TGtMdEM3QzllcGFPMDVoNy1pNVpBd2hHcXl4V1lQSHJzY04wbUkwUQ?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-11-30T06:30:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Belföld - Megszólalt a MÁV a mezőkövesdi tragédiáról, kiderült, mi történt a vonat ajtajánál",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yeElNSmx4TExaeEpMcHdLTHIyOVptbS1aV1BzWDJxSkRFWXFTemJab2lpUFZWZGpUR2tzS2VsenRBYUJTdk9nWVd1MHNTYjR0N1FJaU44MUZyY1RaSVZNZ21lSTA4OUtOQUhNQmhjSlNMN2FtYXluMkNEaVdxdw?oc=5",
+      "source": "Index.hu",
+      "published": "2026-11-30T06:29:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Itthon: Magyar Péter felszólalásával kezdődik a parlament hétfői ülése",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm9lXzN0d2NEeDFwNEVpQ1hJajVYSzVEYVl5VVNSV2dUVkQtYzQzSm9SUDA5U1hLTVc1TEFBd29TV0dpQnRIcHMyai1jWklOak4yVWJYU25POG40bXNVZXYzd3E0SEE3ank1VXZyYjJlQzVPX215OXlMbTlOU05XM1Z1Rk84Y0lEY2lHRXBOOHdVNmtaSmZNY2FwS0JCZmN6dkE?oc=5",
+      "source": "| hvg.hu",
+      "published": "2026-11-30T06:02:30+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Drágább lesz a Budapest-bérlet? Nagy változás jön a fővárosi közlekedésben",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV9uZU9hcTFwSXI5QjlvTV9VUTNhTWVkbmxNSGx2RHhXSU1TNFpLeFZfd2ZtNzU5NlVON28yS1FrLU5NV2VKRHhPN2xWc3BGS2xBaFkwSFYyWFl6OWx3a3ZfSENFMlBLLUZHRUw1TQ?oc=5",
+      "source": "Hóvége",
+      "published": "2026-11-30T05:53:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Gazdaság",
       "title": "Gazdasági hírek áttekintése a november 23-27-i hétre.",
@@ -34,6 +367,15 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczJCSFJjTWZmYjNvczl4TTB0N0docG9lMGFsaklYX2U1RHNMV2l4bXF3cUxDLTRNUW5mYW1HOEthbXpKWjhQdTFUbVhCc2s5Z0pHbENndjNnR2txaDMyMi1qTXVBOXZLU20xQ1l6TlZzOHk4bHN3NUJjZGV4WHFrTUwtc1luNGVpb3BjYWw3aGtNUFFNVy04X1FqZ25GejJqNkJCSw?oc=5",
       "source": "Nemzeti Sport Online",
       "published": "2026-11-29T20:38:13+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Rejtélyes kősorokat fedezett fel a NASA a Marson",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHVwN2l2a3owMDZyei1WR2VnSmJjeDVPTWtWcDhqWmpsb2Z0SkFmN1VfVVB0VHdYVy1ZQmREUTg5Mkh3Xzk4SzV0MXlaZ1A2Nl9ibzhHb0huOTBwa0VtdkhpREFIc3JsTktPdUxITFJJNE0tdUU0TUEtNlhrN2NrcWYxc0h3VFJueFYxOHd3?oc=5",
+      "source": "Hirnavigator",
+      "published": "2026-11-29T20:31:40+00:00",
       "summary": "",
       "image": null
     },
@@ -151,6 +493,15 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnVZeHZzN2IteGhmR3VETUJwcFlZLUlhelRZMUJaRC1KdXFVSVVzXzlLV0E5amM0ZnFFaWkxNm9vaFpCOGJMUGZoQXB1OUV2R05NWEJ4VGtlTHN6R05DUWFBVE5mQ0hHRmIzaHFQVG01SzhfNTYzSDJ6QjVZTENKTzhuMXpUamNNaVNlUFY0Ql9TVFhiOHFRWUIxMTBpUmJocUp5a3duNW5ZRmNl?oc=5",
       "source": "Szombat Online",
       "published": "2026-11-29T16:38:49+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Kína sikeresen tesztelte az oxigén előállítását a Marson olyan módon, amire a NASA-nak még nem volt lehetősége.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmM3QnZSN2IxNk53d2dhU01MM3NGTnRSeDBvT2RadzdqaTJoeFBjeGY0QzFrSmFoOUxnM2lrOVZrek1ZRFBlTW1GdllWcjd6LWtackZZa0JTSEs4RzR6eWhvWVdINklFU0lJMDZLSGlucy15VDVSVi0ybmVjYS1iRGtIZFNPZl9Zdnl2dTZDZE5MTHlPNkZreEFnTUs0SHZZc3dpcDlTbUx0Y0E?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-29T16:25:07+00:00",
       "summary": "",
       "image": null
     },
@@ -277,6 +628,15 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXRwZTB1RmdNV3pXMjhtM0lJZWVFeHpCME5ISjdGUml2UEQ3WlJVd2NfY1BDdnE0ZnRKVUo3c2NJZWNLRDQzdTQ5UGlRamxnaGVpMmpWT1ZOdWJwY2pHUDNuN1NNU3VXeXhQYi01X0pIdWgtakdkeG9Pa09udFZlN1A1dnRZZjhLTFM5bVc3dmhyVUgzSEowVWd1OERJdlNSUV80X3ROMnN1cXJw?oc=5",
       "source": "Nemzeti Sport Online",
       "published": "2026-11-29T10:35:16+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Kármán András: a magyar gazdaság elindult a jó úton, és ezt egyre többen értékelik",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUFfc3Bvc0haS3I4Tk85VjVtN1ZocDRxT3BMSnF1eUM1UVBtd2ZzN2I4dUZhbVNCbU1uMU5YWm4zNk0yR0lqQkJBdFpUQ2ZYZE9LOC1ZMXp5VFBzeFc0Wjg5RERFWXFhMnFEM1RyaHlyellYN0NoeHltMWZ1LVY3ZHM1aEF2SWF0WERiWlFJRndNX01qRUlMNjRabng2QnBGNzNHNHJ4SFFHSmJEQk13bG5HdDA4Mldw?oc=5",
+      "source": "Dehir",
+      "published": "2026-11-29T09:38:36+00:00",
       "summary": "",
       "image": null
     },
@@ -560,6 +920,15 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "Megszólalt a MÁV vezére a mezőkövesdi tragédiáról",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0h6ek1KckZ4b0xsWWoyWlBzUFVNdHNDb2k0SGZIeW9LQ1NrTkpLenhCa0wxeW9VbUlXVTE5dk80YktRUVdtTWg1bzZZVm9pVmhDYi05TjhXTmxmLTZnc3BHOXo0ZWxUNmd0QjA1YjY3WmVUdDFUSnVhU0FGY0YzdmpCaFNYOFNuU2s0?oc=5",
+      "source": "Economx.hu",
+      "published": "2026-11-28T15:34:14+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Belpolitika",
       "title": "Tisza-kormány: terítéken a vízmegtartás, haderőfejlesztési források és költségvetési megtakarítások",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbEJJOFZQU280NjU2WF8wR1l5UjBmM0xIU0JaMHdQc0hLcmV1V2hZb0VFS2I0MFpvcG9wdVJHUTZmS2p1bTExQV93V2VGVURscHktLVRjQXNvQWtZZTF5ZTktWG9pbXY1d3F2d3pPYnNNdDlfRjRoUVhoZ2YxZnBtQi1aQmJLTmxaSG5QQklBMjZNNVBBekxHZE5reFhVRFZhVUd3YW1QMk5pR3VTZzFfdmJjM05iZ0lfLWUzVi1tODkyc05EVU9kcW5mOHo3RGxlbUdWbTZHeFAtdWVyRDhtLdIB5gFBVV95cUxNeDBBNVNXbGFuaDFvTlNzN25lTG9Gb3d1MlJUaDVhYk9CNHpYTHh6a2htR0I3eHgtN3ZiU3R3cnJFVmdFeFdtcEdQdnFrM2I0Y2REN0QwRjdvUE1lRENGOVBkbjBGMzFDc0Z2QzRLcFNrcjNUTnJWeXVLcEJWYTM3YTBhZGtJaEJYZzEzWUk5WE0td1lqTGVlc2FCRnhHRExlZXNuSHg3dURmWkVmZWZmWjRmeUdwbmo2cjZ5T1c2N21BMHVGM3hDdHFNb2RJOTMtVVBRRXhCajBUZ3pHbTUyREpCUFpVUQ?oc=5",
@@ -767,11 +1136,29 @@
       "image": null
     },
     {
+      "category": "Magyar közlekedés",
+      "title": "A heves esőzések földcsuszamlásokat okoztak az autópálya mentén, és Dak Lak számos útját elöntötték a víz.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUENpNEN4bEZMd3dzWG93eWpYemtmY09KYWl4Q0dkM1BIS2wySURyLVJoZlotSUdMSDM3UkFUX2F0QkNHcjk4LWc5VGVPYWVkVnpFY2RSbGhYU0tTdWZacTZnZFpSdzZ2VWxlQVA0UXRrUzRXWFFJTVJWejJmT2R0alR6UV9FVm9fWDFycjNSeDFncjl1VXVoZWFpZnJNbm1heEE?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-28T08:04:43+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Gazdaság",
       "title": "Jó hírt kapott a magyar gazdaság, megjött az egyik nagy hitelminősítő üzenete",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFJDRUgyb3N3NDN1a3duNm9Vd254SVZObzJEMjR3dHU3Z0I4cjdBc09FdmZhMnNRTFppWWE3TkVaNEJlaVo5Tk01Z2ZIaDg4b0U0cHhiX1JUZXJFcWJEYXo0YW1ibVZ2S2JyS19xZVpoRFhVWEFvN1FDR2xrX3NVSlJTN01nUXh3Z0dLZ3FwMFR1Qm52TmdBend2b2w4NXFUTl9icmFR?oc=5",
       "source": "Blikk",
       "published": "2026-11-28T08:04:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Az autópálya-projekteknél a minőség nem fog a sebesség rovására menni.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzRaOHNTY3RRQW1XYnFlelgxUW03c3JYS05vZzBjYXRrMk9ZMjRZbzZIM0dzZkRSWEtvM213MkM3b1p3cXU1U2kzd0VudUZTT2FldjBPaHNEOXJUNkF1VEtCVDFPM2VUUjFhZmVnNUJxMmd4Z2dGS3ctZ0oycXNOMDVJMnk1SG1wZ2JMUFVJMmJzNmduTXc?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-28T08:00:00+00:00",
       "summary": "",
       "image": null
     },
@@ -862,6 +1249,15 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTUkwZ0Z1a3RBQTlVRzVBaDVUR3M3NVdXTU1sWW1fWkR5amhhUEMzWk5ISmJSVHBJRUZwUy1Xa3UzUWFMZjhpSXRDbFBNMFpFRUFyLUc4SWotZHEyc3lFVzdaRkVjNTFoNVZQb2g5UlRJdnFHdEY4YWdDbkhkS0lkSWJWbEdfY1ctNGc5VzBfT2ZDWFozTGxrRldad3hfYktUcFJUVUZONnlzUFJTdlR3UDNGZW1VdUt2eE9zQ0hpY3R0YVFrRXY5akxLNlU4Y2liMWxteTF3?oc=5",
       "source": "Piac&Profit",
       "published": "2026-11-28T03:29:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Amatőr csillagászok 49 lehetséges új exobolygó jeleit találták meg a NASA adataiban az AI segítségével, de még nem biztos, hogy bármelyik létezik",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZjFkaG1XMl9TamNtMnJvM3VETWRmcUI3Um94bEF4cjFEd0NPQlhrMDVrUkpjbXhQSklQcUpZTWN1UmJfd01aQVJFWUJ4Vm45bUt2RmxINC1YeGhfdkRBdzhXbzIySnA1eDhKTkxhMEcyanRrdWoyc0FrUTVyMVZSYUYxZ3EyMGVySHhscF8xTXJTc1V2dHBiN2VNVTR2UW9xR1U1VUN2bWloZ200ZllaYUl1T3RqLXJUcWc5cnp0UUVUVEQyb2Z6ZDRxQ2RPcGt1SFlJVzRDcURZZzl1cGdORU5MUHBmVGFWeWRqNlVvSmk1SldfWDBVVldmcHFQS1dycUFZWXVPbDBEMl84?oc=5",
+      "source": "Hirnavigator",
+      "published": "2026-11-28T03:14:47+00:00",
       "summary": "",
       "image": null
     },
@@ -1150,6 +1546,15 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlaEJoMmFCRlIwUWZ1TTlrWE5hQ1N3NFJWU2VKSUJBU2wwRmlFX21FME5yakJSbGt1TjlhTVZaODVFMzlRd1kwVEViWjh5aVg3dnViWWRFUnAya1hsTC1pWWNNMy1SaUhub0k5LWFGZThCY2wyMzRSNw?oc=5",
       "source": "Vietnam.vn",
       "published": "2026-11-27T16:07:50+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Áttörés a Mars-kutatásban: szenzációs felfedezés „bizonyíthatja az élet egykori létezését a vörös bolygón”",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1NDS3ljei1CNGJ3RTJpOFY2bWlkZ0hFSEpQM1Q3U1RGTFlHRUpqNF85ZmJrZXdnNWxpbjVsTkM3bTh6WEZTcGFKa3BWZEhxOTFoMUR0RjBhSlBPbEdiX0FzN184QllJX01ZOGh1dkJmcnFuVGswRzEwSzFpcnlPaVgtckU1SDUwNlh5LXRFVFNMS0dCRmZ2akRWQmN2SmV6RmxoazZDam01X3ItU2JDbWVNVnBWSmxGaU9lVERhUUliQmdNTjJR?oc=5",
+      "source": "Sassy | szmo.hu",
+      "published": "2026-11-27T16:03:57+00:00",
       "summary": "",
       "image": null
     },
@@ -1474,6 +1879,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLXc1bUZhSGUtdkVldlV2UW1wd1Z3Nll0b3AzUjJoTUxiRDVURy1nbmJlVEFyRmVEeHpiYUh2d2VQLWs2ZzIya2ZBMFNaWTZwV0V0WUxaNVNpTFN0dHJTVUoxbzd6NXJPb2RwbnVJZ0FGakw3S0lWMzBvYmk1SlhJMnlNbEVVcTFESVhYbkVXVTUxQ2dVTlVFd3p3aFROQnlNQlRLNndYeVphMktRZDRZNVhuVmY4SmxXSXVteWZYUXRGLXhQRTZQdnM3YWdlLW9PeXdBaTBQQUhTMkNPSkxBa090NFJDR3RHc09F?oc=5",
       "source": "BKK",
       "published": "2026-11-27T10:00:36+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Titkolja a kormány az autópálya-koncesszió paramétereit",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNekk5eE0xS3RGVXFyOXNWSmJ1Q2oybEllbXZfMThGcXdVTGNmX2czaDRQMVVkTHdic3o4WU5IWV9qUlJEMnZlOHlheG9iTFBPNzQxSGhyWDdTdkxwOHdVTGItd2RjUUNIVVIxbkF0Y1liMjRUSndlQ1FodDk1bEZYN2tPUkpQaHZCVk95SDVFWEtQakVDN0ZfdkhHZmp4OV95VWl1OUVud0lhVGdqcXc1T3dPQTlDc1ppZHI5UGl2aWV3X19HeUhQZE9qb3cyQQ?oc=5",
+      "source": "Hírstart",
+      "published": "2026-11-27T09:59:08+00:00",
       "summary": "",
       "image": null
     },
@@ -1811,6 +2225,15 @@
       "image": null
     },
     {
+      "category": "Csillagászat",
+      "title": "Ősi civilizáció nyomait vélték felfedezni a Marson - kiderült, mi valójában a rejtélyes „ajtó”",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR1hQWGprNnM1aU5lZUFXa0RnNFBLWjF4WUtWVUZkSDhoOFVMQTFLT2ZwQWUyWWZTT3FFUnVLdms1NXNHbHpRM3hzNzNhZFU5dkh1Z1NreFVUdHNVcUxnZ2xBbjZtTG1sMGpYUThZZzR6eC1FVFJtQkhscngxNkRSOTlXTzg3eThpSHVmNDJhZllURTBJeHJtSmhnV0tTVG9sSTBSNXNqVUVvUQ?oc=5",
+      "source": "Promotions.hu",
+      "published": "2026-11-27T04:35:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "Netanjahu beszéde vihart kavart az ENSZ Közgyűlésen – sokan még előtte kivonultak",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUC11WGQzRE9XazE2Tk1ZYmxPelhpVmdQd0RrRW4yYzhrcWFhV2VGcGNjNHdCTUdueWp2NnhNVVVTRm9mc2pzeHZUT0k2T0I2VTBoQW4xSVpVZ19sNmJONElFR01ObElneVNIYk5yOXV2UHJGYmFlenpnOW5LbnNnNXJRWHBJckZzMUFua1Z1VjJYYWNqSWpFcUZGLXRKa2VVUkRNMHJCMGRmNk94Z2c?oc=5",
@@ -1825,429 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU1FWT0V4ci1wS2I1OXN0R3FYUDJhSGFyN1lFN1M3WWxCcDV1WklMeUNEaURBaHYyNDNvWndwLWZrM3RndTl3VWtLbVNSbF9SMF9LRDJRaHFKLW9JZlJRXzdfcjNMaU1HTDNwc1BuTTkxTGdtdXEtQjN0UUZwLXBweGtTVVpZNm5VNS1WVGZDcDRCRVU5a1JsdjhGWXlJTjc4cGpJU0xraDBPVERYSlJ0YkhfQUZFdU80VWQxc1ZTQ3ZJbmM1aGNWLTdpM0ZrNXRPc0Vj?oc=5",
       "source": "Nemzeti Sport Online",
       "published": "2026-11-27T03:54:32+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Trump haszid rabbikat fogadott a Fehér Házban",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVdhSTFNVTh5LVZFbjA3UVNJNzd2eUMxakw4bkYzWXFac0tDdnlXRHQ0OHJmWlRTMlhpaXlRSHZGTmtJRnVBZklZWlRIMFFkbzk1OHZiRVRYTW1TX3M4RWVWRlE2dnA0TVNTc01QWVREdFd4RjVmZS1ZUGF3bFFjSUoyWTFPUQ?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-11-27T03:25:32+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: az orosz külügyminisztérium szerint Kanada semmibe veszi a nemzetközi sport szabályait",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmZiOFdNX3FfalRIRDZfQ0VvX2dILUFKM25mdXBvbzhmdjNPd0tEc2JSSVpqaUt0Y1k2TlZuVDFSZ2ltRUVMQlJTUEFpRHotWVZIa2FMTjMtYmhfcVp3WG45aG1Eb2tDd0hFR1VObmZBVFlqMjA3RXBVdHJtRjZ2XzRiQllJbGpNMmxDTnJ3dGptbFFBQVMwcXZRLUJnQUk4Xzl0RlNpcWFtM3I5YXdGRFgzcHlTd21BQ0wyRUhUc0h6al9ENlVUeHZzNnJrUi01Z1V0eDJaUzUzdw?oc=5",
-      "source": "Nemzeti Sport Online",
-      "published": "2026-11-27T02:06:23+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "A Fed tisztviselői eltérő véleményeket fogalmaznak meg az inflációról; milyen lesz a kamatpálya?",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORklkOEpMSEgzbFljNmtUeHN4R2ZVMlBzdThBeGhNYnp3Tl91LXdUX1NiQzB0YzJlZmZTdlE4WlU1QnVWZFhwYS1vR1k2T2E5RUFySkFuN0hoUGpiYmJHUzdJMlJBNWY3UUJVbmF2elFCXzZFRnNVcXI5VHZ2SjlvTFQ3Y0wxcUxwQ0dqNmJTZUJ1aWdodWFKMElyc1ZVOTBr?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-27T01:53:15+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Az amerikai elnök vizsgálatot rendelt el a GDP-növekedési adatokkal kapcsolatban.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONV9Xd0RwRHFKcDkxdFd3cTFCUjRhanhKaGwtbnRuYy1wUWh2cnFQZEFCMTNjWW1OUVlMUFZyZENDWDA0azdWbUF4Szd1UXI4b3hMU2NHeDZ6RlJkcVU2NkdHZ1BQd1BWQURBQ3dybFQtZndjc2daMEJfdnlMMFRvM3hvTWxWVHc?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-27T01:43:10+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Opinion: It's time for B.C. government to get on board with Cascadia High-Speed Rail | Daily Hive | Urbanized",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFlvOTF3b0NxRHA1TnNhWWk5R3RDMFgza2NpUVVEWEpLUFZwWWVkRHpETUJJRm1KajlneFAyajRMbk5MZVVVYjA2Y2xGejNFcmZVX1ByODdUUFhqRGwxUlFaV1lLcmhaTGxQRXh4elR0V1FWREFLdHFTY0hmUDEwTHhCX19oS1MzQ3RrQ0QwZUc5X1lGTFhORXdoanI?oc=5",
-      "source": "Daily Hive",
-      "published": "2026-11-27T01:02:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Két autópálya vág át a gumierdőn, hogy eljusson a Long Thanh repülőtérre.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXZwOTM5bDR1S3dhNUhjQndJT0lZb1pHTzFsWEJHVFRsRmUtTnJ5OHVqdmJfWDdjZ1lVQjNjdFhTXzItU0l0Q1Y3b1NVZGQ5VXFrQ25XV0FBRDdwMzVDQ2pCRUt3TzMwNEN0bWxRbkw0dTUzZ1Y2bTRtT2FCUW5JV0ltMV8yRGFkeGI4cEpmTUxzUQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-27T00:06:51+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "BKK Info: mai forgalmi változások Budapesten – 2026. november 27.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk12TkZLc2haazVoMDdRdS16VGpzbHUzcjM3a0pMelFxV19lMG9iVzZMU1JGSFdnWW9HbWtGREJVMi0xNl93c0JtVTBEeWdYd2lLRmJHaXhYYi1vMnFod1d2X05HdHQtQXN1N1h1S19JblV5YjNXMlpZQWxJUUo3bEc4dVAwMDZvU0t6MkthZEFscVBMVDhZV0pmSlhzMDJQck1BSllFaU9BRDRjV0U4Tnk5VG0?oc=5",
-      "source": "https://www.globalhir.hu/",
-      "published": "2026-11-26T23:01:13+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Félelmetes belegondolni, hogy már egyetlen űrrobbanás is napok alatt használhatatlanná tehetné a műholdak szinte teljes állományát, miközben a támadó saját rendszereit is elpusztítaná",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVGZiaTJNRjl3T2kzMUJYSzJyTmpyRzhjcl9OdWNwRllDdVJCOExLdmJzeDUzalBOQkpudUZEZkkyaFBGTHBET2ZGSEZsMC0tSmU2UWxjaHBSdFprX2dxcWRsTncyc2NLTVhVV2NtaTd6dEd2ZDYwMng2S3FOTXdkbw?oc=5",
-      "source": "Raketa.hu",
-      "published": "2026-11-26T21:03:17+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Több mint 24 milliárd forintot csoportosít át a kormány, a legtöbb pénzt a rendőrség kapja",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHhob1FFZEgySkxxWHpfT1FPZTQ2TUl6c25oLVlaTlRPdkJyR2EtTkZBTDBXbjMtbVZEUmNtTTMyV2lyU1l4S21fclM4LV9jRC10OVhVdGJCV0VxUVZ3eGptNnZsai1nOU1iSThHQmJlamp2ajN3V1pIbHIyMFlUOTFuZEdqQUhBbUREd0JCQlZuZGpPTVJocUpmM3k3dUp5MGxIdDNRS2VlRExvVlBHT2g4bDJCMGVPZHAyc1pWZHB3RERLeGhnM2F4eG9UbUcyMElvay1n0gHbAUFVX3lxTE8tQ2J3MjNHMHJ4U3JwWXZKdkZzd2VuaUExcVUxNzJpREJ6czZyZWZ6TmpOcVRaQ0l2LThZLVlKZGphWjBRd3A0Q3A5NmJGaUhGeF95X1NmcTFzdV93d3duc0tDaFhaX0VZTmZTcWJMSU9GQ05xeGs4eUV3T0Mxd2UzMzlPTzQwb24yVUx0Z3c0RDBiNHJiUl9oOF9XeGFCNVBSVUZpeG5XbktaR1puckczVnVGVDR2c1RORGZWZXFEb2tuMGotQ0RjbzlEdWhyREcya21qdHhiUjVUMA?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-11-26T20:55:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Fordulatos meccsen győzött a magyar bajnok az Erste Ligában",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnFxVU1lZnZMeDBBRHl5S2dleWM4S2Nzbk0yYzNlTGpJa1hBU1NEa21OVngxbTM2bkpuZGRIZ1NybUUyQnJCV2ZOd3RpeDlhb2ZwLWxlM2lmdExsdDhoOC1Jb0Z0WkhYNnM1NnBvaTMxbW9rd3Q4VHpHYk5pby1rX0VSVmk5Q1B6WXZOdXZmaG1fR29PTDQydERUYnR0RkdGSVZnTlJmVDNoeWZCVEE?oc=5",
-      "source": "Nemzeti Sport",
-      "published": "2026-11-26T20:41:13+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Megszünteti a Nemzeti Bűnmegelőzési Tanácsot, és átalakítja a bűnmegelőzés rendszerét a kormány",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0NqUUwxZHphREFBNVNsMm1sSEVhU2VwbzNCemkzNlFqUDl3TDRjQmpfY01nSlc4RWZWbml4dzhPS2hmZ1Q1VTRiQWdqcGk0eTUyRDQ0MGhSaXRuY1A2TlVSdHRIMnBiV0ZPQ2Rzbm4wUHRCS3p0ZjR6NVc5RDA4OXNlZ3VzXzF5U1IzaWFjbHVaSEhCSmhDbFZkcUZpUGh0bmlsS0tfOUNQVUpIY0RlY3B5d1NDeGhYWGVkMTRvZmw4TWpTNkVGNDhqQUNNUExtMXdkNEJ1X0x5ajhu0gHiAUFVX3lxTE1aZzhqbjFKNzRLS1FEZ2VERzJZZ3owSF9iOEw0VnF1d2FMZnY5UUFndE1mWlh4Xy1YZ3JwdXM2ZUl3blIyR1NDWDlvNzJZOGx2ZWdrcS16dXJBOUhfelRvNHJKa1JHRDgzSFF1Z3c0YW5vTHlRV195cmRyRU9oNnB0cU92cWFFcm5XRnN1OFN4bkw4N0VnMkF3ZWhKdHJMT0ZVSklNMWE5b2FaZkY3TC1CcmZfMzdzZnZBcHNUMGdfUjRDXzhwQnpwM2hXZWwtS2N5YTNDOUxGQnVDNDVOSExEY1E?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-11-26T20:39:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Fordulatos csatában maradt alul a Sportklub Budapesten",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNel9idF9zTlluZjFyUWdmQ3YtWnlUTk1xeDR0VnI4TXducGlsb1U5MnN3YUs2M1NJVlIzaDJwMy10TmJvenl6ZjlZTlFHU3FnS0Vyc2xJTUJqVndTdS14dmtYcmEzTVM2SEE3akZwUnZjSlFuX1N4ajlYdWxwMzZVNmJFWHBIdDVSeDNvaXhtTGQ5UW5jVTZn?oc=5",
-      "source": "Székely Sport",
-      "published": "2026-11-26T20:32:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: Pipoly Csongor az Erste Ligában és az U20-as válogatottban is nagyszerűen debütált",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFgyWGhQSjVRTlVVem1EdEI3RjNiTEVreWkxQ05LU0lfUnNzVjRWeUNYLTBxdFhPUlRmbFd5Uncta09uc1VKRnJ6U0dQamZpRlBlcGdlY25JT1hDSzBPaXFYQV9wQXFtSmZIUF8yUDB2ZHAtSWVBTmY5bXY4NUstMXJnU3N5ckNLcGtlOV80dGJGVWR1SWx5TzE3RWlDM21FUjJzTkR6aWFBZ255aldobTlPSUJ1X3ExMEE?oc=5",
-      "source": "Utánpótlássport",
-      "published": "2026-11-26T20:11:58+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "❗️Ruff Bálint a vergődő magyar gazdaság kapcsán türelmet kér: szerinte előbb le kell bontani a NER-t! Miközben a magyar gazdaság gyakorlatilag stagnál, a GDP mindössze 0,1 százalékkal nőtt az előző negyedévhez képest, a beruházások pedig éves alap",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdjdleXdyRlQ1Z3FSTzVJcXdHdmNsZ3hiSXZ1ajJEVmRnN1FsaG03QlFScjN3VzFwb2VxcWVWODI4Z2tPVTlub3FnY1dBa3BGVWFLQ2dYTmNKbURvNHFoVzhSb1Q5VG5qV0V3X3NGZFdtMVd3WHZzQ01sUWV6cWRwWVBhZDNrWkhla0NCMXJlMHBnRkw5QXJXMXRzUWo1M1pmdEJoZGsxc1N1QWNJaDVDV2dUajBVQ0ZuUGRtYTlQSERwaWNvYkJJX0l0Z1E5WTh6VEs4R3FINGtoVldQLUFNYWs4cmtfb0JDUm0tdHc0UUlRSVJjUlE0NmUtMDBIaER2TWVjc29CZExoODdsQlFNVUNn?oc=5",
-      "source": "Facebook",
-      "published": "2026-11-26T19:55:49+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "New York: összecsapások egy brooklyni kóser csemegeüzlet előtt",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWVqNnNVNGZuaTBKVnNPZjJ3WWZWUnREWXFRZTBNZ3JFcGJKZWFFemZaMG1XMjU5V3J2cUdrd1RmQV9uQnZKNzNHTGFxbWU5T0ZFUlN3a0Y5ZGhMWk9mbTN3cEM2dFJ6ZjIzeUN3a2l2cTY5bnI1dE5oclZDVU9oZFZ2dmZsUFJPaGRZd3c2Y25WUTdGNTlBeHJ5OA?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-11-26T19:44:56+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Hosszabbításban dőlt el a Fejér megyei rangadó – a FEHA19 örülhetett a végén",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMG12VFpjRUNsaDBBMXY2NkpOektqbVVENTJCWUl0WUxTbnZlTlFhWFExSUwwVmNUZG0xMkJfSmRjZ2xpcTNsRnpBLW1OYlhYQV9tYnRqNEgwcU5UNi1JdGNKVXdTdngxSjRTN1VsVEVKN1hpQjZuVm5lM2Nld0kzWXlBb185VkNJSHBOT1RkemMyaHlWdzF5WHcwNA?oc=5",
-      "source": "FEOL",
-      "published": "2026-11-26T19:33:50+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Megérkezett az első külföldi, egy pakisztáni űrhajós a kínai űrállomásra",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzJiQnp6YnBzR29pc0J1NDl2bC0yVlVCdTNMRWZObFNVbHZBbVhvb2lSRlA3MTJNM1BERlEyaDBUZ3Z5UEVwZExfTnRfVm5ld3JxZm9hbUFuUFd0VGlmMktRQVlLUzBwU3RDbzE3V3B3ejNZSUc5eHhybHBDQjduVFhDX2FsNTdfd3o3Y1dzUVUzOTc2aTRoX0ZQVmE?oc=5",
-      "source": "Androgeek",
-      "published": "2026-11-26T19:30:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Megdolgozott GYHK-győzelem Újpesten",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5aGRvVElVUS1obmJqcXVuei12ZlV4QXgzRFhmNG04aEl6RTBkT1ZnWUhOejVBLXRqU01oOFRudkxXM0dKTDltUGo2aUlHMGtqTDZFVU9abG1pa3VuSWNfTkdQR1RDS0ZnamtGV1dnV09UaDRzVDFBYjJLYXlZZw?oc=5",
-      "source": "Székely Sport",
-      "published": "2026-11-26T19:28:14+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Ha valaki meghal vagy súlyos sérülést szenved, lemondok – Lázár korábbi kijelentését posztolva reagált a mezőkövesdi vonatbalesetre",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEFWcDNERy1ZVDNkWmI1WEZ1M0EzU3J6TG5IS1djTVJ1ZzFHSU9qalBEaWFaU2dVZVUwengzcUFYWXd2VzhJMVlQMW5LRG12WTltSWJIU2NJdmprR21OelVjcGJJcVJQalJ3ZVVfTTRucFpwSWIyQmpTdURMUFZsYUtVVUlNeTg?oc=5",
-      "source": "Telex",
-      "published": "2026-11-26T18:56:42+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Egy Volánbusz kamerája felvette a mezőkövesdi vonatbalesetet",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0pRbnZDUk0tRUZhOUhycFlPQkJyd3duaktGdHp3VFVOZGdaald5b1RQY1RKWi1ncVNnMVZZc3Y5MFhBRy1GYzhxVnFzbE1QUzhzaXJTbWZqRkJkOWkzeDh4T1hoM1VodHJKdFdudmFnTVB6aGttZHJ5RnR3Z2xuZUZFNnI5b1RCV0ZSTVJ3c0M?oc=5",
-      "source": "hajdupress.hu",
-      "published": "2026-11-26T17:33:38+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Egyperces pofonzuhatag a jégen: az utóbbi tíz év legjobb NHL-verekedését vívta Bauer és Jeannot",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWJOUmt6MmhjdjZTanNFQVVLcFc1X245d3FmTV9pa1ZTTGxoVV81Y2VZV1ZsQ2RoOGdyc0FQRzJhN0dDdVZ0M05lbkxFUzEtRFllOWtnTGREVFFmLU5KeDM3LXRFX3diQ2JRY0RjQjhieWlJQ0VYTUtHWXg4YWk1Z1YxOVVuRXRRUFZ1UE12UDJaNTlDMmd2UXFfa1FZMG5TTXZPZFFwY1VTZw?oc=5",
-      "source": "Index.hu",
-      "published": "2026-11-26T17:30:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Sacyr-led Consortium Named Preferred Bidder For High-Speed Rail Section In A €2.8 Bln Concession In Portugal",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaXFEdlYzYl9Pbl9rZWlXcWcxclhzZ1NEdWFaT1JEWWVFMl9zM0wtaDd3bUo0ZUpXcDN0aEJqa1lqeHhqcHZHRnUwM1pyQVNidXVpdkRLME9mbldDOEhvU2stVTBUeXo3cTNMQ3ZnbXZjcnBMUEVhcEdHZ0tma2NvR0Qtd2hGMEVZNmtWUk9CY0pMcWJ3ZjhCTURIYmtLNUg1TkxXY3dCbnhBZmJ6cXQxQ3pTdkotc2J2QnRQT09idEZ4YVZZeFFYTV8xTWZkYlR3RXJxaGg0MHhrQXZmSzNVUXc3U3NQU01OaHl4RTJmSm1jQlNKS2pBeFpHMmJrOC1ZQlRMWW9ockc?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-26T17:23:34+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Eurobarométer: Széles körben elterjedt az antiszemitizmus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkh0R0dTdWJ6dkhTVURSS0FuN19GUFF3ZFZUdURFbmxBQ0poSVFiUW9vXzVVZTJydjBQVGJUYzBZSEVyM29zTllTMEpKQl94OEFzbVR4Si1ibHl6SFZNQmNwRzVfcmN3QktvaGtrdThyamtNTnNzQllMcnNtVTE4bGo5MXdYaDJkclJoQk1TSE1TWXo4VDlyX0xfemhnQQ?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-11-26T17:00:12+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Kent County Council and partners urge Government to help bring international rail services back to Kent",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMC14UVg4SzBlUzJaVC13bEtUeHhDU050RE8tVElCZVZXR3poUXR4bDJscDRoNzAtbmdoRF9CMDhPX2VxdjlpeWVlVGRxNU9OSWRLX3E0T2pVc0t0ZTQ5M3lvTGpwZUlXN1VDRFFuVDlQdm5PTXNuRHB4eWc2VzYwNU9KdWNnWHdEOXlZZDF3Zk1BUHRBcTk5cldrS2dhOHo1eVpBcVJJaG5lWUdXOU00bXJEVzdwWWx0OGJ0Q0hHNHBuREoyeHNjdmxWVkNCUnFVUGExbVhR?oc=5",
-      "source": "Rail Business Daily",
-      "published": "2026-11-26T16:37:21+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Itthon: Vitézy: A havazás gondot okoz a MÁV-nak, de nincs országosan 20 percnél nagyobb késés",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WcmlQaUsyV0VxdGlaTWpyZDNJWGJRcHdtQXRCaWJlSVpHX1ZETVFsZjJnMVVaZUJMdklPWm4zcUdsbFdQbGxCWGJxb2Q4SnJaWUl2Tl8tdldlbjJWTzdqdkxKenppUm9oeWJPRUpB?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-11-26T16:25:38+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Vitézy Dávid: Egy busz kamerája felvette a mezőkövesdi balesetet",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXlJNl94SjE3WlVlTkt6VEIzYVdGNDRVc3pGOHR0WGljQmFBZ3Mwam5YUTEybGRnY3psREIzSUZNd1BnMUZ2QUFQQlVpN0YzX1RyYS11N0J5YmpyM05HMXZMMFZJSGZHMU02VU05bC0yMEFaRnQzcEc0a0F6NXI3a0ZiQndFSmZrcHFWbG56blJXWDRnWUhjSDljWl9QaHlI?oc=5",
-      "source": "Magyar Hang",
-      "published": "2026-11-26T16:25:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Lázár János a mezőkövesdi vasúti baleset után úgy gondolta, jó ötlet megszólalni",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1lGV3V5TS1pSUpYNnF5ZkRiQnVLZjY1Y2p3RjdzczRQLVpMR3loTkJodTE2TlBtMGtCWTVCd29kMmM5OHBLM2UtTExuNHY0a1pKYjlWRzhVSFVxR2dYc1pQYUZGU3RIMFRpeWtHMlJseXpQMkIwQ2dkSnpDUUVLUEhNcDROaVF0WFVfbnZKMG5yR3g0bnhnb2hQVlpJZE4tMWdTYlpYSTE?oc=5",
-      "source": "444",
-      "published": "2026-11-26T16:08:43+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Koalíciós megállapodásra jutott Gadi Eisenkot és Jair Golan",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk8xc0FDOE1UblU3aFZxUXBsUVVxUXAwM2Fsa1BWMmtfSFhhb29qRFRIUGN4SDlDVnp4dnBRQThzamVNc2t0aVBxa3lHZkVfaURGRUJ5aFNlWDRZYXhNd0VuUXRPVlNZU3NLeUVqeVVFejl0Qlp4TF9lNUVlSFhxaXJRUlI3ZmJ2dkZxcThtQkktVkJTd1Y4cUJ5OGk4c0pPdXc?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-11-26T16:04:44+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Fővárosi Közfejlesztések Tanácsa: beruházási dömping jön Budapestre",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0FjTy1KMVNNdzc4dU9TVG5LZWdpYVktWHpNbHBSUDNPY2VpYzF3M2RucFREQWYyMDVsSDV6bUh0RWR5d2Y1Y2t0SW5hamlrQ0xLaWpjYkhncHVpWVhRRFhpVGxVdWJNWWlUNE5SODE3dDhJUU1hZVJzejROQXQ5eVFJUXYzYjhlR1JCODlueHZWdlpEZGc?oc=5",
-      "source": "Magyarország Kormánya",
-      "published": "2026-11-26T15:58:30+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "CNIR: Az A3-as autópálya Chiribiș–Biharia szakaszán a munkálatok elérték a 90%-ot",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2VOSEN3a1NFSFE4amEwb1UweWtCVFRqcW1KM0pNRERfWnJ2bmJBNExfT0ZZN0NRWU5PT01ERkNkVE5FeWdmUk12X1lhVlRIYTN3TmlEYnlCdDV1dnEzaUhxNzlGR0Q1VmdXOUxRcHFzUDBfVjVUOFJUT19QSDAtQ0JnMFNJQXpvUUdKdE5GN3IyN215V1NwT3hteGludnljTFZDSkNWYlhTamdvYU9lNms5S0pxSU5lcFIzMnVSZzVmUQ?oc=5",
-      "source": "Informat.ro",
-      "published": "2026-11-26T15:56:32+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Új fejlemény a mezőkövesdi baleset ügyében: előkerült egy videó",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3VvZmNFeGRwa0pTZkVYal9TRmRNTjZyVXhCMWszck9pemdGQ0FyLV9tdXRyd1QyaDJFMkI3THhxSjZIcHR2TjlmemVnMVQyTkpaQnNodHc2UzFya043cGs3Uld2ZlN1RF82VFNXeDhRZ0FiclRrQjVKeU5raElUbDZ0VGozU0g0N2czV3NCaHI2OWwzN2loLWY0UnlpSVFsS0l2eA?oc=5",
-      "source": "Infostart",
-      "published": "2026-11-26T15:33:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Megegyezett a kormány és a főváros: Budapestnek nem kell többet fizetnie Rákosrendezőért",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXF3WkE0cWZjTDNWZC1uMmUtVG5NNUdIbndrZmotZmVXNVNyQ3BpVU0waXdxX2V0QVZCTEotOXZheG1HMEY1Qk9uNnp4YUkxa1BWTzdCblRLeFh6X2tiazBSSGYyQ0VvSTZKQXRBZklTaVBPQ2VVN0V6aG5zRkNXZHEyYVVlNFpZSkN4cWJoNllPVDJwTzNhSA?oc=5",
-      "source": "Telex",
-      "published": "2026-11-26T15:26:02+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: a főpróba sikerült, jöhet az U20-asok hazai világbajnoksága – VIDEÓ",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0tWb2h0UHVXc1RNVFNNaUJsY3VpTVh6TmpSUmptVW1hOVdOTlp4NGxEcTlxNGxmZ2htbTBsMzRfaE5nVEI1YUJQa3ZjZm4wVHd0NmVlQ3EtNHJuR2JPek1mN0JmaEQwTnJocEVzU3laa191TUVqRjRoSUpUTGhEc0llb3NlX1laTU1aQURZSS1xZVRZVkgzdlhWWGtwWEF3R19IR0loMDFHTkNxLUI0V2owRG5rNkU?oc=5",
-      "source": "Utánpótlássport",
-      "published": "2026-11-26T15:23:43+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Advent első hétvégéjén is változatos sportkínálat várja a fehérvári szurkolókat",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVFJR0kwRWZjRDd2QnZRT3BVUEh4OFdtNFotMzBYcGhQOTJLb0s5R0FGaG9pUWxXLTVmdnJnUTNUQ1hOb3dud1VwZGpxbjBGVHd0bExKZjllRHFnUk9wcnNNT2JjZmNoQ2JEZkhrbXhQU3dEalByZWtDWXgtbmV3N2hNNG1DcmNXZC1oUWZLeVVBeGNOdlZ5aS1SWlpVZFJ3X1FiVTJEMFpNOGozNlE?oc=5",
-      "source": "Székesfehérvár",
-      "published": "2026-11-26T15:21:20+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "„Elérte legmagasabb pontját a Dohány utcai zsinagóga szomszédságában épülő 160 lakásos épület”",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORExVT28tTHZpa2d4UGVrNndNeVNSaWVfdmoyWUtQZUMtaEZZV3VJVmcyRVVONVc5X3poaWt4T3ExaDh3ZndBZ0tWWEZGQ2U3YnpHNzFZU2Q0SE5JY0M0Z3I2NGdsTFdoSk8wQTUzZU1kTHROMzAyQ1BnVldsQ1h5VUcxWTM2ZWg2TzJyZzJpNlFwRVkyOUtzempmNk5zcm1iRy0wZ3Jwb3FoeFdtaEY2Z3RRWDhndXJLSElNLWNNZXJLXzlLb3doamxTaFFXUQ?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-11-26T15:08:12+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Vitézy Dávid elismerte, hogy a MÁV életében is gondot okoz a havazás, de egy fontos dolgot hozzátett",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWVZ0bTE0ZkVhUWthb3AzWVBub2JuNGN5LU9OVERFangwMGplcFAxem5RZm5fQ3VvRHdUR0FGbVR1eGlFZVlscF9JbTZRcUlhd1FVMEhJOUJ0eHJvbWdiRVZyeEp1UWJjMXJ6THlXTXBkd2VZMmlYVDNpMXRVem10Wi1tSjc5OWVKQnhUMExFQWhNc3RQWnR4QXgtZGc1N05FX3N3U3R0ZEFUQXo5UFNfVGxDX0swRHdoVkNyWW1tRWRFZ0owaWIwRzNaZW9PSzJsSEJUQ3BHZV91d0NMRDQxQ2dR0gHnAUFVX3lxTE1vLU00ZWo4OFRERTZIY1VfcmxDT1doM25qUW91WUJKdTg0OFVTa0FZbmoxa3pKeDR2d3Zwc184WVVCNHN5Y1VZVkJaaHliV3pwX1ktaHViQVF5WnJVelY1R3JEblNVcFhFTVdCNjJJNEcySE9wT1VwcUR5N1JjYW5JSmpDRC1IUldEeVVhVzBydURNVEMzN1g4cXdJNTRJNU1LTjV1czNTSmZOczVmMDdCb3BkTU5vTHRPU2hPOEVRTlhyOFBkOG9ESmk1QUhmeUFYQXhFNjlLUjBJVnN5RHl3cHVVTnpzSQ?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-11-26T15:04:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Magyar Péter: a kormány nem enged az uniós költségvetési vitában",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3p6cTVJbV83QjNlUHp1cndkb0VDZzI1bHpqRTFGdnJUUGwxcm02c0I3Q1ZKbThTQ1NRaTI5VEVQQV9jdXk3eE11aDlxZXZScmlPQm9hTk1yZEpITk9WOUN3LUVtb1I0Y2ZtSnZnUlA5MG1lRktCcFVqWk5OdlVsNEJaX2RPWldRenNGWGFZSHJTcC1SaHVDMnlRVlpkUS1RNmhVazJreEJfYW1QY25nMHJjMmtkdXlrcjNn0gHAAUFVX3lxTFBBUzhkcVBQSzRuZ0pSVjZnRGZUNWdtMEFQbmtVTDd4QUtZM3h0R2Yya2d6dHZtZlM2dDRQNDRGVGRxbkI0WEZRSWdMRXNzWG1zTmM5aDBNTm9oVlNyNkNPWXR4RnJlVFBZclZPbG9LSUpUSVlOVmI5STlMeHFjdTJ3Ty1wc2ZOSVpXYlpXeUV0ZHN0ZEJJTFk3d2NjTG45Vm1IOWFDTHg0bzEyVGRYdVg5Ync3aGo4WUVmdXB2YUdTYw?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-11-26T15:03:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "A MÁV is érzi már a havat, pótlóbuszokra is szükség van",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFM5aGdWSWI3TE5fekFNZFZSWnM3UHgwVDBJQ2tWRVg0Qy0ybjEwNUg0V1c2RThNRmZxRUQ3aVllLURxSTdkVWY1ZjlESkxkejJmMHJmc0lLUzBJd2dOTmctQUxxQndUZGJaN1BIVkFUOGFHOWdJV1N2TXJ2bkpkdXpDSFN4WHdTTmxrdGc5dWh5alVpMUZ1WGl3?oc=5",
-      "source": "Infostart",
-      "published": "2026-11-26T15:01:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Aláírták a jövő évi kötelező legkisebb bérekről szóló megállapodást",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLXA5ODBZSzhObkEtX2FHSDdmQllaOG50UzR0bGlFd1FQZXVkUWsxNjd5aDFQcUxzRWV1R3N3emd6NlItcmU3bnNfOEwtSEQzNEUwdXVnUWpzMDNROVpRcURDRUJYQmRSZlk5Nkp6czFsV1RNWFV3TzhRV2hWYkhkLTJKUk1INWhyYTNFZGF6V0Exb2tLZXVZ?oc=5",
-      "source": "Magyarország Kormánya",
-      "published": "2026-11-26T15:00:53+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Visszazöldített Hősök terétől a 3-as metró meghosszabításáig – újabb fontos projektekről döntött az FKT",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajRRRl9DRE10VlhfVjhUZ2dJSXAweTVxSVhrVXhkdXlWVlZLUEFDT1NfUnM4Um01ckFwTHBCU1FHTlpYYmZrYllBcDNPcW5tMUNhTm5XbjhLQ3lVLUc5RTBuYnJSNjlxQ3hicFozLWJ6Rm43azZucEpiR1VqVjJCTHlxdzRzV2pmdl8tZnFyUkMxd216YXNtODk0M0lvUTEwTG85RDJudGo1b3c2ZzEwNS1fTHViV2FXcF9WUURtclN4NFFKZmExQWpXTDJaa0lLVUE?oc=5",
-      "source": "Énbudapestem",
-      "published": "2026-11-26T14:58:18+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Vitézy Dávid: Előkerült egy videófelvétel a mezőkövesdi balesetről",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2ZWajIzVzUwVWw3X2VYQnVxLWhLLXp3djhjRFl2TTFHQ2wyVUNMTkxCX2p3TWt5ZVNnalZhT1luM0d4QlpsOWxWTUFMMG15SE5Ra2hNTHNtdlNENkVzcTMzOHpXa2dzcERITmFmQURTcHVwNm5JSmIyczhQYmdPdE82bG9mSmVCeUhMVUdIVE44TDFucFE?oc=5",
-      "source": "444",
-      "published": "2026-11-26T14:47:42+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Előkerült egy felvétel a mezőkövesdi vonatbalesetről",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVY1Y2VxenQ4TWhhVjFJb0x3RVZzdGMyVldLUXpuOXFUUnRvaVhBWk9ObENucUhEelVSQ1FNSlozTHVKNGNwU2F3U0IyYnY4S0JXSDdJTHluTEU0dXhvanFYbHQzcWR1ZXZJZWpKVjk4bGFjUVRRTHduV0lOLUMyTXRkbG9Hb3padTV3RWFBTVk3b29t?oc=5",
-      "source": "Klubrádió",
-      "published": "2026-11-26T14:35:45+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Vitézy szerint egy Volánbusz kamerája felvette a mezőkövesdi vonatbalesetet",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObUVyMDBNbkJYSmpYYXN5SVhmZUp0V1JmMUNkdF9sZlhBVFVLN0h3ajd1QS1KRXlWYi1tZzgwVEZXQmd0NC1qZG9LWGEydi1OZnlJM1gzSEQzSjJ4RDdGbnRMaHVROG9DVEg4X2ItejBSS3ppZVpzS3pRQjhkSV9CcEZha1pncllUVnh3bHVoRTlZblYzX19QeEk0RlZ3Rm42OWhvT0xSM3ZiTU8yUTRrSA?oc=5",
-      "source": "Hírstart",
-      "published": "2026-11-26T14:28:09+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Gazdaság - Össztűz alatt a kormány: Csányiéktól a könyvelőkig ütik-vágják a vagyonadót",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXhGMFN3OEVmWGNreFRqUE5YcmIwMlpWMmJ5UkF0ZHQ4RXBRdGpaNnNkQUJESHZVakVtUWhVcnRVRnlzRThUQUptSHRXSFZKSmI0cGNYckFKMlMwUTU0dnlHNWhFLVptV1NFRmlnSWFxdU9KeHVQU0I5ZW9RVllnb1pLbVFrRXAzcDBldEdJWVFwUFRFa1V0OWxVN1o0WXNBSlpmTW1JT0F3al9nOHFxRFRNdUNwcnVaODcyNFVQRlZWTUp0TENR?oc=5",
-      "source": "Index.hu",
-      "published": "2026-11-26T14:28:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Vitézy szerint egy Volánbusz kamerája felvette a mezőkövesdi vonatbaleset",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamV4LXNzMG9PbXp4VDZpMHRaSUlBMEZGT2Y5Mzh1MGgtZkI0d0t1Y1dXT2RkVnBYT1BqYTVpMExxQ3JQQThsX1ZNSlNweDVER0RFOFdPdHBRazY5ZTF0c09RVE9tYU9BaS1KNUlBZHBwN3ZjNklBMF9qNU96aEJmcmIwa1ZQaGVuYW1xdHlWVF8wVGFlSVBMWkoyN0syNGdm?oc=5",
-      "source": "Telex",
-      "published": "2026-11-26T14:16:18+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Sereghajtók rangadója: egy Dunaújváros–Székesfehérvár párharcnak mindig presztízse van",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkROTTNVblJsRTdOd09jcDFkX2I5Y0hxN3QzLTF4d3VZSktHUmtPSVA2Q1dqTHowZ0QtZ2NBeVQyclhaaDBvaVA2NUVSSlZDQmUxOE5Nd1htZzZYcFhKZUZMOXU4SENnMXZZbnBJYndBVXVlck9PUlc1TkRXeG1FTHJyQy1UVDNCaEFTT05sX2s?oc=5",
-      "source": "DUOL",
-      "published": "2026-11-26T14:07:42+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Cărbunaru: A pénzügyminiszter tájékoztatta a kormányt arról, hogy a GDP-arányos államadósság meghaladta a 60 százalékot - AGERPRES",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSzNsaUJ5Y1lvN04xY0prakhGeHlRM1JvWVNuWWFGa2VBdEJJem9yT2xxYU1laUFGREplN05sV29Wd29WcGtZVUc5b1BTVzR4b0FyNHl1aWYtdnJ2czhNQTAzajJNNTZQMmxFRXlqTVh1ZnNVY1Q5Z1huMHZGRll6OUFidGtGaVlHUlJYRXBtOTlQaGF4VTFVTnJQTFE1ZVFncDFRMFFkdEJLREhKTzdWTmVXbWRLOWk2QUg3RDB0R3plNkppbGgzZkVzOHNYSUpIMUQ5V2lRbWtzN3V5RkZUWQ?oc=5",
-      "source": "Agerpres",
-      "published": "2026-11-26T14:06:55+00:00",
       "summary": "",
       "image": null
     }
