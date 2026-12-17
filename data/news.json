@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-17T02:17:31.381856+00:00",
+  "updated": "2026-12-17T08:49:11.862110+00:00",
   "articles": [
+    {
+      "category": "Külpolitika",
+      "title": "Külpolitika - Ursula von der Leyen: az EU üdvözli a karácsonyi időszakra vonatkozó tűzszünet hírét",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblJhMzBxTjNIR0FWNWdDWWlHX0lrSGNrVjVwVUN1UjBfcWxQRVBOeFowSWxEa1NTTURQbGVrVHBpMVMxOHZDUDdvWFBTTEFqQXZGWEo3cEpLZXZZaGVRMUdNVFhaNF96c0ZkMVUwYndpY2ZKc0VDc2U2aHgzWVFhOHBXemtEYlhVY3lpSDFJaWJlVHNJeEYtRlU5Z1NWUnlhZnZxSjVGQ0k4M0JrN2pkcVdKVmYyeTlC?oc=5",
+      "source": "Hét Nap Online",
+      "published": "2026-12-17T07:13:04+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Egyre kevesebb Volánbusz vesztegel alkatrészhiány miatt",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2p5ellUdDlJQURMZ3lFUlcwMl9oQmlMZGM3dzVMOVc1WWtfWGhMQVNTc2V5WFlxVFhpdzBDeTV1cHJDeDc0LUFERkRFVlZrbnpjS1RxLVFjUVc2Q0ctUDRNZzJPa2ZITy1raVdWalBJbHVqWjhoTFk0Qzg2aXJEaE00OVZLVFo4VDhzajNQU0dSY3VIVGNRY0pfUQ?oc=5",
+      "source": "Autopro.hu",
+      "published": "2026-12-17T06:22:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Elfogyhat a bizalmi előleg: akadozik a döntéshozatal a minisztériumokban, gyenge maradhat a 2027-es növekedés",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzd0ckpadUZDV3VwWktaN1A4VXZlS0RDZnd5ZzBpYjNtTWF6ZDJkdW85T0Q5d3F1bzJXUWFPbi1RUWFzV1AweVZlLXA0NFlQQlFoUWdNOGVnME12MzdPWVVBalZLZGd1QllJUzI3RENObnY0aF91T2VwTjRzUkVITU9hVU9rc283ZjgtT1UyMmNCaDhwTDg3dVlMNDdxXzl3cU9vb25TMjlST01sd3pTc1pwSlNmMmNTX1hVcXZqOVNYZFM1MG9ud01Saw?oc=5",
+      "source": "Alfahir.hu",
+      "published": "2026-12-17T06:18:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "A Bajkonur kozmodrommal rendelkező ország holdkutatási szerződést írt alá az Egyesült Államokkal.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjhkTW9JNm03QVNpYVE2ejJaQWg1bUEzWno5UEZCQXpHTEl1dnRab1BoWndONWwzWEQ0SDRBM19oYU8tZlQzVEZKc09RdGdZUzN6YklQNmpTTlZNdXZLZ3FUTGRFUnVaV0UxTzB2XzVwYVQtWVNCSkpGREJvTGlENWRyVUJpZ29ZN3lzLVJTYmNHVTBBeGI4?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-17T05:35:35+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Kimarad két reggeli S60-as – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYU8zelBzSGVSUWdtRmR0cUo3VFpNMUJJbXV3WHQ0a20zeUVWdkpOaUY5LXBDSjkzWTNPVnliSi0xbFZkcFQ1aUdRc0owX3QtVjJhbG1jd2t4d3QwYTg1ZlVfQVM2SWpjYnFiV1JISGtsNlY4OWt6NmFXWTAwblk2YWxHbVN6Ukk?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-17T05:24:04+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Outrageous reason not a single piece of track will be laid on California’s high speed rail this year",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYm10dHpPSERPcGlqdFo0YzJvQURrTjk0blBKaTlXSlVxQzV3MXZuUndVbVpGYU9Da0VqZE54YkN1V1pId2hWMWUzVFc4b2lTNldhWUVoU2MyRGd4YjRjUEcxZVIzOUNNcHo5QXVtdnMtbUV0Y3VYRk50d0hVbnp5YThuVWo3SGRPcWJTbEZKcWN2Wk4xRm5CTHZreDVsZ3RqSnliN29hS2NkZW1ROExYdDNzVWFvNEZoM1pEWVJ3?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-17T05:04:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "California High-Speed Rail Authority dodges question on 2026 track deadline",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTFI5VW9KaWZRY09TWUdLZWFManJYellvV1RvaWxPSTBiQ043VWRpcGxtT2E1N3NvTG9ULU5NTFJjaXNZWVlHQzhyRFBWQlVmQmd6WjNSSDIzN1cwTEhaVGVtZllwSVRyWW5FWWtoRWVGNTNmUzNWUVZnOElIUF9uSExuV05oNXQtUGtBTVcxdnIyc3FiZzh1dzIzVmZsYjlNaFVWQjZsU2F6eVp3SmRKUXBGaktJajB0cUppV3ZVYlN2NnBldzBIRXBxbUg3c3dTOGFqMUtUbTVYZW54aXpVZWRzTXcyWWptX1IybVhtbG1URzR5YnhUUw?oc=5",
+      "source": "cbs8.com",
+      "published": "2026-12-17T03:20:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Downtown Fresno businesses concerned about high-speed rail construction, upcoming road closure",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ2JrbXY3blRvS0g4VEozTEU4d0cwNW5KaGV4Y01PeGdjaS13MWV6NkJNUjNxeVhkNkNDRVRYWUZHU19JX0M0RDJhcFdoRy03VzdzQXdFdXFUdW9DdUVFYmg3QmtFMnp1ajB0ZThnOWtPeDZnUk1nOEgzUWUtdGxnTjczSmJWajVfWndqYllTRk1HUmNtYTctOERvYWdKb0gyOTN5bmZLQUp6OWJrNVBsS3JrNlQzb09YXzRzd9IBwgFBVV95cUxPZWhsZG0ySFNkc1FzT3p5QmFDRXdudXVHNF8wLWQyMVZvR180WUlOUE44ak1BeE9KLURaQTVKUEZQTjhUcDdlenI0RFM2NEl0RUNxLUF2cmdXZERraWllLUs1YUVTMUpRRmVvZHNGdzZDNHpRMzhvamQ0Zlkwd1J4X0hkcm9pUEo3d2g2ZWZzRG9YVExwWXRVb0FDX1lNdVgxQ2MwRkIwazk1SHhHaUh5UzhkamZoMHFyT2F5NWt0NUM2dw?oc=5",
+      "source": "ABC30 Fresno",
+      "published": "2026-12-17T03:14:46+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Downtown Fresno businesses concerned about high-speed rail construction, upcoming road closure",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYklhbDkzVENic2dMS0toZ29fUUpKeW1KZDB4SmlyYXBFVFhrZ1lnODRuNFVoLXpCaTVWakdnYVpabmREeHZBSHdKTVN0ZXJZYUg4Q1d2RXFIa1B0OG5KeFBiYXNTdHRMeG1PVTlXbGMtOUtsZmNVczh6ekZtYmYwMVpVRHNBb0s2X1JHZzA4dk1MOXp6S0doaWw0alhaUTNSblpjTU56bEpYTkZCSzlLRndsWTVmazlyNjg4aERR?oc=5",
+      "source": "ABC30 Fresno",
+      "published": "2026-12-17T03:03:29+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Boston Bruins - St. Louis Blues vonatkozó mérkőzések: Élő Jégkorong Frissítések",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2c0dlpBNmtjR19uWkZ6VW0ybFkxZ0dVUHl4TzdtZndhX3VfcmFNd0xJT0ViZFhlcERNMlRTTHdpQ1hBMVNKY0hfejc1LVdJS0NCalFCNERiSlNjMUhObmVKNUs3OUF2X3ljaE81MVdUYjVMRUxadS1JNUV4YS14YktyWW5QOUZZYkhHMG50SV9lc3lLMGxTdTh5dThnYW1RRzZTbDRpLURqS2V6?oc=5",
+      "source": "Eurosport",
+      "published": "2026-12-17T01:41:53+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "A folyamatos kihívások mellett az amerikai infláció csak 2029-ben érheti el a célját?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3A4Y0QxeEFhQ2Ixc1BFVV9OakY4RVJNT0g0SV9PZ1U1cXBjU2I0S0IyVVJfTzJxSnNaNWRnZm85MW1TelkzUGtZbS1jWkhkRmF2ekZxZDBrQm1XaTN2YW05dXBUQUtnSmtUcFBta2x3WWJkeXRWY3pZUkY5VFFJWEtLSktqODVnY1pLR0IyZ3c2Sjg1aW5zTVFFMXFwZw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-17T01:36:06+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Nemzetközi vasút",
       "title": "California high-speed rail faces another delay in laying first tracks",
@@ -12,9 +111,27 @@
     },
     {
       "category": "Nemzetközi vasút",
+      "title": "California high-speed rail won’t meet target to lay track this year",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcktRS3pHR0M0LWU4TEhTMUt3NHo3LXZwWUhzaUlpRmJCT1dtZzl3NFpLbGFFei1lZmFKcU1jUUxBVUkzOGN4RnFXaDRSVGV0SzlXdjFVNktZM29DWlRoeENqVjlVOFl2VnpESC1kNVllN01VVlVtb2lXTW14d1FsM1ZOR1ZNc1N5amxfcXdTTE1Yc0kzYUx0NHZGQ0R4TjdfZzB6anM3YW1kQkwxakU3b3hVXy0yNGpQdloyQ0J5dHhhZDVhSEtxSFpsVG9WNktjbE9LblNZdzlzR1FOeEtvanRweVE?oc=5",
+      "source": "Bakersfield.com",
+      "published": "2026-12-17T01:19:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
       "title": "California High-Speed Rail Board chair will not acknowledge project will meet the 2026 deadline of laying the first tracks",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVXF1d21TNGdKUWQwSzR6U0l4cW9YVlBmTksyZUJnd0hoOUxYOHA1UFV6NXNKUGozR2dqdlY2dHowY2p6Vmk3aW9QODRxa3ZGVTFxV2N4MWhYT05FX3hnZUZYMGFLVFByWWY1SGtSM3JjLU5FalBTYWpaSjFMWEZhdUhXMlNJQldYZllvMW1lVkpRTXFOTXc1c3didF9iWnVqR1pjcVJ1NlBVMUNrc1dVUG93bGlTN0ZLM09valRGUUlPNkdDcmowdTVGVnZ4MnpYSmY0MVJfd2RmdDdIX0l0UUNtaTRya2REbzhYcE1Va1V4cjlVTnJXdXpLUEJ3a3hkSjBldWpDakJ6NThMQVAxZ0dJZm5rbWRaSUp5N3hDbFQtSTNxRzBqVWZZTktYTWpGdWxES3I1RWtWOGhWNFhxVXZmeXJ6UQ?oc=5",
       "source": "ABC10",
+      "published": "2026-12-17T00:40:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "California High-Speed Rail Board chair will not acknowledge project will meet the 2026 deadline of laying the first tracks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmJhUDltZkQ1d0s3Vlg0eExXUm96M09sY2Z1SjU3QTBNNHplbmUweFFPY2ZvbmdNdDRBUm1mMEY2WGdMZXo3dXhtU3dFYV9ja01ZMTJhRzBlVjA1NjExcHJEUmJ1LTJSdURzVHlnX1lYTHltTzhleGx6YThYNVQ1SjlHTDB0Q1RHWnl0V1RPMA?oc=5",
+      "source": "Yahoo",
       "published": "2026-12-17T00:40:00+00:00",
       "summary": "",
       "image": null
@@ -52,6 +169,15 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3VLWlktazZQcDgzYnFwYnQ3cHFpcDJva3g3X3NKTnRlN2JNLVN3TGNNcnpSSnVsYUo5U2FIZFBBRC1rWlR5RVUxLWN2T1NQWmNud0k2ZWxCWjhJeDVJY0tpUGp5VXRVM0hBLXhJU1RudE5qZ2U0ZU5xdGFLY3QxUWMwa1U3SEVfeXR6Z2dYYjRUeW14dERpMjJEM2tQOTAyUkpaODNaOA?oc=5",
       "source": "LAist",
       "published": "2026-12-16T23:00:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Pótlóbusz néhány süttői S74-es vonat helyett – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkFaZGRfUVlzUHRmdGxXdDRfV2hfRmltcl9jU0lJODFrdUUweWNmRG5QTXJkaC13MThxQjhIbklWY3hxRHB3NEVGSTI0V1ZxOUh3Q0J4MDZueU9FdzdHUm41TEVpVko1RkZDNC1VYmxDOVg0Mmw3MERmVFozNEI3emJLRmRfS1N6bFRwQWZUME5jcGRnRmVCQ2dsanZfUGM?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-16T22:53:06+00:00",
       "summary": "",
       "image": null
     },
@@ -146,6 +272,15 @@
       "image": null
     },
     {
+      "category": "Külpolitika",
+      "title": "A történelem hangoltsága – Gábor György könyvbemutatója",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWF9rVDB3VjFRWTB1ZnVuUFlhMXBLeTQ2Uk1RMG5aaTFLb3Y1TmJpY2R6aTJmYWh1R2FwN2NRX0tlRlEzTnFnQS1DQ1Q1TF9hR0dvTzFUVUJqRFNuRWlYcnl0NjZtTDNtRXpDY0JXcEtTWlh5cjdKUTZhZWtmSl9tNk1UczUtYXkwM3EyT2JJVHM0a25RbDdhaDZEVQ?oc=5",
+      "source": "Szombat Online",
+      "published": "2026-12-16T16:48:54+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "MÁV",
       "title": "S431: pótlóbusz szerda estig – MÁVINFORM",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUVTcWxoMUtEQUVCQmNjVXVhbi0wZ0hXZ0s0OVB5dEhBVVl3RlF0MDM4Rjl3Yi1NRjNJNGc1MTFtd1ctT3k3TEhnendKN25zZWV5WWlpYV9IMkZXM1piMEgzY3BDUHV4UERYWUZpSG40NDNTbkhxaHRhNExnZVVPd0hWX2Ewc2o0?oc=5",
@@ -196,6 +331,15 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkNqOWI3RklSTFdYMmszTjBibkdlR2p3MDcwUGxLRnFWbl8yaUdXend5YjVyYXVQbFFUV0xkMnpydUZZU29qRXhUV0pVZE9McldIX2ZzYkttby1KRmh6RW1DVlVjMVZlSlhlNzFCRXgyQWN5SjFZckwzVGtmc0Q0alRmTk9UVzdjVEI3TkloN1d2TldETXE1dllRNkVTQQ?oc=5",
       "source": "Forbes Magyarország",
       "published": "2026-12-16T16:00:11+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Durva karácsonyi ajándékot kapott a magyar kormány Brüsszelből, indulnak az új eljárások",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRm9peDFZS0FkbTJyM3VxTDY1NDUtRVUzelFUYThyc01YS2ZLZUF6OTZ4b1pkekVHbko4MVRBNU1pQlFjQy00TTdNRUJFTXROWFN6SVhXemUyeWNZTGRjeHNxUjhPT2dMUDVBUE5Ra3V5SzFBS1RvVjhvNkhBeGgtSGZuUHpGQjRWU0JLYVhScm91M2FieVR3VWJIODdJalNrRTFFLXFOOHAxYlpRTjdrTHhINjhWMHhlcTJMZXh4U01rWjBSVXBUaVJCbVFJYXhkUUJSVXZaeHpvSW8?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-16T15:59:00+00:00",
       "summary": "",
       "image": null
     },
@@ -277,6 +421,15 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEJOVkZDdXFSNEw0UHFiM1dXai16T01DcEpOcW1yN2lkV3dLZ1JxaUR0ZjQxZWs3TU5ybFlOM3ZaYnkwMmJhbW5WYzBlT3ZHbUdLVGN2X0JNZXFSM0JzQ1BmQ0JsTDZDYUNURlktSklLdHhYRVBCSkNNOUNMQWowR3lZRGs2bXdPTV9qQkRKSnZUYVlCZkkxTnJFY1JwZmpnZmtfZ2xZVGNNX291cUxiTzdCeGQ4blJ1bWpNTzVweE1ZdXhvMDdIRnFDTzdybWJwYVVMMzY4T3Q?oc=5",
       "source": "Kontroll",
       "published": "2026-12-16T13:01:12+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Nőni fog az infláció, hektikus a forintárfolyam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemgza19YNk53NDNMWjc4d0tZa0NRN1oxeXZrOU5KWHUwc3ZnTmNkaTRldVJiSlRCMFJEc19vVmVjenljMmVZTEJKZHRodXAwMHNGeXdXR05xZV9aQ1haVUJIaFNmZ1dUbDlwaTMxQTVuWjZGY2hPR3ZQaEVRN0ZlYUJYcEdnRXFLZ2VV?oc=5",
+      "source": "Dehir",
+      "published": "2026-12-16T12:44:36+00:00",
       "summary": "",
       "image": null
     },
@@ -443,6 +596,15 @@
       "image": null
     },
     {
+      "category": "Csillagászat",
+      "title": "A NASA űrszondája a helioszféra eddig sosem látott szerkezetét tárta fel",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVlkNl9acWFxa0E3TV91UTBaeEFla18tNllZdUlCT290TkQ4akZLZWJ5RnhWSmJwS3hOblVhb3VxYVoxWFVCd01Eb2xRWGV5WktteUNRaVRiUzZ4Rk5yVDNaVXE2WXVRRVgtbUxNa3g5N0RoTkEtb0VTalc0czdqdER1ejlSYURza1VHS3FnMXo4N1HSAZgBQVVfeXFMTlcxMkQ3bFFoMUFKOXFGbEg3UVF0OWpQaTU4amhheUVNUGdWYVl3cllLZzhmNVhBV1NWTm40R1NSZHRzd183N3o1X3ZwTjNnREZoTm8tcWhsZzhrcTZSV09BUDhKVE5ib1EwRk1tNzZ4dW9iazVRaWxmZkZVY2Y4N3NRWFhoS190cU1SZHVKc3RfUEJKa2diTjA?oc=5",
+      "source": "Fess.hu",
+      "published": "2026-12-16T09:38:17+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "Hittel és nyitottsággal – Baka András köztársasági elnök egyházak vezetőivel találkozott",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONnFZUHVUS0dXczFTV0pPTklFYWcyTmpKSUthNnA2T2hFaGxCaXdvREdsV3lGcndvdFVHY1I5bktJMjJnVFN3ckFPT3JEN3hHR2JEN1BtLS1vNE5pZk1wQ0cydjFPZ3BCTmRVT1VVeUZ1WFNUeURqN1lDa1lmaWgxaGNyVHA1dUktVjJlQy1VZGhXWUhRT3B1czFTUWdHdUdOaUM2UUZSNUFsMmlMUlR6ZXJhV016VWlBZ1dlWjZ5N00yN0EyTG9KWDZrUTV3UTN4TzcxcHhpWWpxdw?oc=5",
@@ -569,6 +731,15 @@
       "image": null
     },
     {
+      "category": "Jégkorong",
+      "title": "Svájc - Németország Összefoglaló: Jégkorong gólok & Összefoglalók",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXZhUzlOT1hEbEJmdlN5VUhSTHBYMFR4SDAtR3hWSzNyQVZsUU5ReDA3T29sdmdFNVVuOHBWcXdQMGxwOHVMczhUdDVfTFJobDJiWGtDc2Y2T01DWHBTYkpYMmV3NlJSME5YR1ctTzJ3VlMyWmp6TndOUG1kQXZhRWhtcW9xSWNndkhuV0lkWXdqN0h6SDB6dkc5RQ?oc=5",
+      "source": "Eurosport",
+      "published": "2026-12-16T06:28:52+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "Újabb hatáskör Brüsszelben? – Saját hírszerzési egységet kapott von der Leyen",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjdzVVEtZE50MGVLQnRDb0xZaC12bHBfV1VNckxTSVlSNlZzWkF2eUZoNUJucnVMYVhyRGpzRFY4QTZYVWhYSTNLWEJXbHh0QVJmUExTZTU5UU5QM0hVa2EtUWJ4cW9Fc3QxcV95TkMzZFU3Z2JWRWR4VVMxd2UwZEhheHNKSzFvWUw0SWkzR1FWcVdfNnhVaVNWZFBWZWlzUGc?oc=5",
@@ -619,6 +790,15 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1pzMWctOWVWUDc2QjRhZko5XzIxd1F5Z242Q3p4RFlvT2pmNG14Z0pxN3NDU0RSMnVWaFFyZlV6YkxTZXlqZlJpWnN0MVM3OE1yNmRtMlRjTm4wY250VmFhb1Rzak5mSnMzNEI0Q19iMWRfRlRUbmNGdFZCcGVEaGxxV2lIeksz?oc=5",
       "source": "| eduline.hu",
       "published": "2026-12-16T05:19:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "A NASA által nemrégiben közzétett, a Római Teleszkóp lenyűgöző képei valóban lenyűgözőek.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVUMW5JNC1OZ2l1TXhrMURHYVpQZ1hfQTlWMjdlU0RzZHoxTzJLTlFXNjFWUDRleDB3blVKQ2F6THJHWnJwbHZkQy1NZ2xYcTNoeGFyem1KbHRHd3dtMXN6WEktUmlQNEpzQXhlZnZ3emNMc2s0RE1ZY1BjTWhyZUFZdFQyelJKN2g4cWJpbmtqRlBGZ2c?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-16T04:39:26+00:00",
       "summary": "",
       "image": null
     },
@@ -925,6 +1105,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVlKQzExdWJQRW83SC0yd2FIdTlHV01KVEJlWEM2Z3FvMHlfdGRBUGNQVzBWdUdLeWctLUNZcTVCRDZlOUFvWlBnZTlwVi1pMGRub3lJSmU2SDJrdml6dEZXNkd3R2RuNDdnNmFSa1hLN2NPU2lHZ1VnVm0tTW9PR3ZwWFRGYkZac0FJeXFtWGFLcnRJTEE?oc=5",
       "source": "Vietnam.vn",
       "published": "2026-12-15T14:32:35+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Nagyot rontott 2027-es előrejelzésein az MNB",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVXFSYzdINFAzNU5pTjh0UzRQTFlBYzBYekRKdV9LZkIzTnotcmgwMW5DaFNNbi1zOEw2bEhSLVBYX2NXUEp3S21KVU9ZTFBIaVktUzdpV0x3WDJQMWhrWjZoU0NUb1pWdF85RmhnaVJWdi1MVXJKeURiaXc2ZTVKU1dQM3dUMTFzZFFGWmg5VWNkQUN2UW03X2dB?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-15T14:23:00+00:00",
       "summary": "",
       "image": null
     },
@@ -1433,6 +1622,15 @@
       "image": null
     },
     {
+      "category": "Belpolitika",
+      "title": "Mire készül a Tisza-kormány az egészségügyben? - Újabb érdekes részletek láttak napvilágot",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOekxmaG16Y2NfZnY2UkttSG55V21DSmRkVXNtMC1MNlFNMEMtS05ocmhzdGZ3OTBtNVljSm1icW9raVpDckF2QUVCRlRBOTRQbHZqNU5ZU3RJU3BYd0ZPTmlPcXF3OEpnTjVEMlZTNUdUWTlaZm5pLUtpQ1hMeGRjX05INDgtNkpoNGtKT2hkSmZCYjNxX2tRQ3pfZG5Vbm03U0R3XzZOVzVuUlBwNzBOOExsLXFXY3lHRGJnWVFPVUZIOU93NnVjQUY4eW1Qb1I3RG5B?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-15T06:05:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "MÁV",
       "title": "Új alkalmazást tesztel élesben a MÁV, búcsút intenek a dokumentumok személyes átadásának",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVpPajY2azJHZmtsX1QtTTZfdVlndW9QSmlQc1lsTjR0Vl8zazl3aGpuZEctcHBfRzF3ZHJCVmJZRkgtTmtraG1CUjBQeEJGb1hwQVBrSi1KSHRqMGphejBSTndJTTItYV9sWERHc0p2c1dKeS1SMUszcnhZbmpzN1Z0OHJ0b2tlOXpB?oc=5",
@@ -1653,6 +1851,15 @@
       "title": "California High-Speed Rail track-laying milestone faces another potential delay",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWE9wZ3ZtcGpiZWtwajA3MEtxQThZTWlnbmNBQnJlbGV5cVJpdHZVLWkweFJNRU5aenB4cU5NeTdQQmVvblpEd1I4bW14VGFKTVF1Q2FWWXNGTGRwRWlIbEd6S0VhcHV0Y1ZCQzBqNG81UGdOaHg4SkdicWx6aUl2N3BRdmM4elhUODF0RW1mQm1sa1JxOGE5cGtJRktCNnE1ak1FbXo2YV9zREhlUnVKQTNaaVRGTlV6VGYyNFlzcEVqakE1aEZpVUZrMHVtRGhLQy1XYk1wSk1DVElKVHdqckluTmNraG9Zc1I3eGdiLWdqT2dLSXB4OWRCTllmMGlOTnc?oc=5",
       "source": "ABC10",
+      "published": "2026-12-15T01:20:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "California High-Speed Rail track-laying milestone faces another potential delay",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWmV6SHZ6RGprWFc0UVkxYUljT0tCZEJGazg0b0pwdHZna2xqak5hUHZvS2FoSGp4dVVxV0RLNHNMclFpeVhOTkViRWJoWDRBOG12RFp2bVo2QmsweEo5NFE4WVZnYkFlNlRhM292TURBQjhoTHpZQkc5OHlDa1lkSEdxWGlQMGp2R1hZQ19LUmJMUEFpeE1JaV8yUXVVZDk0SUFHYVdiMmU5S212aDhzenpxeUcwYWF3U3lzc0V0MHlTM0xEbTJEX3RCOEZuR2tGeVpaSzdHdXg5NHdFRFVMckE5N285ZHNWQ0VuLUhYSXUya3ZKUkgyeUZULU0tQ3k5?oc=5",
+      "source": "cbs8.com",
       "published": "2026-12-15T01:20:00+00:00",
       "summary": "",
       "image": null
@@ -1973,6 +2180,15 @@
       "image": null
     },
     {
+      "category": "Csillagászat",
+      "title": "Elszabadult a mesterséges intelligencia: a NASA-tól az amerikai nukleáris kutatóközpontokig sorra törik fel a kormányzati rendszereket",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT0xQeDNMUUszeW5EdERXQ1lMNnNZSFQzVlhQeEhxQTJCV0ZQWHFoMm9HaXJyMDlzYVVSNDJ2eDR5aVpwWWpPZFREbUdCZE5tVjhZLWt6WGVzN0xRVkprLW9EbkVpeDNzTWRVYnc0UkRKWTJFR3VxN1ZYWUpOVG8xa3ZhTF93SXV5OHhWOU5VRzRWeGtZT0xMUGN5bkhSUQ?oc=5",
+      "source": "Világgazdaság",
+      "published": "2026-12-14T16:21:32+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Magyar közlekedés",
       "title": "Regionális BKK, nyugdíj melletti munka, gyermekvédelmi jóvátétel – elfogadták a törvényt, rengeteg dolog változik",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT0lwQktCVjB1UC0zVnFrWWFTREJ0N05JcnBwNXZjcDVYeFVFUnBwR2E5Y3NpRXZUUlQwLTlJUXplNjNUeFl3RWN1U215QUNYSGZncVF4UUJMWTdGR1lpZm5FT1hUQTVFWEtxaExoVWZlQWhVTkRhMk5mdHE3LXUtOXI5eDVpdW5Yd3F2Ny10Q1RsUEJNYy1vVEJWYkZCa1NlUjJuQThJcS1mQTBEdVVFbUpydzA3ZE9Nb1pIMXIzZHFPTENsSkhSdGhmOFFOTmpVNGlIRFAtN2h0Tmp2djFCRnp3?oc=5",
@@ -2032,222 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZVN1bmowR3g4dTBKUWxMTVlRNVBOYlBOTXlaMUsyUlF2cGhYaGN3SjJKSG9hdnlWQUpJZGpGMnBqd2JIV3NtUEFhV0JKbE4yaVRuUG90LURNdGFVTzlKdzlpRm5zTWVFWnE1ZzNha05pbFpVWW83elNKRWdvYVBudExqTzFQSW5lbUVSRlNmTWYxYWE0NzVMVThFOXhodkRURElUYTMtSHlUSHBPVjFxN0ZRLV9NRjhRQ0g2dFVpTHp6eWg5SFp5WjJPZ2JyTU0?oc=5",
       "source": "https://www.globalhir.hu/",
       "published": "2026-12-14T15:22:07+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Trump következő vámcsapása a magyar gazdaság egyik kulcságazatát is elérheti",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHdrZHlfU292b1c4S08yR1o5UmF3cVU4SXNPRFZzSzlMa1BFWGdkYy1iajllNTBZUmJzOEU1YkM4OUtyUXZfSVltYzc1SUlhXzd4YTVsY3hUZkVwUGhLQVFjdnhjLWpKWUcxRWIxVTFBOE9fb1Y3VDQwZnZOSTVrcnlLQ1J3bFZaMlBzWXlDTFBQZjU4MGlWZDd5YkQ2UnlJVzJpWFhLd29zM0dnZVJkUG83U1pUZ3Vha2p6VTAzUU0xUdIBxwFBVV95cUxPTFpPVHlqRFR3djhtY01pQU56LWFrVU5LVkZtbHE4Yk5xcDVWdmNkNGVWLVhNd3dyU2psVDJtdG9GZDcwZnpHUlBtb3c1VGFjOEtUc3VyNC11Qld5bm9waWNPQnB2dklwNHo2SW9YbjFlTDJ1T3dfU1pRei1xeXlUSVZWVTItU2hhczhSZFVFakZpeDlGRzBpUFBnbGsyWWRmajVYMEs1TWw5cXZyVkV6bkliMHpRbTFZT0ZEYU5ibzNfellLVUJN?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-14T15:15:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Tisza-kormány: elfogadták a 2027-es költségvetést, nagy átalakítás készül az egészségügyben, fogy a Fidesz",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXlmalFRX2NFeUhjQVlrZUkxRkFIWHl2U3l2eGNObC1lNHExd1dILXBuemVNRlJ1UXY4RXZXdEhTdEpZMjBDbTVyRFBUODZuXzBWbnRUeDhYemNVOFhsS2hLMkhGSVhsTi1JdUszc2NKX0pNeEk5ZzVpOE5rZFhlUUxZSDluVVBPaWRkdXl2Tk15bGtxdzJYODh5SzBWVWRSeGFrM3pjX0VvTWZ3bDNkREo4azE0ZEMwQkZBdFA4a09mRW5Yb0dFazIySnlpbTFyNzEyM281ZXE2Vy1jc1RV0gHkAUFVX3lxTE5QUUluTzhoQ1VrVFdSUzB2MWhkeGhlTkVPaTBESHdxOHpnajhpR3Q1eUJGLTNLdWtHWlpPRUVsSGc3Zzh1NVBweXZTN3gzTkhYYU5YbHdCTUkxVjkybHRLUzhTOGt5bzJLRUxzTmxqejhZOWdVTll6TUFYZ0oxV1g2SnpzdGRxYW44dVRhYUJMSkJGZjlUYUxKU1dLMDg2MkVsbi1rMW9rdGZPSmNlS1RJb2JURkVkX2FxcHhYdUhoM3hVYnZlNVBUbkF5TTA4VWo3SGQzWDB1aHVDamJGTmxZRjRvVw?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-14T15:11:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Trump az Ábrahám-megállapodásokhoz való csatlakozásra biztatja Szaúd-Arábiát",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDRlWXdxTzB0RWNwRkdiYVBhYzFVTGFuckdOUE1kNVdhVy0tTHNKME1jMDB0TGFrTUk0WGxaVEVXQkJhdUVKQm1URE1uUXEyVmRvak1NMzgtS3JUUmJvYml2Smxqa1VRNjhOaVREMHhTVWJ3RTU0OUtLcGhNZE1OdEhJRUVmUXRMVXU1SU81c3NKaWo4NzlEQU9mSDZFSldLNnFJYThTWEdKM3lnMmtJ?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-14T14:50:19+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Trump az Ábrahám-megállapodásokhoz való csatlakozásra biztatja Szaúd-Arábiát",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE1NdmNNX3RFbnpURHZRbDFBTm5NZDlwQ0FXZHVReGhXLWpzZU9TMFdvdzJzSkhmb0h4VGI3cVN0SHVxQjRaMTJVYnpJMzU3UWI4QUtIUnpOR09WQ09POHgxeGlrb1V3bGI5eU9BSjBYZkM2SDV3R0Y5TExOM2hEckZUbnFoT2xQNTdTNWRvQ29aRDVtQlFseXR6TE8tMnhmamVhaC1Sc0dydw?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-14T14:50:19+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Itthon: Hat ponton nyúlna bele a felsőoktatásba a Tisza-kormány",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1B4S0J1Vl9NZ3FFOEREcDJBOGYtQ2tpV3lIcy1lMjdmQkRFNDJxelplalpBUG9nU2pYTDV3eGN2NTVZZVhoN0dXMUpQVXJUbkkwZ1JCQnU3YVlDdV9yV2VPeEFtc0c3QzV4MFdCS3puUlRyV3RVYmNJUVBfZ2JKNQ?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-14T14:44:26+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Egészségügyi reform: így alakítanák át az ellátást 2034-ig",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU19pS3NVZ19TeDF1LUhLZVlQVnBnOU94djFKSnRadWwyTFhtN0VDdVA1QTUzXzdDaHdxRm84U1FKand0UTAzVVhxcURpMkdYZE5SQnJCWkdnUUVlbjFhTXJIRmIwS2pfX2Z2aGpER2pqc0t1QUp1dy1COXVVNWduQ1FDOXUyc3owQnBDSFZMOUVteHNsU1E?oc=5",
-      "source": "Forbes Magyarország",
-      "published": "2026-12-14T14:40:48+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Hong Kong to add 21 direct high-speed rail mainland stops, including Hefei, Jinan",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcDRQeWU1MEhET1VWZnd6Wk5JUjYyNGhUUTNrckdvODY0WF9fTUJTc1p1MzljeVQwV2hFLTl6ZnhNRXRfcUl6M0IxbTlwdzJ0OXhOUTRXMEYzbWs2cDdjUnljdFhyODVRNHYxbjdqMWdBMS1KZjJlLVB6RDZNMk4zYldNMXJadDhRcFdTLXJCS2NuUU1rUE92Q2dYUTBtTUVja2ZFZG9jcDVsZGl2ellmVEhtR1k3ZDZNdmh6OGlYT2RLcXNLWEc0LS1pNGp5eWd2RVlLSFQ1d08xQ05mX2RsdVlB0gHiAUFVX3lxTE1FbWtvaDdhR3U3ZHdic2dWcktDeTkwcklsSF9jd0pNb1lMMlQyelZKMjRhdFctYTRXNmRGOURvNEwtUG1hTGVjbGd3TEhvTldLTnRrcXNuSmxKVWlEMnliQ1o3QUdka1ZGalZvcmQ3TmFHV2xndWw5WFZGWjhXQWhpR1JjZ0VhNG5Wb1diT2d6MzVfNGcwNXRhcnhiaVpCMTUwNmJxdW01Nl9wZkNRN0d5dm91aXU0VGQtY2FKWWJ5a0NKdHpNS0dZTWp6cm14S2VZQnJyREE2OER4eWNmYmIzRkE?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-12-14T14:35:48+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Gazdaság: Lassult az orosz GDP-növekedés a harmadik negyedévben",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjFDbDJKUDlsZGhvUkp3d1ozZnVKZGFmQVJxMXUtVUFuWWJZdjlBU2lxZ2w2OWREcjk3MWp0RkRibDJPZGptVkJuUjZhUWxxaVE5bkxwZlBSbklJZ2pleU1OajlPeWxoeUs1cGFUeFJjcTlFMHZsSERGWnVfQm9pLUxB?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-14T14:17:28+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Gazdaság: A jövő évi költségvetést is eteti a kormány a decemberi uniós pénzesőből",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFJHemFURkFWMUQ4bTItWmFLSHI2VzNTUWxrTVgwSTllS3Exb3Rlbm9KQzRVRC04QU5LMlZJSm5Oc1VkU0FMc3Y3Tko5ZklSZ2JLZ2Z0dGVyQnlLVFVyY3RiMENlR0o1OTIxN1hVakV5Q2p3SWJ4aE92YnZ0SUNjbTRiRzNFdWVPVEZkbFlwa0Jrclh1VmlzcGFQTXdZTGp0?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-14T14:13:04+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Megállt, hogy levideózzák az autóját az újonnan átadott autópálya-alagútban, 3243 lejre büntették meg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUMyOVY3T2VZVHdiV3VHTy14U180NEhmd3VmNGU2ZEhmTXFQcXVJVnBUaHRYR1FXRlZrcDBvZHFSSlNhYXk2MV9fTEg3S2NNMjBpQ0tOa056NDV6S0tRWURka0tJcnVvamdYNW5NSFpiZFZEbUFJNlQyV2hmdXlwcXprTmZqVFBoX1RLbnB6azZNNEJsZ0UtX3VnVU9NdjZEZ2tHOE14a2J4eGhfUVpCQVFGQ2loQQ?oc=5",
-      "source": "Transtelex",
-      "published": "2026-12-14T13:46:36+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Izrael állami vizsgálóbizottságot állít fel az október 7-i Hamasz-mészárlás ügyében",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEs5V3cwN0V3a0tJRVR4WjdtTXFXamY5ZlF0aEFlRC1CX0NDNEpmb2QyU2Z4a0RJR2xuWTR2d3BPaFVESjJKd1dkM3ZhZ3FrQjhxWWZGMk1Vby0wbnFxN3BiNmtFWUZ6ZXpoaUZTY3NPQlZpSXVQYmt4cDhJWVR6VHdvcjJ3MzNlU3daVWdPcnpSekZURGdKRjV2YlB3bC13VFhmeEJ3NXN1SXc0S3Uw?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-14T13:45:35+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Újabb tel-avivi tüntetés az Eisenkot-kormány ellen",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWdFUkJRdEhudVBCTnQySlRkTmplbFZUdVJJX01tTUZ6WDVmX0xkQWx1OXIyUmhHaFIwRTVsVExGdVE5eHhTZHZkeElMdEVGbU45bFItdnB2V0xVZ085aFVtbWtLV1hrbVl5Slh3bU43NGlJT3pDazBreWVrRE9rVkpIQmh0X3NsNmVPXw?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-14T13:36:33+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Újabb tel-avivi tüntetés az Eisenkot-kormány ellen",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJRU1VFNm42aVRWaEw1NGtWX0YxYkpYaWMwQ2hZUWlMUTJGY2VqQkUzcWhMS1NudV9TcGVqcUsyZ2xrbTdGTHQ4UGpxdHdtVUJjN20zcW9MbHI4M3BqZlFnWmN2bEoySUxWRDllbTVmUmVkZDVYZnc0anpETURrbGJMSWlURjg?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-14T13:36:33+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Tech-Tudomány - Kevesebb mint egy kilogramm üzemanyaggal állt pályára a NASA új űrteleszkópja",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FcEZkdTlKNGtLeTlJR2xGTk52ejFjVmI0c202QkhHN0RMa1lFRFdQNEdYTVpGUi00UkNNZlpjMGFHeWhvY2tyWlVQaERRNnlobFdyc3YxR2IwOTVKcHl6Q21GOWExWl9OeUExa1RXUTN3VGlhTXRYMkdUSQ?oc=5",
-      "source": "Index.hu",
-      "published": "2026-12-14T12:50:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Az infláció több mint kétszeresével emeli bolti dolgozói bérét az ALDI",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNldQZEJTSjYzMVVGcnF2U1FqZTVnTm5sVC1FTUJlcTcyVU5rRGFLYzhBLW9ncU1haTVKRWl1bU9hLW81RWMwWXE2YkNKWU53Q0tZMUs0MExWal9RWWQxTllPTG45Yml4NVNHeWtqekxSMzRiczQ4cVdZQkVuWEtPQmo2R1p2RUlwUjJqWUg2amI3U3RxZUZ6Y1VnT0E5dnk1?oc=5",
-      "source": "Store Insider",
-      "published": "2026-12-14T12:35:32+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Hová tűnt a német gazdasági csoda? – Lassulhat a gazdaság, újra felpöröghet az infláció",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWdRV3o5U3FrOXVDRkh5bkRUb3c1eGFaQm9CNXA2bmk5OHVpX2V1Uk1scVduUXBoV0R0X3RzYXByUDdtaXBXYWlsNjFCcEVVa1hfLXNxcFBuUl9SaDd6WE9aUXVyWUJpd2NEdTgxUnB4VjE3aEJBNnRwWWNHLU5jcWVjNTFQcU96TGd4XzZyd2lYamJ6MlFfSF9YeEN3YkNvODJxZmN5STg4di1uVk4tMjZkSmpEVHc?oc=5",
-      "source": "Tőzsdefórum",
-      "published": "2026-12-14T12:34:40+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Jelentősen átalakulhat az autópálya-matricák rendszere 2027-ben: jöhet a 365 napos éves és megyei matrica",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcE54RXAzTjMwTjR0dXpUTVVTU0NEenVDSDNBY3p5X2FZTFJTdXBKTXkwTjN3aS1INnR3ck5BeG1pR1B1dXNjVVVUd1hSQ1ZGQjZQVVJkVE1zS1NBb1ZsUl9BQURXWjFjdUE5NEVhTGIwX0FqM1RickVGM3NjandDRnE5MFBxNWdZcW9KVEZBcmkxNUROQUtzOWQ1Q08zNFRU?oc=5",
-      "source": "KISALFOLD",
-      "published": "2026-12-14T12:32:09+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "A MÁV új digitális szolgáltatást tesztel élesben",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pWHdEcHkyVzlJTmFrV1NpZnpwLVJLUWt6ZTUtRWp6cmo0Y19SRWEtLW1vVDZfWGx5akhRZTlsaEpwNVJyYmFRTnJic0d3X0RZX2JYbmFhQndoQkhaX1lfb3ZxbmFLNENucHZlMk5zN19WMHFEdHBV?oc=5",
-      "source": "AzÜzlet",
-      "published": "2026-12-14T12:29:22+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Novemberben 6,74 százalékra lassult az infláció Romániában",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUS1YQXlESzNaMmRobWMwOW5SOW1TTmNRSGo4cVN2U1NEUXZWYlZOeHhHMlhEa256ckZiY19rM20yWXdjZ1VUcmVSMUZFVldEQVVUeWplZ01uVTQzcmtpUFkxUGZBX0Q0bmZJZWZqcFRwZmoteWFleVdvQWg3TER1VmRmb21FajlhQUU5b2ln?oc=5",
-      "source": "Trade magazin",
-      "published": "2026-12-14T12:20:11+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Lassult az orosz GDP-növekedés a harmadik negyedévben",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0dNNERUcWM1N21vVDBTaWw3djJhc1NEYmJzSndGa0VSc1dxc1M5QzVqRktiXy1QcGZuV2tlMzNfSFJGMmhNLWpBa0xtREFReE1qclNOR2JBbmVwcjVoX1ZCRzctRHd6ZUNiMnJ1SE56NFVBUXNoQjNQNmRkRFNkd0hwdUtYemRRU2xzUkZUc1NCYUQzZUlWaEtzT3JpekIwS2lHNzFDZWZ4SHpp0gGyAUFVX3lxTE1yZjdJYlNZN1E3b2tyT0ZldGkwSDJZM0dmZG9ybW1rWnlrelZiYXlSQXlRTE1sUmhVMGQ2QVdZd3ZCemlER29ibXR4emY5WmxGLXlhdGxpbGMyQUpxaHpxMVg3NEIxeTNpZjFuNGIyYmJycTR6dFlZemltQlFMMlZJSTNTaWxaX1NyOFpnRWY1XzM0azFJMzZ6UGs5djZIMFlMVXl0Njh4WjNVSkFFSExYMEE?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-14T11:30:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Hong Kong high-speed rail adds 21 stops and Qingdao trains",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc05ZN1ZLMkdEb1BuRUJYVlBlbXJPUWxRYlZfX1otblo1cUp0dWNIY0hxUmstWFVTNjg4ZWR3VE5YM2JubDZZMW5KV0dIbzdvRmFTNjJUTkVwTnR2Y0hFSW13VXlHUW5abkdUakJBTXJvVGxmZlRuaDdoTWhUYl9SNE43X05vSENDcmJpM2F1Yw?oc=5",
-      "source": "Railway Supply",
-      "published": "2026-12-14T10:53:42+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Új kezdet Izraelben, kisebbségi kormánnyal – Szakértő: Netanjahu „minden hájjal megkent” politikusként célozhatja majd meg újra a hatalmat",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSE5qWUFkVW82dnRaVUpOQkVkNC0yYWJhTGVab1dOM0lRZzE5bnMtVjZhY1Q4am9oUEdwS0lVUl9RUVNtN01idXp5dHlqODJlMENYU0RWblc2eXYtZ0ZTeEZOVldJcHBvS2tITG9iaVg5V1Vpa3ZhcmZibTlacF9lZ3IwZjdfbDhEdDQ2U1lwQVhaNXhaWE1hYkVEYTJLR0FJLVR4RWJKNDMyYk9uUHNzVkpBZUNhTWpBMHduTGk3U3pIdjBORHdoY0duOUVDWDRDUFBmYXRlaTRHUDRBNmtUeVdEeHhId1BSRkRiaTlURXZEc3lwc0J6QnNLbTlzcjZFTWc?oc=5",
-      "source": "Infostart",
-      "published": "2026-12-14T10:32:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "A lakbérek 38, a gázolaj 35 százalékkal drágult egy év alatt, miközben az infláció 6,7 százalékra mérséklődött",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGJLTk0zZHpLSy13ZW5KLXpGRlZJNGx0aVhvQmw5LXZ0RUNwWFAtRHN6NVctd3FQMXZmUFQ4aWgtcVVTRVZHby1xcUpSNFQ3cDNwcnEyTVlBUVRqZVplbmVLNi1KVEo2Vnh4YTRFMklkbGJTSWs5MEpOT2NIV0x1WDBodDhJekNwa29ycGVYSVpCWktaYl9sZU5NRHBMRlVOY1F2LVkxTE53OUFNZHcxU1ZkQ1MtN3YwbzR4QTdpWk9TV0U?oc=5",
-      "source": "Transtelex",
-      "published": "2026-12-14T09:48:58+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Új szolgáltatást tesztel élesben a MÁV: így változtatja meg a hazai vasúti közlekedést",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPaUIya1BCeGt1Z1E5MTZKcmo1dWcwQk1fVGZYTndWTU5qTTliY0JrMGtaRGVCZUhyYzQ2cXB3cFlTdEp1NDNBTHIxMlhlSE43a2d6Vl9xSTBJTEd5U2hwRWQzaHo1UWVscl9OVUprYWVKMEFTVXE3dA?oc=5",
-      "source": "Femina",
-      "published": "2026-12-14T09:47:20+00:00",
       "summary": "",
       "image": null
     }
