@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T21:05:08.927454+00:00",
+  "updated": "2026-12-19T00:30:00.819236+00:00",
   "articles": [
+    {
+      "category": "Magyar közlekedés",
+      "title": "Hivatalosan is az államhoz került az autópálya-koncesszió",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTl9fWXR4WWtNRnhRaHVrdWYzMngzaUtXbGhXclIyTThuS0VweEdzQ0syaHV0ZVBEem5jck5NS0FNalFZOEVaRDRWQ0taZEI5dmg5TkFjeF91eE5QVUNYYllaZkc3YUJJVWlEalMzT3RXVmp1aS1UQTFEU3Fac2loY2c1RGhUX3RYN2l1THlXUFZtc2NiSGNfdUExblJvQQ?oc=5",
+      "source": "Infostart",
+      "published": "2026-12-18T21:59:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Külpolitika",
       "title": "A szélsőjobb is elment az egyik utolsó francia holokauszttúlélő búcsúztatására",
@@ -30,10 +39,37 @@
     },
     {
       "category": "Magyar közlekedés",
+      "title": "BudapesTrend – 2026/12",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSDk4S3BqMU1UQURPU19Pdlh1M2ZiaVhjSmxKeC1TNHh6eW1PWXQ0ZXBtZ1VrODRkY25XTHBKN0lRYkdGa3lIeWZUa2N6bXNWSU1MX1NsbFVZSWVwWTZnVFg5cXpJSjZlWERjWkdCWmtEZ0NVUkwzRl9SMlVNSkhQdUFtRTNVdzlmT1ZVaXN4WQ?oc=5",
+      "source": "BKK",
+      "published": "2026-12-18T20:33:19+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Drámai küzdelemben kerekedett felül a francia kormány, sikerült átvinni a jövő évi büdzsét",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWGdvbUt4RDh2RlhhTHZuYWhMUWk5R2EtWmgtbXFuMUxWOWdFajFtV0FRdlMyTjFzczBfVmhqMUg3cDRMdVp2NVcxenpBeEEwMlhBdE5YYXdnWWE1akxfRV9Dd1oydEwzaF9VTVpkektPMHhtTHJweWZ4cEZTOGxiRUttdUh2cGJhWDNaYTQ2dWowdUF0MXh1RlhMdFJDWGdjS054a2szS0Vpb3c1RUZDRHJ6WFozSFBnTmRVTkV1eHVPWHA0dHh6Z0VJcHF6b0VkYnVr?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-18T20:29:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
       "title": "Magyar Péter bejelentette, hogy megszűnik az autópálya-koncesszió, áprilistól a Magyar Közút üzemelteti",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVmpVbUpOYkcxSHZ0Uk1FeUg0R2lLRk9pblhoc2t0Skl2MEhsQ0p5Rng1NnMybl92M0dKX2s0OENFWHI0YzBpY1ZyZ0lHcUJYMklFSVlDY2NDNjBueXpoVC0ySzd6WS1URHYtS2JYNVBkMEYwRGNjM0R5WGNpOGJjUmhHY05VU1NDTk9kN3VmZDF6c2pDejBzcg?oc=5",
       "source": "Index.hu",
       "published": "2026-12-18T20:26:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Újabb fordulat Trump vámháborújában: 30 milliárd dollárt fizethet vissza a kormány",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0RLOWlIQUdtWF9tc2d6aDJQM0JkXzRDUnAxOG5wZWZGMmZHZmFBTUtkX3BvRXJvNHNHSXFJRVE4aVBfSVVObDEzalZQV0J4NmUxbTNqTndLM0lTTUxsZU9ZQ1pSWm5VT0FWRVhsTWZFdnQ3NTR2TUJ0VHZQSnRpVFZUQk8tZElVdmRNbzdCTDdzNHd0MWxfekxuUDFDT0hTczBYdHNfaGpQTDlIdGpqZmllTFBEWW5OQlZHUXRqM3Q4UXBZN256OWxJQQ?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-18T20:19:00+00:00",
       "summary": "",
       "image": null
     },
@@ -59,6 +95,15 @@
       "category": "Külpolitika",
       "title": "Mérlegre tette a magyar külpolitika mozgásterét a diplomata, súlyos csapda fenyeget",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNQTk0UXNHUS11aElLWHVic1B0Mm9nMzdOaURma1NJOTBJcGUtTjNDazBQVUpWZE8xNTlIck1RdnJ3MkRwQ0QtVmVPVGFTTFFqZ3oxSkI2bnBhdTFpTTZ5bHlDaVozZVVFUFVuRjY1N0dCcjFIdERZ?oc=5",
+      "source": "Contextus",
+      "published": "2026-12-18T19:58:45+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Mérlegre tette a magyar külpolitika mozgásterét a diplomata, súlyos csapda fenyeget",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01ckQwN0xucGU0S29iMGNOM0FHeWo3bk1zcEZwWGxxUXd3Q044Vm5tUWthYWN1TVJjX0JCYXNaaVQ5UTdLdnU3Y0g3b1B3cFRacWU1WTFsOXVpX3JnWlZaS0JMVnJKYU9MZEtTSnpibWtZak9mMm1ILXp3?oc=5",
       "source": "Contextus",
       "published": "2026-12-18T19:58:45+00:00",
       "summary": "",
@@ -119,6 +164,15 @@
       "image": null
     },
     {
+      "category": "Jégkorong",
+      "title": "UTE - DVTK Jegesmedvék 9-0 - DVTK hírek - jégkorong",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRODRGcXYzWmpVSUotUVpYZGNabTNMVzI0d3V0UE1tSC1ZeVFvRkxtY0RzSW1oNjFEUlhaNHdXVHJfdjRVTWRvbDNyQUhoVGZoclJ5aDczdFJFRTJiN0UwbXc5czAxTGNVc3AxUkdB?oc=5",
+      "source": "DVTK",
+      "published": "2026-12-18T19:10:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Belpolitika",
       "title": "Gazdaság: Magyar Péter: 4,5 milliárd forinttal segít a kormány Dunaújvároson",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX3EyWE4yTFJQU2lfQUx2bl9aX2R2T0w5RU5kVHVYdHZWN19ma19ydzZaNTU1YUxzRjVTSXBvcGQyZC11TE1vVnN4dnJGcVF1WnBXdG1LUEVnN0J2QnZGeTF4b2RwUlhPN1pYSWo0bkRiT253T3JOS3ZRZWV0TmtuNnpGOFBSdnNUR21fbXVMNTlrZXB5UjlNXw?oc=5",
@@ -160,6 +214,15 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHZCXzdvekNWRkFZWURBM0tvVlBKTlNpcDlKeUU3Vl9HU2tDaVVDUVNGaS0wZUF2elBrbXZmLWIzdWI2QkVaVEEwcWpXQUpISFJvZkRmdlhLV21xMkhlQlNsd0hfdU9nRDRmbmRqZjJwZGRGZkktYS0wRFhKMnhSZ3BySU05a05JaHZhZEx5TF9sZTRNZ2diSEhlb1duSjItR3NwVg?oc=5",
       "source": "444",
       "published": "2026-12-18T16:15:58+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Madrid–Seville high-speed rail line reopens with reduced services after deadly crash",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWp0T3I1SjdFMDF5VEtHdHdFT2ZYMGl3S2pWcEljMEJadFFDMWF6Z2NoMVdPQmcxeHdLel9XUy1qUWY0dFEyZzVvbWQwOWZETEd2ci16ajFId015OF9aSlJma0ZQa2MtTEFXVmszZ2lXLTFqM0x3RjI0VWs3NUxiYVNSWDNySnNNYml3d3hsdlo2bE5JWEtyUWdCOVdkVVBJbktSMFhxUmJxTC1QX20tUWx3?oc=5",
+      "source": "Travel Tomorrow",
+      "published": "2026-12-18T16:05:08+00:00",
       "summary": "",
       "image": null
     },
@@ -380,6 +443,15 @@
       "image": null
     },
     {
+      "category": "Magyar közlekedés",
+      "title": "Új utastájékoztató táblák segítik a közlekedőket a Kosztolányi Dezső téren",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHczSnk1OTRySFhVOHg4b29MZndfc1R0dzd0eUlrTks2c0pKU2IyUEI2R0tLdEJVbzJXd0RiMXp4M2E5QmM1ZFR3U2o1UjRZZkRNRHN4SW1mYjhXUHRPazA3eDl5dDY4TzV2bDdyV0ItTGQyRFhMdmZQMWNFTjRPM196VXY5c3czc241VU0tWk1nX3VCeENDRHU0UTZhRVh4cWFZZk9RSnMyY0FIVVE?oc=5",
+      "source": "BKK",
+      "published": "2026-12-18T12:15:18+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Belpolitika",
       "title": "Gyanús állami hitelek után futna a kormány és nincs könnyű dolga",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUXVoQXVPeHNnU1YtZU00NGlvd0pTOFYwSzZDenBUVHVZQTVwV3NYTFVUem1NV0JGZE9wVXR0czZ4ZVNMWTNGQ0JWbGo1U0FSS0lUZlZ1V0NzV3JNT0JLSVlZRGQwU1EzekIydklWQVplcG9wMWUtYk1BTDg2bUhfenpSdzFMNklqTDU0ZG53?oc=5",
@@ -542,6 +614,15 @@
       "image": null
     },
     {
+      "category": "Gazdaság",
+      "title": "Irán 10,8%-os GDP-csökkenést jelentett be.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjbDJuYlA4cER6ZjI0WjFTQlEzNlh0THlxZnlNVkFBdTUzTk5vdGhBSGo1eDZlRmVjN2lrcFRmTUhEY1dMMU5tVE94cndhMmRVTVg0N1B0cVJ1QnlxNHhZZHN3?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-18T03:31:28+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Nemzetközi vasút",
       "title": "High-speed rail in California hits another roadblock",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXpVSTFXWFB1bHVtN0FoZlNvUVNkeHp6bWFBRzNzMEZZYnNCam1Za3Z5NlM3cWhDUW4tWUEyTFkySjYwQlhPeVl6NDV3Z3dYUjNiU2I5cEpzWlB2VkNWMTVFZTk1RS0zWW9vQW1ZSGVjRWtSQ25SR0RlR1NTOGQ4cGlPUnk1ajA4dDhFTllVMA?oc=5",
@@ -628,6 +709,15 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSGtkR1RianRQQlBodThGSjJjX3djWGMyMXhxVzBzemppU3NfeUptU1g1MEhoVUZwcm9sN0FrVG95TjhmYU5sQ1dTXzBVdnYza1gzSHVXOXh1dHFE?oc=5",
       "source": "MJSZ - Magyar Jégkorong Szövetség",
       "published": "2026-12-17T20:30:49+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "win2day ICE Hockey League",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12el9QblozVkV1MzRIeEZXOWp4NmoxTUNnd3lXNVM0SVNfbGJsYWVUVHpNVWFFMVlpZkJqb3ItaGJKMG9OcXdIWDdpaHZWOFoyQTA5ckNnYjBCdzNJRDBiUDE4cGRSODVkb3NZU0Y1SG5WaVZI?oc=5",
+      "source": "ICE Hockey League",
+      "published": "2026-12-17T20:03:15+00:00",
       "summary": "",
       "image": null
     },
@@ -1154,6 +1244,15 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "A vasúthálózat közel 44 százalékán van sebességkorlátozás – jövőre 80 milliárd forint jut pálya- és állomásfelújításra",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdUJKcnM5cFNGNXFkRm1tRjdVUWtTRTF3aWxPcmhMVGRKejVFRHpGVElmZGswQXBGcXRwXzV6bUZHanl5b0E2YmQ5MkY5cHZlZ3d6WS1NcmQ5RWg4TC1pdWVQamNrb1I2NFBfcGc0eWdTekx6OFhiamlONm9KWmhrOVhzY1U4S0Q4c1FKRkZ0RUVndy11TXVYSlVGQXZ3Y3BCWVN3bndQLU5TY2dxOWFmNkppdE1kTDRCVTRMc21OZXFPdEVXaENRRTRIUW4xandtRXI1NEh1SktkOHJFN2VITzdPUmZQNnRyLTVhSzdmdlhiZw?oc=5",
+      "source": "Magyar Építők",
+      "published": "2026-12-17T08:30:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Jégkorong",
       "title": "St. Louis Blues - Columbus Blue Jackets vonatkozó mérkőzések: Élő Jégkorong Frissítések",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWppTGllSTFIUHF2QWFtSHhyZms2NC01RDc4WmVQQjA2UDJsSWptR3BLUzJJbC1IOUtJdzJ0OElOTzZTNGdKZXZVVEtGdUVhSDBGem9CZTJMOVA5U2hGOFk0TlNIdExhby15bDRacmRBWFBNckdUUEdzUlpwSFRWcFFGTWc3YVR5MDJ3TVJMNkN2OGg1eHRGMzd3dVhYZlJTUlFiUGt0Mk8tS1RRNXM4ZXFTN1dfamM?oc=5",
@@ -1285,6 +1384,15 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUJzaTJQMG13bFctVWUyWFNJOTl3eDZJM0tsWEJseW1TQ2RRWk9KSFhrUjQ4cTRlejExdTQzYzhRUmEyR0lBQmU0NzY2al9wWDc2RjVSbUVDMzE2YWI5YVNwQzdVNVpVbHRKbUpNUy1qMllTRFZWcU4yNzFhd2NKT28yemtMajM2eUp4SUxQOF9uRjlzeDdiOWt2TGQ1VmV4djRZeWs5b1M2R0RnWkpSNk8zTQ?oc=5",
       "source": "medicalonline.hu/",
       "published": "2026-12-17T04:46:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Jégkorong: három győzelem és egy vereség a fiúválogatottaktól",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1FWOUJ4NVdUdHc3MDl6bmsxWDNQUVBxM1htRkpxYlYzZFNZbXdpNEZQQVhlSmNFekstUHZjOE9UMkxlQXpuVFVpTC1iRGJYNXF5ZkltZUpuam5Ub0d2OFpTY29xT1RuZWdZVTc3d2hiVnJ1c3puUGRyTTJYbVExY1ozSENDQzc3eHhUQS1rMDRjOFhJRjNveG9mRGktSzZ3VVFIeV95YzVYT3JDZlNUOHJn?oc=5",
+      "source": "Nemzeti Sport",
+      "published": "2026-12-17T03:56:52+00:00",
       "summary": "",
       "image": null
     },
@@ -2140,114 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXZhUzlOT1hEbEJmdlN5VUhSTHBYMFR4SDAtR3hWSzNyQVZsUU5ReDA3T29sdmdFNVVuOHBWcXdQMGxwOHVMczhUdDVfTFJobDJiWGtDc2Y2T01DWHBTYkpYMmV3NlJSME5YR1ctTzJ3VlMyWmp6TndOUG1kQXZhRWhtcW9xSWNndkhuV0lkWXdqN0h6SDB6dkc5RQ?oc=5",
       "source": "Eurosport",
       "published": "2026-12-16T06:28:52+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Újabb hatáskör Brüsszelben? – Saját hírszerzési egységet kapott von der Leyen",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjdzVVEtZE50MGVLQnRDb0xZaC12bHBfV1VNckxTSVlSNlZzWkF2eUZoNUJucnVMYVhyRGpzRFY4QTZYVWhYSTNLWEJXbHh0QVJmUExTZTU5UU5QM0hVa2EtUWJ4cW9Fc3QxcV95TkMzZFU3Z2JWRWR4VVMxd2UwZEhheHNKSzFvWUw0SWkzR1FWcVdfNnhVaVNWZFBWZWlzUGc?oc=5",
-      "source": "Maszol",
-      "published": "2026-12-16T06:03:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Az új NASA-szonda feltárja Napunk láthatatlan buborékát",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ21HaGI5SWVxY1NjMVo4cjE0X3VSNnBTa2tJV0o2MEtaX2JYd3hGZlNYWnlNTFBEMEdSeEtSZ2oxYTNtODJlVUhJYnA4LXllM0d4dlBydzhyNm5WOEJoX1cwTG0tYy1ENFFMSC1jZ2V2Mm1faDFpbGptdDNBd3ZMUWtscENDT0lwTVVxQThPSklZX1pvNFE?oc=5",
-      "source": "Hírstart",
-      "published": "2026-12-16T05:58:16+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Érik Debrecen és Székelyföld teljes autópálya-összeköttetése",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZkFkb2pWd19uVWVydmdJYUJRM3ZiamYwclhBdUZBQkFTNEdzNk1nODhxZGZWM1c1cDRqaGp1ZExTaFBfMGdSWERnZzYxaEFPS0REVnBQdjNILTdma0pWZTFrdkNzUnY2MThqRHZaWXpWckprRzhwS1RINUdIUVRhVkhZd3NKU3BMTHBHRQ?oc=5",
-      "source": "Civishír",
-      "published": "2026-12-16T05:48:18+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Uniós díjat kapott a Nemzetközi Büntetőbíróság, amelyből az előző kormány megpróbált kilépni",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0YzU3lvVDdRNFloM3djM2w1UkFhenNUNkEwcTdlU1BpbTlBZVZfSEpPQk1zNUlQVjgtMEt1VEhpdFVSdWUtcFJoY2owSzl4bkh5U2FxVUNtSGtLRGs5bDJuU1RVSXdZcklSWGVxT1NKcW5JSTRMUWRDWXJFZjVIV1FR?oc=5",
-      "source": "Telex",
-      "published": "2026-12-16T05:34:26+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Riasztás érkezett Németországból: a magyar gazdaság is ráfázhat",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzJEZUVtLXJ4MmZVUlhDbGtiWDhONS1nSko0X3oybDkzUVY4eTU3emQ0dHhXVzlVaF9vVjNwa1VabEJTUjFHd2J3aXlvd1ZtU2lPejVJaGpwVWozcld2NktId2xmaVlFUk0tUWl2STFzZVZvT2w3X1VOMEtWVlZHQlJ6MHpXaGZ4NHBraXZ2a3A0MFRGNEVucHEtRnM4TUFOMjRUUmtWa2JZUQ?oc=5",
-      "source": "Economx.hu",
-      "published": "2026-12-16T05:22:35+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Körvonalazódik, milyennek képzeli a kormány a kekvamentes felsőoktatást – közel száz intézkedést ígérnek jövőre",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1pzMWctOWVWUDc2QjRhZko5XzIxd1F5Z242Q3p4RFlvT2pmNG14Z0pxN3NDU0RSMnVWaFFyZlV6YkxTZXlqZlJpWnN0MVM3OE1yNmRtMlRjTm4wY250VmFhb1Rzak5mSnMzNEI0Q19iMWRfRlRUbmNGdFZCcGVEaGxxV2lIeksz?oc=5",
-      "source": "| eduline.hu",
-      "published": "2026-12-16T05:19:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Drágul a debreceni közösségi közlekedés",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16TkJXZW1CTlh0RWtzNE01ZG1UNjhyY1BicU85LWcxSkhrakJyVzg1MmZLTEpIdXJlM3d6SlhDUUsycTNnaDhOZVJHRlNlVGZMRHVVSmNTYUlYV3EwOHZyOTVGYjhXRDc5d2RQSFFCdkk?oc=5",
-      "source": "Civishír",
-      "published": "2026-12-16T05:10:09+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "A NASA által nemrégiben közzétett, a Római Teleszkóp lenyűgöző képei valóban lenyűgözőek.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVUMW5JNC1OZ2l1TXhrMURHYVpQZ1hfQTlWMjdlU0RzZHoxTzJLTlFXNjFWUDRleDB3blVKQ2F6THJHWnJwbHZkQy1NZ2xYcTNoeGFyem1KbHRHd3dtMXN6WEktUmlQNEpzQXhlZnZ3emNMc2s0RE1ZY1BjTWhyZUFZdFQyelJKN2g4cWJpbmtqRlBGZ2c?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-16T04:39:26+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Report says California High-Speed Rail Authority has over $500k in questionable expenses",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWlVUjU0YlRpT2VBbU9BNkplaVFFYUhheHV6ODlwTW5OdF9tVjVpLVN5emQ2UkpqTnFsOEhhS09nSEdFNzJxZWREb3hMTWJtLTNMRXN4SmtSNE5SOWFYQUtnT1JJam9FcHFVdnlGZzQ3R1VTTk9VN1ZudFlLNzlnRFBSbWdTMkhlQ1Z1YjBRS18waGlNWlg1QUYtMURScF9OOG1NVV8teFBwYUtxeEhKVHdpTktkTEE0X3cyYmRn?oc=5",
-      "source": "FOX40",
-      "published": "2026-12-16T04:28:59+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Gazdasági hírek összefoglalója december 15-én.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZGJvSHlCOERWOTY2UXZmaFRHNkQ2VEVlZUpjYWE2Ui14TEt4cUZ0Vlk3YS11MDRXc1dJS0hrVDBSRnVVS2hZdTVyb1dOLUpWeGxJNTJjOTBSRUlaRmhYOHVWVTVhX1VVMlZvekRjbno?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-16T03:17:13+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Drágulnak az autópálya-matricák 2027-től: így spórolhat akár tízezreket is a sztrádahasználaton",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWJpT1V0VWhPd0VxVk1KalJsMGtsT0F2alhCVHV5eC1LREIwSWtqZEpXSGQ1S3hGZ3FqLWtrYXdVaVpoUzl2ZlZ1SGpBek5EZ2lvc19YOGdnTk9pNXdXWlFVeHNPbGVBRzBBZGlRWm1WYzhjRDEyYUFvZ0VaTTBOQmtTNmNKZzZLQTRxRmF1eU5iNFpITGxuaFIxNDFMTkdhZGgyUUZpdjVyV2g4V2FCbnJCc0JUZUY2R2x4Mk9tOTdPRFpmYnRkMEJB?oc=5",
-      "source": "Hírstart",
-      "published": "2026-12-16T03:08:35+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Naples to Bari High-Speed Rail Crosses the Apennines and Boosts Southern Italy",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yd196eURGSnpCYlpUNU55Q05IWGFvS3loUEN2WTBtLWIxT2toa2hEemdxbGdndk9SWk5iSEhkNnNJcl9aZVBFbXRDNUM3VnJRdUdmX2pDNzREUFBZblhhVTNvempnd0hiN2N3V2xIZzZpZw?oc=5",
-      "source": "We Build Value",
-      "published": "2026-12-16T02:57:47+00:00",
       "summary": "",
       "image": null
     }
