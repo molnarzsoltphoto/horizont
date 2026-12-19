@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19T16:56:09.336604+00:00",
+  "updated": "2026-12-19T20:12:38.286675+00:00",
   "articles": [
+    {
+      "category": "MÁV",
+      "title": "Jó kezdés után visszaesés - kikapott a viharsarokban a MÁV Előre női csapata",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDRSMk1PU0gzYTB0MnlRcjVLaUZ6b1Q2OVE0dkxUX29lODBTYi1RREFyM3BMQ19TYzM5eGl1SjNWT25EWjZVb3RRRWdjcGZEV0xsZTAyTmU0MXlLbjZvM0tKZTRJNTdTbjhJWEZBRjlBeTJjckNURm45RHBqdWdlaXhsU1V1aFoyOGs2RHRxTlNaWkZzcXowamhnamN1WUtCcVE?oc=5",
+      "source": "fmc.hu",
+      "published": "2026-12-19T20:00:05+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "A NASA szélcsatornában teszteli a SkyFall marshelikoptereket",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONFZ3TjN3REhHY2FjRlBCbmEyT0F6bEJUUjJlS2JRMDlWbDdfV3JvMy0tdVpfOC1aT2dFVGozcHFaTUY0VmEzcVJTdXB4aDR0d1lSb0dUVlJaWEdUVy1kQzFOOTBIZll5RjE0U2hSUjFJdEF1SUhHanVwYUNzZHpWbF9ndkt4VG82RWhFN3Zn?oc=5",
+      "source": "Androgeek",
+      "published": "2026-12-19T18:41:29+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Rejtélyes lyukat fotózott a NASA a marsi jégmezőn: közelebb kerülhettek a megfejtéshez",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wRjlvTkxlMUlDWlppbmxTNkRrNV95dFRNQzdFRllYcnlaeEhTN1pmNnhpckhEZFU5SU9RQ1JObHhtMkt3UXNpbEppc3pqUThUQXhvcjRhUnZUcmMySkVNZTNSYWVUbTB1dm5Lbi1QcEZqZ3RBTlZEYw?oc=5",
+      "source": "Kárpátinfo.net",
+      "published": "2026-12-19T18:10:10+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Külpolitika",
       "title": "BDS-kampány az izraeli turisták ellen",
@@ -25,6 +52,15 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMbEEtMmd5WWEwTGRlZllnb0tkSWppVnQ1Si1HMEwzLWhrZVNOdDVYRHJNaFB0WkJLLXRhNFdDbDFkNzVpeU5XOTBlMFNiZ3pOTXNRdG1tR1p3UGQ4NU4xeEdIMHQzendQYnNoZzk0TVQ?oc=5",
       "source": "Infostart",
       "published": "2026-12-19T13:52:54+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Mintegy félezer ellenőrzést végeztek a közétkeztetési program első három hetében",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmRqMEVhcmFseUhOVGZiSkZmcmN1cDJyS0xzZGFyRG1TcUtTLWR3Y0ZCWV9uTmN4NGNzOTN4bXFCRExSd1FGeUVGeWltanVXMGpwbDhmdm1QY1h0ZS1mYnJ3b1dkcGpzUUpDUmxGMFVsQWV4eEs0blhCbkZrbnlqemludTQ1WVNMU0NLTEN4Z2p6QXNYX3oteEwxY19XNmZia2gyczkyNmI?oc=5",
+      "source": "Magyarország Kormánya",
+      "published": "2026-12-19T13:05:12+00:00",
       "summary": "",
       "image": null
     },
@@ -61,6 +97,15 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0pWSGpEbE5jR19nWHlhMk40a0RkNEFqTmJpZEdYV3ppbnpOSUo5LTRkc3Q4a2w1ZENFX2JHaVgtczdxdlVWVklCelZ4S01iQmFvdGFxb2kzZ0NldXFVdzNZclBMTUt0RDZrTnNFQ3BvaHlETnZLNzlqMVY0dFktbGM0dWlBcXV4RUxIYnp3?oc=5",
       "source": "Telex",
       "published": "2026-12-19T10:26:15+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Ennyi autópálya, mérnökség és munkagép kerül vissza Mészáros Lőrincéktől az államhoz",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpyT0tBaUFyd2FTczRub3Z4RjlQVWM1YkduNnlheVNOUlppOEkzbkVtSUJ0ZWJrSTVpcnc5eVgxZE5GS3dpX1RzVTc0ell3RXJ3ZU9LYmE4dUFDdGFXSUpzaGtxSEtIWENhNi05Z3lqZmNvTUtrUXB6WlQ4V0t4YkU2X1NQUGVEdmltbTFJdmV4U09qbjF2alQweXZ0Z0J5UkM4M09FNWJOSkcyNmw4?oc=5",
+      "source": "www.pmonline.hu",
+      "published": "2026-12-19T09:07:53+00:00",
       "summary": "",
       "image": null
     },
@@ -1109,6 +1154,15 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "Pótlóbusz a barcsi személyvonatoknál – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaWtsVU9OS2k3QS1PamhXSUJPQXBmTHh1M1JZaF8xR3h6QXJQY3BfaEhEZWxkX25pZlJMcW5QSWJMc3FRaU52TWNWRjNkSWtOOEhvYXlCeS1JOFFRcnRmVFd6djc4bW1uT1Fsd0Z2YTc5bGRkWHBGcGNiQThXQWozVi1fekdPQmxXZ1RUTGZfYmlpZm16ekR0TkV1eGZ4cGl5U3JrZERXcUdjWGxnTTNlNXhKMVNBOFJNVThWRll3MExWaXk5QUhHVUdDb25OSnQ4T2lfZDV1NE84dVVud3FQd3BiQnk1aWJMcDRkZEFWWm01OGNEYWZPcVJWek1COFpoSnc?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-17T17:29:03+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Jégkorong",
       "title": "Aranykalitkába zárva: hiába nyernek meg mindent otthon, az orosz hokisok előtt zárva a vb-ajtó",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFlhbGc5THlpNzgzcWQ4blRoMmlaYXd5M1lET3VwbjNNbkg1S2VtNWctM1NOX1RSSmxsWEg0SlI3elRxdTJ3ZFp0RTNPclFfMm9ySVk2Y1FtZjRjOVlBRFY4TzBCcUtmYnZ2dkJhY1YzMUl2MVJ0dmRiSnZUN2lQajhDNS03NTg4Z0tCMDNwZG9STHdEZ1ZISjFCYlViZ3lUVDN5Wm1JNGxWZw?oc=5",
@@ -1348,6 +1402,15 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkh2Y2tvSEVfZWg2WkV4enZiLXFSdkYxT0JncG94Rk54ZWxBOGVEMWdHUWRSNXJwZHlxQXFLSjhYd3ZwdmNGeFpvblhBemN0djlTR2RHRXE4d2EyYzNScmNPTE92VExXLXp3NEYzRmowU1lwTFdyZWtSMUdJVzJsMUp3d0d5Q2UtX0EwLUt2akNKYld6N1U0?oc=5",
       "source": "| hvg.hu",
       "published": "2026-12-17T11:43:24+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Még karácsony előtt kap Magyarország 10 milliárd eurót az EU-tól",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUN4N1FESUJ0ckFQLTZiY2djQ205N01zY25hVXNXNV9xcC1RM0xGcTdmeU54bHB2bGxDX1VnaU52TmI0SV9vTDFRd0Z0VWlSZ0thdDhxdUpyaHMzaV9iRGxJUFZzcG5mTzBseU1CMzFkSWxvd3k1Uk9RY3gyU1hDZmpiS3o2aFo3TGdWNHNLeHpJbFE?oc=5",
+      "source": "Magyarország Kormánya",
+      "published": "2026-12-17T11:29:18+00:00",
       "summary": "",
       "image": null
     },
@@ -2185,69 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemgza19YNk53NDNMWjc4d0tZa0NRN1oxeXZrOU5KWHUwc3ZnTmNkaTRldVJiSlRCMFJEc19vVmVjenljMmVZTEJKZHRodXAwMHNGeXdXR05xZV9aQ1haVUJIaFNmZ1dUbDlwaTMxQTVuWjZGY2hPR3ZQaEVRN0ZlYUJYcEdnRXFLZ2VV?oc=5",
       "source": "Dehir",
       "published": "2026-12-16T12:44:36+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Nőni fog az infláció, hektikus a forintárfolyam",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0IwS0N6TWJhY2hYV25zaDM4THYtNVh4NjlEcEEtWHlVRDd6eU11dGVLVkNfZHZmcnhMSEFuYi1WTm1nRUt0TEU2N016a0tmdlZqX0FYS2stNGRpMElBbzQwZ3JVSjdWalhZSElwTm9uVTBuSy1UQ1d0NWFZUlJ5Z0UtVXhWVnNYbFpWbA?oc=5",
-      "source": "Dehir",
-      "published": "2026-12-16T12:44:10+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Slajmi és Szergej: Zsidóságokról és családi hasonlóságokról",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjhNVFlLa1p6Y1Ntb19ZemRUQ1dGdzdjendSWnV6NEN1RmJIYlNLX3Q4TVVZYVhwMmNHbS1FVnJXRC1PbFpnOFFoaTZURlBQNm12TlVsaktMV2JxWVc1cmRlMmNXMXpOeEIwaURGcVRVdlRadnZKWWw0VG9WbGduZThzeDI1UnB2SUI5djFveXg2WGo3Tjcw?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-16T12:18:04+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: Füssenben hangoltak az U18-as lányok a januári elit-vb-re",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXdMbzdqTmRuaUswdWloSVRpTWliQWI5WjNPb0U0aER5bUlabXl2d0E5TTBNVjdhN085cGNxcncyb3ZrTkxWdzlVSUVQRUZlNVhzMXBWc3JMMHZURkdMUlR2NHJPX3F4cDlmZktIQUxjY2RWR3BQOTh5dGMwa2V0X2hCZS05LTkyU3NNejR0YkNDVzFDTzdtWGtqUWdvLWdOYU05cGMweTNWVHlFR0E?oc=5",
-      "source": "Utánpótlássport",
-      "published": "2026-12-16T12:04:59+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Az infláció több mint kétszeresével emeli bolti dolgozóinak bérét az ALDI",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS295X3IwZTZQUHpicEhyNndXaUpaS0E1aVBWQk4wVGNYSzRoNmF6LXN4X3d5RGFlOXNxMDA5R0JZa1JVYjMzVHctdlpmQmRYVFIxWm5LTGZ3SWdUeGpmN3AyazhzZVRnbFdnQkM3OFpDM0NlR3Vwb185eDAzbUJuSkRLNHp3UEhmU0wteUlnQ1lKaThLUE1GZWN1WnFDVWh6ZHhKWGZzc2NWLUxINjRtbUd4WFJlWWM?oc=5",
-      "source": "DigitalHungary -",
-      "published": "2026-12-16T12:01:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Korábban nem látott struktúrát észleltek a Naprendszer peremén",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRWZkRXAwcjhQZDNHcS1kN1BLdFN1ekI4Uml3WE5pU0RKNDdTcXpvOXVEQV9qN040YmNFV0hDa1M2RDFVR2Jwb2J1X1d2RkxwcHpBZXcwWXBCT3h4al9HSC1VQ1BGU2JJcTdrUWZSb0NNMTVZSEdyWkFkOFZ5dFEwLV93d2FlTWUwNkg0ZQ?oc=5",
-      "source": "24.hu",
-      "published": "2026-12-16T11:50:18+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Gazdaság: Ismét elfogadta az Országgyűlés az állami vagyon védelméről szóló törvénymódosítást",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUm12UW1UQm94SDNDUVgzd1d2cFYxNVd4YWNrcTI2cEdsb25DZ3o0ZF9fYzVCU2RwQ0dUTHJGZGVBLUFwVEowY1liMEF4bGlBZG1vNy1fcVBiV29kOE93RVVTR0x4YzRmNElkM0R6d04yNDhyS3lMMDhyTkY1Z2pFdWdaSVRhTnZLSlh3?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-16T11:37:02+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Eli Sharabi – a volt túsz és az ő médiasztár barátnője",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHlCNWF1Sk1rMVU2MGZoTEI3Rmx6QXVpQ3RtNV8xWVlpd0MzYllXUDZ0ejBfNUVfOXpPUHN4d2lsSW1zbm9ySHJhcGYxQjNTdVVzamZuUFFYVzBzX2VlbFkzVHBRMXVMeE5xR0dOVzZ0cDZTSTRDVUZ3cUd3eDNPd3JLMDltd1dpWGF4YkpFWQ?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-16T11:35:55+00:00",
       "summary": "",
       "image": null
     }
