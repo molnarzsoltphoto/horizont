@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19T23:28:07.142803+00:00",
+  "updated": "2026-12-20T02:19:31.214517+00:00",
   "articles": [
+    {
+      "category": "MÁV",
+      "title": "Nem enged a 120 új csuklós autóbusz műszaki elvárásaiból a MÁV",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2RnMnBNcGFDQjBWaEUtdnMyb1BKc0RQUEhaeXlzbDNiZG5MV0xlRGVFeFl6Tm5zZ3NOOVhxajdsM2NoTUZPTllTMExRQzlHekIwYTBBQVZJVTlSZXlWMGhIZXNpTWJhZDZaOEswdGU4RnlfUmhvMEpNSUpYbFAzY01PeHlNaF96VVg4LU05OXpfdGs?oc=5",
+      "source": "utononline.hu",
+      "published": "2026-12-20T01:30:44+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Alig több mint félszáz Ikarus maradt a Volánbusz állományában",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnBvN3V6elEzVnpfeHRLYUFQTVdXWS1LV3Frakptc0ZoRkw0aHlNcFJZaklCanIwdTNwTG1SNGVCdS1mbWhVMlFZSDVsaThLQnVWVklHV0NEQXpSRnBPN1A1RDI4QUdVOE1XVlI0dVZBNnZGVEp5NEJFOFhBc3F3RmpmbFJnOXJQUTYycVhibk1Mdw?oc=5",
+      "source": "utononline.hu",
+      "published": "2026-12-20T00:30:14+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Hasan Minhaj Gives America a Big Fat ‘F’: No High-Speed Rail or Bidets in Public Restrooms Leads to Failing Grade",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXNKQnJ1MTg2Ni1zaFgzQXNTcVFWNWpVdDFJb2F1WjdzSFVaOXp4WWtnQ2c4SWZjaFBCSEpSU2l3UVZiN0hBbHZobW9SWUIyQVB3N05lbzdsZmVyLWl3LUM5T195cDZwTGc0bHJXeEpmZjFKN3BDd3k4NmdPMFliS3Bwck1jQmF4d1dCaEtkS3oxSTRHOWc5dk1jTmkybkZVd1pKMGc5eFRWWXlHblJvRjBObEJlNTFybXp2Y3Z4T1d5T2NZZ2dXMk03NFNDRS1nSlZfYlVtbnBGQQ?oc=5",
+      "source": "Mediaite",
+      "published": "2026-12-19T23:25:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Külpolitika",
       "title": "Lemondott tisztségéről a román szenátor, aki szerint „valóságos dilemma”, hogy volt-e Holokauszt Romániában",
@@ -1964,6 +1991,15 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "Simán nyert és továbbjutott a Magyar Kupában a MÁV Előre",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcUZYdWV0Wl80em5UWklVWEtuOGhXNzVWX183Z2J1elJvV0ZaWlBTOGJ5VTMyOXFMSk5qSVNuZW13cFRkTVZZWlFibTRrYnFkUnZHb1c3NC1DNTBqNVVDSWRxVnhWRFJQMV9pcUVGc25hNUhUcXV1MDZPclIxb2RKYVpOMVlFLXQtc1E?oc=5",
+      "source": "fmc.hu",
+      "published": "2026-12-16T22:43:22+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Nemzetközi vasút",
       "title": "High-speed rail gets another look in new split-chamber Texas Legislature",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNazJWVDRuTjltcDlzX0hFendOT3dsSlJCcVhkLW5oUmhGN1dOLVFnRnNpMFB6UUlVd2loZHRPNjgyOUt2Z2VmVnQ2TFBpXzZldnRRM0M0ckhUTEZYOFQtblhrM1pORGlMbk04Tnd0Qm9zNmp6YlQySGlZTjdCOXZjU1pEcWVyQTVmTUJ1UVF2cjhBQUg3RUstbFo5LVdCNlZVN1EyUzNETlN0X3JubXM4Q2daNmZ0ZUtUVmEzMUpxN1VqMWxURFBlNg?oc=5",
@@ -2212,42 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3Nra2E0b3RfNTkwMERMS0lFeEhVQlk4VE1LYnpVYm8tWkZNOWlfSUEtbXY4SEFaazZNbEZ2V2ZtVF9tb1dQSGlWOXZ5QW5JRW9Fc0pwRXA5bjhsR1BoWTVPeGlMX2s1aDZvZXczZ1BYeXBGTDNXb2xUZGRTaU83VXh3a0FQaTNFYnQ4SlJucmU1S04yaEFOdF93S0V3YUtIQi1WRGlUZktvYjFYUlk2OWFR?oc=5",
       "source": "Telex",
       "published": "2026-12-16T14:30:18+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Nashville Predators - Colorado Avalanche Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnlwTXJ5QUhYZmpDY0pQd1NjRTdoZUU5Rko3ZU1CNHJyYi1icnNNdzJhbHNQRWx0SERaT19rb1J6TjdtRTNnLTY5c3NBM2lDb3lOR2pTU2x6ZFI5SXlrZndGcE83eHRRWktIcHkxdVp3ODByTWliZTk5Ti05dFRROUxBZEYtMFQtdTBCSkN6NXFJamJxQkxIYXVhS3phRGl2dkJVMHlSR2VMX0xyT2pOVmNUQ3FFTGs?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-16T14:04:40+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Olaszország 260 millió eurót javasol egy európai űrhajó fejlesztésére, miután a NASA törölte a Gateway holdállomást",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzlLR0hBaGhfaE1maGRzOTdMcVhzYXhNOFZYT012a2c3MVlCbXZEVnBzWDZVWHJKN2h5dkdpOEVIVEg4YlFtNVY2bEFiV2RpVklhOU1ZbWhna0h4cklqSUJnTXNtY0d1WGNsRkc0U1pObjh1OWVMaEptU1dzdzFRdzhNN1VScFR1T1Bnb3ZjVkx6QzBq?oc=5",
-      "source": "Informat.ro",
-      "published": "2026-12-16T14:01:39+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Gazdasági hírek",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1WYzh2RmdkdVRrMVNTejVtWVBOdG9PR0d1aG1yYWNrSTh2MGhIdGZTWExuYXltcjREcUV0TzBzTQ?oc=5",
-      "source": "Index.hu",
-      "published": "2026-12-16T13:59:37+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: Füssenben hangoltak az U18-as lányok a januári elit-vb-re",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkFKeWdobkpLUTBsT2dQTDlPaGxjTjRyaHQtOFBablh2WEJwLXlkcXhkZlN5QTRrTlZJd3ZDLXZLSWxrSUFaWDdMVzVwNzE3blFydDZIMlhKT0xQU3ZmbDB6VE44WHJ0MjBLNkVvekJUdGN3UzZXNzdWcE1VdVRRMVRROGhSMWRnOHBvekVXT2F6eDZycVVXMTJmWXhZYzE4QTFyTw?oc=5",
-      "source": "Utánpótlássport",
-      "published": "2026-12-16T13:49:59+00:00",
       "summary": "",
       "image": null
     }
