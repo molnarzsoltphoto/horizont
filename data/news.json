@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-25T01:44:38.832426+00:00",
+  "updated": "2026-12-25T08:54:36.564270+00:00",
   "articles": [
+    {
+      "category": "Külpolitika",
+      "title": "A fény, amelyen osztozunk – a Mazsihisz boldog karácsonyt kíván",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEV2b05UX19GQW1qZi10NW4xMGgxRnk1Q1dSclpUYzZfYWItUWZzN3ExVjIzMDAtWTNhekVIbk1uZ2tNcnRTaXU1T0FkSWJvMllmT3BBeWZ2azh4UDBQLUdnN0c3RjRQUTJfTFFtNzVrcFVTbV9ia3UxYVBNTUVHN18wblNtcFRkM1NrS0lYbFRpZEt4YTA4SGxn?oc=5",
+      "source": "Szombat Online",
+      "published": "2026-12-25T08:31:36+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Elindult a jövő évi autópálya-matricák elővásárlása: itt az árlista, ennyivel drágulnak az egyes kategóriák díjai",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdWI5a0FZOTFBTi0wclNPWEhBMlhOSkxPNnMwWDBxQ1UtenlXTmVyWkw1YkltY0RKa3RHb1RWbXZqYWhuNUY0dnd3SVBNSXR6bEx6MHBqLWdsT1o1NlQ4UHNkcXdCdm13aHowWkIyVHJfcnFwSGdjNW42V25FbnE2dEotN3FRVGJqRUhnNlZfT1dYNzc2Y3dHOUFLbzYwaGtNS0NUZXJhTjZ1dnY5c2ZQZ0dtU2gzbnRtelpTZmtjUERLWlVicEo3R096WnBUdlI2ZXJlMjFOR3BNamt2ZENZYzNaakZscFJMVXNqN2RDckZiUQ?oc=5",
+      "source": "Pénzcentrum",
+      "published": "2026-12-25T08:04:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, szigorodnak a vendégmunkás-szabályokat a kormány",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaWNISUtjaHpKWmVlaVM4R21YSDlHMlB2YkhoTTMyMDdUWmoxc3NRN3lEX21XWURMN3B5YkM5RXROa0dVajlOSHpYZkRXbWdLc3dkQ1hLVGVOa01EbWhFcmRlaWtsSVF2STdKam5qWW9ucS1xVmZBN21TaTdLR0hwUXFGekh4bE93Tlh4ZGJ2ZGpkUy1FcG9BeWhqNjM2VGZvTzktSnJxNnhGTl9DUTNGMVlDLWJpMGN5WjN2T0VMQnJSX2kzTlhIandGdEtucVVtWUE2OEJzY3U4cU9oUkRuQUUycXNucW40MXVv?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-25T07:16:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Tech-Tudomány - Rendkívüli mentőakcióra készül a NASA, már szenteste lépett az ISS legénysége",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG9jVzFZM2FZb19yT3RNVF84NDZIZllYTWd2RXNrY0tNRzIzUVltZFF4S3hKT3NyS0o3NGpiMVBYM3poMDRvMG81TGU3V2xlbnMxdVlubm5RUEdRU2syelJpN09oZDRHaXktQktQcTFjdk1XOTJaU2tQT2dLQUdzUnY3WS0?oc=5",
+      "source": "Index.hu",
+      "published": "2026-12-25T07:09:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Elon Musk nettó vagyona körülbelül 930 milliárd dollár, ami meghaladja Belgium GDP-jét.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFRPcE9BbWthSk8tamlaU1JrN3hRenc5aktwWHhTU2d6MFpCVlhoeHJVU0dCelpUNF9NRnlUYkNMV2FWYWtCVTVKMlRiaUx0SVM4bnB1UllzblFINzRSZkhPTElsQUZWUV9ZUzJocVBOTDlRaXJTMHVKaXVoQ1pPTE9pdVBUcjA?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T06:31:36+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Különleges űrküldetés szenteste.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTmtuQkRFa0pBbEhybUN4VzRBTEExTEpscXlxSkJ3blExVWZCeF81aTNCZ0tlX0Q3c1FxMDFBY3MzZHpjLW1SQzh3UEw3azRFYVpxakhPRFVqci1CTGtSeW9IUW9VWFRWLVNPSWR2SGh3d3JOalJqcXZuYkhoZ2x1NXFUNE96dFE?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T05:27:36+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Személyvonat járműhiba miatt nem közlekedik (Érmihályfalva, 4:59)",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSDNiYjk5Z0R5Z1Z4RUNTWERJcUhoM2VPcjMzUUwxbDhabWwtOENOXzhzWE10NVQ2RkR3NnR2cUtsYmsycXNCVUVVcTRySmZiVWdBN183aFhxWGRDdzdVOXE3TlR5ajd2THdnM1FleXQ0Q3BWTXVWaDBzcUdGaEFnV1FuNGtLeklMNGRoQWhQQ0NJU3hwZkU0N1dDZHhLLXZjZHNhNGlSUzZBcElkN29LYklNaEExdkNOWkJXbmtCNl9FTFVxZ0ZGOUZsWDU1RkVPa2U0LWhkVGdzTnRGNjRfUURUVXhjYVktOS15a19uOHhLdjhiamc?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-25T03:58:03+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Interim High-Speed Rail Authority CEO shares goals, plans for the project",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS21LYXA1TUtKLTI5NnUtMUlkYTMtVXpmZHBFamtDU3dBeHBYNFprVlFKUHpJSmdhUUczR0ttRUN1anJfUF9fNGhGYi1tMDRzNWNRLUktYXpvLUJQOG83QVVYZmNwYWRfSi1ZcWJCQ0tEZVlLWkJYRjZQblA5dFdyU294ZF9tMzJmZUE?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-25T01:43:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "MÁV",
       "title": "Füzesabonyból 5:37-kor Debrecenbe induló személyvonat helyett pótlóbusz közlekedik – MÁVINFORM",
@@ -61,6 +133,15 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkJhUEdDdzZNdUVsdF9aYkdSWFdUVVlVWjlmOVZDa2laWDg2N3BpaFd3TEFlVlpKd1NYV1p6VWdBNWNRQmJaYl9rTVJJY25OWERaU2VlRlRSUkxaN0pIQkREbGU5YWQ2dDZhVXhoNVB1eWhjUVg0TXNRRXN5ZXBRQlZPWGtDN0NycHVRZzROc1N1RndJM2dHaUYxb3JuekdfU0dJc3BRTlk0VVpTTWhVZXJFMGNvYXdhb2Vv?oc=5",
       "source": "MédiaKlikk",
       "published": "2026-12-24T19:05:39+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "A NASA közzétett egy képet egy csillaghalmazról, amely egy feldíszített karácsonyfára hasonlít",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXljNnZndnBTSDRBUDZpeWRaQnhtZkkzMWNMUmRRLVUzUV9NUktPSEJvUkp1OUM0UWtlWFlGdnB1OGRIeUc2bXlmMEpQVFR1elk3Yy1UOUJhZ1gzSDFoX3pnWExSM0F1MlJGWmJTRHFNS3gwV0xBODk4M1psZHhFQ2NJZ05lWHEzYjM1N0EzQi1CZlRQZ2JaLWtRLXlNNFQwLW5DaQ?oc=5",
+      "source": "Informat.ro",
+      "published": "2026-12-24T18:46:27+00:00",
       "summary": "",
       "image": null
     },
@@ -322,6 +403,15 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmF5RENXZURXWm1WM2VpR1BGdHZQWFFsVGJZMXNjQnBrY1NRbG85aGQ0c1JiUlpKWWVVT1dMbVpLUE1VQU12TDR4V1k1OWw3ODJ2Z3NyMUFQX0EtNzlwQ2tHQ2JMNFNxaENQTHljZldOLXRVb184ZTJKRGNLMFg3QXdxdGVWQmNfN2M2czhidXo?oc=5",
       "source": "Vietnam.vn",
       "published": "2026-12-24T07:55:29+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Italy’s FS Group plans €200bn investment in high-speed rail expansion",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQWpHanppWDE5VnE2RDVSckNudjFGRmhrNm5HX28xczhBTXdtVGhZSHZWMkpVelZ3ZS13Z21JTm9sZ0lzQ2xzaXpNUTRXUHZ1d0t3bEx3VWtvUTdMX1RjMnRsclRqYzFoRkNtbVpiWTAtdHF6VjNJTDZPS3o1YW9URzNwYllOSGE0R0N1VVlmQ1J6d2d1V3k4czhBc3poLTFfZ0Q0TzZ0c3dDVi14bjQwdUJJZVpBRWtsbF9jMw?oc=5",
+      "source": "New Civil Engineer",
+      "published": "2026-12-24T07:50:47+00:00",
       "summary": "",
       "image": null
     },
@@ -826,6 +916,15 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnFXc1VMeEpkYjNZNVJvU3hLcWpBcDJEN2I3YXVWWHVHbkpzcjZlaEpaekJHN1pOZVFYZzc0d0ZZLUh3VG1MNDlUX2hKSWVHdU8waXo4RFlLLUFEekw4X3VfOWJfNGJVUjZXMGVUeXhLMU1CMW5Ea0k3NWhtZzd5dzNQWGxDeTFTcjhlRWNFbnpUb2QxVkNzaGhjc0hWWGhNTE5Tdg?oc=5",
       "source": "tolnamegyeihirek.hu",
       "published": "2026-12-23T13:14:36+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Magyar Péter is kiérezheti a dicséretet Robert Fico szavai mögött",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFkxcU5ZVGc2ZTlMdzZXQzhJY0szWHJqSkRWcEJPaWxVRnc1ejBQekdYV3lVMGpwZHdJOF9scGRrY0xkT3FWX1N6bEUxSnBydjB1OHlZQ1BMUTktQ1VoSHBtazRtV1ZpWk9TcExtcHRYaUNxNEZ0MC11RnhtbV81dXFUSkFKaDBmN21XNlc5a2x2bFJYZmFCX2dwYVRjUGh1NTM3RHNlV28?oc=5",
+      "source": "mfor.hu",
+      "published": "2026-12-23T13:10:00+00:00",
       "summary": "",
       "image": null
     },
@@ -1901,6 +2000,24 @@
       "image": null
     },
     {
+      "category": "Külpolitika",
+      "title": "Új vezetője van az ENSZ-nek",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDlVYUN4TEEzT2UtOERiMEIycmN3b0FOa0FhNjNtMUd0UGc2N2lGWmQxMWxDNzFlTFdpTkwxVVBJUlRDajU2RXU5cVo1c2dHamg1ZzFNZ0VIeTZTakQ1SjNKNm5CSXNqbGVHT1ZkZ0czeE9VcWNubVRvZnJHdjd6WW1XS0ktRm8xV25URHM3U2dYNDdiMEZfSFc5c01ZdVpEZ0tGdENLSWxwUQ?oc=5",
+      "source": "Mfor.hu",
+      "published": "2026-12-22T06:49:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Magyar kutatók is részt vesznek az univerzum eddigi legátfogóbb égboltfelmérésében",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOTdLdWdCZXhmeHhJQVpHT0VINUs0V19GV2I5RzZMXzJWMUVtSV82RFJJSkpIdGEzdDQxWF85a0lfZHpDN0FlemlXRXh6VE5tc3I2ek5wTG1EdDVsQTZScm9OdDZ4TTFTNDRreTNEMk9SX05pNnBWeGU5X1I4RkczWk5fc1ZsS3JzdWxma1VVTHBiTWRyemlHMG9xRTcxelRLY0tNbWNXYTU3Z3JXMWpJbkp2bUlYbjhYUUc5MHVRUERMdkNiU3RYVFhIUHMyLWdtWjhYWDVLS09sOF9heXYybEgtMGxQZEhCSE1QLS1n?oc=5",
+      "source": "csillagaszat.hu",
+      "published": "2026-12-22T06:28:57+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Belpolitika",
       "title": "Itthon: Kedden ülhet össze utoljára idén az Országgyűlés",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnc1X1ZyQVR3ZGlDMC1NWC1NWkZ0U2dJZXNIeXJVYnlYSEUtUzFjNkMyaGRLMWRjNjdQbUdxbm5PeFQ2MDNFOVRjZ2pqS1JFM09iU2oyQWZKWFY2WHlsdlUybGE5dW1nV3lfajdHRVBCYmlIR2pZV1h4anB0RTY2UHpuZlBHZw?oc=5",
@@ -2018,6 +2135,15 @@
       "image": null
     },
     {
+      "category": "Jégkorong",
+      "title": "Pittsburgh Penguins - Edmonton Oilers Összefoglaló: Jégkorong gólok & Összefoglalók",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaXBJa0p0aTU5bGdzSlFXVnc5Vy1CTF9GMmVRU3VLWk5JSl9fdlE1Xy1PRjJsU2NMZDZ4dkQzYTdEczQ3TVpuUkYtaTFFVy0zYTRqdkRPZVlmdHhVQU4xQXN0alVxcXVwaVhobFZMNWZFXzAxYThHVUZyRndKMmYydTRDT0NjUnRNX2JUMWRhcVVUTnpQSER1R3RScXFpUHJYbXJuWjB4bjJiU0k?oc=5",
+      "source": "Eurosport",
+      "published": "2026-12-21T22:40:11+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "Tudományos kutatás a rabbiavatásról",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aaWZEVGJvMmlJLUJNTWd6V3dPWURnX2d3ajNPV2F6Q3NjbXhwc003OEFOU2pwQ2ZhTGVaOV96MjM5aDJxUE44MnZZdVFEWDV4WTJ6YUxTdWJaYVhUQWNhaGlleG4yZlpJWHRvWnNndFVaT0tmR1NYWg?oc=5",
@@ -2081,6 +2207,15 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "Kedd reggel a Szendrőről 6:17-kor Miskolcra induló személyvonat helyett pótlóbusz közlekedik – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ25pN0RreUJGZzFNaWt5Y25UY3B4WUNNUGNrblE3WUdnMWlEbGRPZnZDZzhld2cySFU2WGJXb3c4cUQtSDNHOG1RMkxjUWt4LWw0SlY5SmhKTDVLM1ppS1N2VFVpRGVxRWJjZm5abTJfVGRLTGdIZFNXd2YwT2F2SHNXT3liYmFCb3hzRDlvOWhuR3Y0bHhHZEd3XzZTNGNYOFJLRVlTajJ2WEN3RV9jWG1HSl9uMDJNc29tN2dqb1lfUzkya3NrSVliOFlyWUpKZ3hwTFptQ3psRmwzQ3c?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-21T20:13:03+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Jégkorong",
       "title": "Seattle Kraken - New Jersey Devils Összefoglaló: Jégkorong gólok & Összefoglalók",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjhOWW52WXZEVXlSZWhEbmhwVC1uRzRpaER6VmhSYm1WclVUYWZ0aVBlWHFYQUVUT3R6STgzTEtUb3hqMjgzOG5DeDVUN3paZF9Na1RfeUdUakk2TGh5cjE2WENsTWc1ODJneURJZE9xNEw1bzNTUGI5S1J1aDk3cXo1ODhlcEpydXpMRUhEV0p2QnRiT3daVnd1cW1JcjVJcC1ENE1NTQ?oc=5",
@@ -2113,141 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcEJ4ZGxxUW56TW45QWVvTGswMDd0VUNycjRxYVdkYjJyZ2JWQ1RnYy1VSlFzdml5ZjBDejJySUVlRktOUF8wUlJFTTE5ODdfWWdTS1dPX25QUlpJdElJRnlPZjl6SWV2cERfMmxUaHhuM3NWQUpSQnZnTzBBTlE5UjJsUHo5WmZTTmJteE9UMGdrTURSYTFLR09Zdl92VHJUXzZTMTE3Qzd5WEpkWHBxRlI4Z0FvZXo3N3MxMw?oc=5",
       "source": "Nemzeti Sport Online",
       "published": "2026-12-21T19:21:17+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Consortia Compete for Electrification Contract on First Polish High-Speed Rail Project",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVk5taDhOTmh2Nm9SSzVLS2NKQnVJOXZqcHJ0MGc3MVhwUEpSU09xd3F5ejBLUlVUSVc5UVhYdnBZQ05RSldKS0tidjdWZzZMMFpkdHhPRUR3VnNCTlVWeE9yYkJyYy1kSzdKVHpMNGg2QThEbDZ3UEZNWFdOd05yVF9MbnphcnRicHFHNlpLa2xDbS1qczFOM2JVS2VGcVY0NWhZZFpLVVVsUDZOcVFFazB3?oc=5",
-      "source": "Railway-News",
-      "published": "2026-12-21T19:15:50+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Utah Mammoth - Minnesota Wild Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXVtYnJYVXlieFhVWWF4YjJpU1ZDTldxWnN6WUVSa0hrb3ltWnliUGlNaVVtOHpqeEtNUFJHb1pxUS1oNWVESkVyUlFJYnp4R29KaHdnM2E5Sy1oZzYyY01ONDN2RHdnX19Zdm8tY2FvNlVzUkd4UHFJRHZ1VEtNY29rTjdYSks2YUNkX2ZkSTUzbDRrd0JadE1OQUJ3bUNV?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T19:04:34+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Philadelphia Flyers - Florida Panthers Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREI3Y0ZMV0xwbnp0QnctelBNcVk0T1VRbFFUNVpCeFhHdHBJZ0tSWDhXcmtsVjZCdDFmSUJDSngwdVVtWlNFdEIxWERmMkg3VHB5STlyY1JvNDRCaVBKNlB5T21RcWdYU2tQTXhrRnFZRU9KOU56NGV5LXBTVkpCcVhXT0JYWFhrZW5ic09EX1IyUjkzQWhEZXZFTGdzdEV1aUlyeUtDektuQXZ3?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T19:02:13+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "150 millió forinttal támogatja a vidéki mozik fejlesztését a kormány",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmFDUmxoYWdrcXc3S3E3TW1oLWxwRWNMcldPT1F3NlMxRTBHM2dmNW1lelpOWEpreGNNNEZhYTNFaHBjVjdaVFZRTW9Bb0ZBdkhKdExqSE9WaC05bHBRT0RnS0hCWEwzVHVkMHJ3eHRQVG5KLVJQYXczQ2dkdHhwNElJblpGemxBRTMyeDZQZHhqVVRyNm1FSmhhN0RBb0tfWm42aUI3OEc1c0phbklGSFVtb04xdWo0dXc?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-21T18:59:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "A klub ereje az emberekben rejlik - díjeső és ünnep a MÁV Előre SC évzáróján",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Sd2JaNE53S3FwQ2RfbWZPWU5QWUV6S2o0TTc2MDFFQzBPeTVCZ0lYRUlQUy1RRUdDeFdlV2hyOUxFTTZnUExwb1gwdjU1eU0tMHRPNTlJV0QzeS1JOWE1QWkxbjMyY1FZOXJqQ3NLR2JVVmw5V25BeW1R?oc=5",
-      "source": "Székesfehérvár Városportál",
-      "published": "2026-12-21T18:33:53+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Montreal Canadiens - Calgary Flames Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNajNVMWhFclQtQVRVZ0hKaTZyU1Zwbm5zbEU0bjJESUtlMUE1bkk4Z0pUMVNVNFktNVRlQ2o2SFl2bmJ1aE5iSHMyTFhsbzJLNUh3LXY1ajBLdHotc2cwRHlfSW9vdzNjYTJ0LVBuM0VsU2FVSHpkMnRxZFhxNXJZd1p1OUdscVA0SVlSZW9hUkN5SWctY0lDV2s5eGJld2U5R0xuTFdaUG0?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T18:31:23+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Hatvan éve cáfolta meg a Luna-13 a holdporral kapcsolatos legnagyobb félelmet",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjJzeWpzZUVLN3R6eFBnNUo4S1lFMGZwdGNsX2F3bWNDMjBySnBpNzNDWl9sYkptaUdXQXRCUDZ1VWZjOGstVV9QS21BcXVkRFoxRW5kbHh3TFZlZXlSR3BWMnlELXdwV21WYnVXbzdvSWRxbWZqTHY4UTdadHREa2Y1RzRic3hpMkxjTkFNck1EWXNaTlp0bGdHMmo2WXYtTkNOWVlYNkdDdw?oc=5",
-      "source": "Múlt-kor",
-      "published": "2026-12-21T18:02:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Dallas Stars - Anaheim Ducks Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3BWVjQyRVAxeWRYZXZtQ1JBZUFBRHpmRk1SYmpLTHVnMWJLWFlka0FiR0haMXJ6OEljYndqUy05WmRrV0Yxc2EyXy16b0FiTWxGT0RDUW9UMVI4QkY2Qlo5ZGpXZUZVZ0dmdjhZOXRwanFQX2xSbG1mRUJPOVdJNmJ4YXUteVF4dkhGTldfUVdkUmhpSS16NmFPcVpQWXc?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T18:00:51+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "New York Rangers - Seattle Kraken Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzNxQ2g2M1FkUlpORGpKTjZrRkVnQ2Q5bVVwcmtTX2RsSTd1MXRJRkxPY0d3a2RlQ2dXLXBzdUx5TW9feldEdEN6VUpoTk12QjRCWXhoRFRoR3luZTdNOVZwQ1RtRU4tQjZLbXJjVS1RWmZxRXpNb0lfaFBXV3l0VlhzeE95QUJsWU9OWmFoSGZEX3hNNE50NU9VeDZid2Y2Q24wc0F3?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T17:58:10+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: megvan az U18-as leányválogatott kerete az A-csoportos vb-re",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVNoVE5fekpMRjhjeUh6Q2g1SDE2QmRnRG8zMmZpYUtjN0VKc0Zza1ZWTThnWGhKY0w4eUN0c0txOGdxT2pHSlhzUUZrT3JvVU1sZmNYZngwOUVOOHZ6aVdWZV9MOVliVkxDMllxakZBcGJsWDRaQWxOd0hrTHZMajRzU2ViNFlzSzZUUzlfemZ1eE1YdEQ2YXMwdEZUWGpGNVR3TkRkMm1XVkpGc2JuZkhB?oc=5",
-      "source": "Utánpótlássport",
-      "published": "2026-12-21T17:57:25+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Jégkorong: megvan az U18-as leányválogatott kerete az elit-vb-re",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkdhQjFMVURkeEFsaU1OTzc0M3NZY2o0VW5GNm14ZnpaeHJ6WHlfSGFRcnBCUHNtMTA2YUE2bV9lNk52a0xhVFI5V0h4d2NyYjVuS3lMZ185ak1aUDV6R1EydGJvR0FTMV9qQ2ttVk1VcXd3QktyZVh1RFZtS0dwcm1EVHlrbFBza1U0aU1zWEVMb1JvaExueWs1SXpSUkltRjBxVjVPUVkwZHJ0LTNjS1l0Q21IQQ?oc=5",
-      "source": "Nemzeti Sport Online",
-      "published": "2026-12-21T17:52:14+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Tisza-kormány: Orbán Anita új gázforrásról tárgyalt, Magyar Péter miniszterelnökként tért vissza Bicskére",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFRHRFQyR2tHMW1ZMjNPeHBXczE2ZVJ6NC1nV19wVlNMQ3FTZ1BWYTdUdll0dHNGSnFfSlQ5MjMtMm1DX3pjQ1B1WUZueDJ5aF9YU1JNWXZoN3hNOTRVd2lyd3YySmRpd3Zxdlp3RGdFcmFpaFc0d05jMVVkMmdIa0lodHJ1MUtwRzk4NXVGRVpQVGwzMHpZVVF2XzJYUjBlRnJ2cGdFTDI2cVFnM0E0Sm56Q211VXpKcHl1Z28yZFZwQWF6dEFDal9zVGVXVkZaNFpzWjJ2WVN6N0wxdlhIdDQwNzE3VXUy?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-21T17:42:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Önfenntartó vízi ökoszisztémát tesztel Kína a világűrben",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUE5PTVBXLVBnZEZCT0ZiUjFaZzBJNnVkUkhZOFg5Wkw2blpnLS1zS0JlOGFVb29yd0NwZVpBZFNBUC1rRmhKSC12aDJJbTlwTlpkUC1lb0wzT3dOZGpNc2FsZEZoSFZ3WFN0bk8tTndQb3BRVVI5bnRzRDhLc3MwMHBsbEx5ekU?oc=5",
-      "source": "Spacejunkie.hu",
-      "published": "2026-12-21T17:32:59+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Pittsburgh Penguins - Vancouver Canucks Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0x1UVEzN0pJOFQxOFhMZk15R2h6UEk1Nm1QcjVZbTR5RUVQYXRpUFRPTUZrNHU1Qzlrd3lRc3FFVDM0MVl6YmNCQlY1Slo3NmNXOGU4SmFjeDdjekRxeHM2SXhhNHlBZ2NfanItMmcxUTJrWER1cWZsZGFOS3JBcWd2bFh5QnE1a3hFeE1fLUtzdmRtQkZ3RUt3ZzZGcXUxYkp0SDQ3UW83V2VQSHc?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T17:31:05+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "New Jersey Devils - Washington Capitals Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZi1iUGxNZFpFNGZJTVg0UTh5UDJnOWdfS0lMQXdCN0I0MVhvOG9rS2FZT2Fjc29lNG9oVC1qelJFSURKYW45RGxqTmJLeGhNT2luT29ETkpZMkpSeW1vOTdNOG9OajhiVUZJbHJIZm9vNVhaMXVvQ3pVRkVaVUt5MzVzOTZyanNCYnNJNkRNaHhBQXJzZlJVOG5TWFRwbDc5UVBRaThYNHJoN0lCcUE?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-21T17:26:58+00:00",
       "summary": "",
       "image": null
     }
