@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-26T08:32:34.684367+00:00",
+  "updated": "2026-12-26T15:14:26.680513+00:00",
   "articles": [
+    {
+      "category": "Külpolitika",
+      "title": "A kormányváltás megtörtént, de a rendszerváltás még várat magára",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY3o2bkFXN1gtS19HN18wQ0U4REN3OG9Rem93M2ljTzdLYXVxTzlhNWFrRjFJOE1STHFydllYZXRWd2F1Wlc3SmotdXhxTlQ1STdaQ2E0NWRTUVlXVjlibUFEc1J0bFJLdEt4MGE5YkpLUjZIa3dDZWNsMEhZbmRNUkpfZ1ZLOS1qb3FvZk5qUGlZUElzT2JvUlRFYzd5ZFE?oc=5",
+      "source": "Hírklikk",
+      "published": "2026-12-26T14:02:30+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Pozsár Márk a DVTK Jegesmedvék játékosa - DVTK hírek - jégkorong",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdjI1Ykt1T1dqcFNXd3prTElJUTFZcXpHVmhzaHp6azc2cXRHdTdCWTlZRURMbWQ3S2RnaGs0WWpVMDNTT2hzQ0J0ZTB6eTlLR0Myampxb3lHdjF5N2c5MGpPajY0Z2l6SUNnQ1JEQTlqcUV5ZXhaUTJWajdVSDFPcA?oc=5",
+      "source": "DVTK",
+      "published": "2026-12-26T11:55:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Drónokkal térképezné fel a Hold déli sarkvidékét a NASA – különleges küldetés készül",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDFRZHV4YW41aHNiczdpYmZOdjJuMHFQS0tYOHBnbld5X251NW1NSzdRaERSdWdNcVR0OEZzcnMzTExRSW43bVZRczA3VFJGYVQwY2pkbl9WY1ZVZVpxYVdwQl9hdFgzOE8wSjMyZkVDbEI5czdEN2g0dkdubDI0QUdwaXVUdVB0X25QTjRfYWFocXF1QjVJRXV2ZUFjNUVXRmRqbkhHelFScjQtR29NVVVUbUFfMEU?oc=5",
+      "source": "Hírstart",
+      "published": "2026-12-26T11:52:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Belehúz a Volán az év végén - linzi meccs karácsonykor, majd hazai rangadó, de triplázik a FEHA és duplázik a MÁV Előre is",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMTRTcDR2eUd2VWdmWW5yelotV1ZITGw3aGFYaXdxUVBFcW15dmRpYlltMTE5cTM5d0ZIZHVwVUJYQ0V5d2xXSUZoME02WFNkQW1jZG90V0t6bjBJejNfMEljUk8zYWIwalNMLWVzTG9Bc3VTOHREZFFYWmtoTnJSbU5PTlpCV19QT0Y1WmFXZERGazF5RzVEX2o3OXNWSzUtb2ZBenh0Rlg4Nk1ydUljb3ZZdDZLZVBncHdxZ1BndmJwbEI4RHhLQ0s1RDRCcExtRnhoS0dDaWJqRW01?oc=5",
+      "source": "fmc.hu",
+      "published": "2026-12-26T10:55:20+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Baleset miatt változások az érdi vasútvonalakon – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0NUNGpyMVY0WVBtMWtRWGlWeHRUNmwyXzJNNElqUktsMVNNWHZoNllwTjgtaF8wME9OS1lDV1I0dXhMcDM5Q0pERlNXdm9Xa1l2Z1BGY3JQX0lvQXRMNXZhZktuVldxQVV2cU9ITnNEOXoxR3RIb1d4THFhUk1rbllxQTdCSmJWSGZveDZnYTA0b3FIUEttZzQ1WHVkc2VJNlJ3?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-26T10:48:02+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: Magyar Péter nyugodtabb stílust ígért 2027-re",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGs1RHdrY1hUYVB0aVhrcl84OXdLUklzZFdsa2U1Y2RSTmsyZHRCTnEtYXA1NV9QZUMtT0N6SUoydjRkZXpmOC1xX1RqbGlMYS1pVU5zLV9aVmpLazdVRDBPOWFDUzNsYV9JalFuZUVEWFllbmJ0UW1sblhLR3lIdVdHSHJ5b2FBS0F5YTJJWW9GMHY0VmFYQU1nZHlZbjJZdXF3RDVVSmhBT09qcEE?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-26T10:44:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "A miniszterelnök és egy holokauszttúlélő festőművész",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTFGTFlnR25ZOG4wZFdiV0ZFX3FVTVZLdUd0VF9kNkdTdXpzbmJlczIwNDcwdE1SLVJXRm93bURjbzFlTjdlZDVPNzRfWl81Y0xlS3M1WWs0bU1MYzl0YUpPWEoya0lnNGZUYmhGX1U1VEpzT3VyNm5ZTk9CZ3h0TDliVXBoZHRGNHZ2SlJ2VQ?oc=5",
+      "source": "Szombat Online",
+      "published": "2026-12-26T09:49:06+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: kö",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6N2hOMlhaWHVEQ3YxNF9fckVxNEZEZGJiaEVuYnM2bGRYYU1fcEdWZlp0YnliaUZ4T3NBLTNEZDVHeU8xeXd5WVdzSDNCZXkwR3lCS0J4bmI1VDhfVWJTYmZ6cno5cWJuQ1B1QXV4c19jazIz?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-26T09:25:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Bod Péter Ákos: A magyar gazdaság sérülékeny pénzügyi és energiaellátási vonalon, illetve a gazdasági szerkezet tekintetében is",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeDlrLUpaTHBMYTlnMHVSWHhzaGJ6Z3dCRzhFWGozWXJwNEpNNGNqcWotRV9kV2tjT2dIVDM2eWQyYlhHQmg3VW01LUQtc3hpWVdSeXAyaEprVWJVQzdLc2pla2FPNUlnaE43NWpXeFhpczYzcXNZYk92QUxocGNHNEVuVVlPaW1Hdy1xVU1UR0JxWEtSWFpDMndIV1pYVGpXeEN4bExmNGJ4LU9lQkQ0elRTZXY0STUxeV9wY0dxZWVZYlRyVEZkdzhYbFQyal9hYklPZ1VIZTJlbUxCVm9pOTNWWmtDVTRIUWRTd0RfVU1XLUd6dGx2U2lsVHdGUGFLay1PQXZCMFUwQQ?oc=5",
+      "source": "Pénzcentrum",
+      "published": "2026-12-26T09:03:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Belpolitika",
       "title": "Tisza-kormány: izgalmas napunk lesz, órákon belül megszólal Magyar Péter",
@@ -86,6 +167,15 @@
       "category": "Külpolitika",
       "title": "Harminckét feljelentést tett a TEV 2026-ban antiszemita megnyilvánulások miatt",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHJxSGxuMWNoSmhkTnU5eDc3YnMzeHgyVHBjX0x0WXpaTnZqYkNtUk5zd1hFNUhJVnprV0Vfemp1ZlJzSksxQ2dIdEpOV0RHV0hCNFdDbkd4RmlWQVgyc1pnMkIxWHZtc3pWejdBOVJicWpGUFUxbjJFNUw4X2VRd0FjTE56czFhem9YaXNncnFZc044bHlIQy1fSXg4RmMzMml4djctUi0zREdsMEItNmZpcktyMHIxWUww?oc=5",
+      "source": "Szombat Online",
+      "published": "2026-12-25T20:46:05+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Harminckét feljelentést tett a TEV 2026-ban antiszemita megnyilvánulások miatt",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlExZThzS2laYnE4cDBqbUFaVWZLeW5sX0ZvU041NUNsRnhjZ3NBLVI3THlhdndHTTItZXZPX09JY1hwc1JSeVZqM2QwdXpqVDRDa015WGphQnpDYXcxb1RlOXEwdW9lZG8tWXhxSExwWThqdk9LeVp6RU1PbUduUDNwbklucEp1QU8xNkpRbFhET0RZME1xZjRCamVNRVZ3LVVRVXFvcEFnV0hfS25paENoZXRwdw?oc=5",
       "source": "Szombat Online",
       "published": "2026-12-25T20:46:05+00:00",
       "summary": "",
@@ -223,6 +313,15 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjRPSGFhWmk3U1FWZGZKUW5aOHY4VjhkMEdHS20wV3JPMlF1LWx4QkNvRGl2TWNWTVVDWlpxcHRtbWJ3N0ZGbS1KMHdhUnNNTWpNdGIyMkpNamJRSkN4bWsza3BVOVNTTlJSdnpRMkdwQnFxbG9UUnNmdndKQzExVFFHdzI4SG83LUx3Tmo5VC0?oc=5",
       "source": "https://www.globalhir.hu/",
       "published": "2026-12-25T11:06:32+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Kvíz: MÁV, HÉV, KRESZ. Ezerszer kimondtad már őket, de tudod miknek a rövidítései? Lássuk, hány pontod lesz!",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QN1Zpb2dHVkxaRXRpRVFHMFBKakNMLXQ2WHVseGdTcWRNRGQtekJoeUlfZlZsdlcxUzlNSlg0d0R6Q1pVYUN3WEp4TlE5cWNVTzFRUWE2YWVpeFhNZGtNNW53OXBYWVF1TklDTlk5aVB2cEppd0c5MWloWE9UUQ?oc=5",
+      "source": "Keresztlabda",
+      "published": "2026-12-25T11:00:00+00:00",
       "summary": "",
       "image": null
     },
@@ -480,6 +579,15 @@
     },
     {
       "category": "Külpolitika",
+      "title": "Izraeli közbiztonsági miniszter: Betiltják a Hamász-stílusú maszkokat a tüntetéseken; az arabellenes erőszak „szégyenletes”",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUhjVlF4dnBjRHNqeXUtYy1iVmRTMUJoVVNRU1lON3o4MUptQnhON3pyZl93Q1dEekFQN0JxS3liNEZlVlN5VC03QUh2cTJ1RzBSX2s3OVVkLWZ1Tmc1Uk5MLTVBc1NOamV1eVpjZ0U3dU52UVgtWm9zQ0ZscGtFWGdhbjBwcGh4NVJtclppWnljdTlXZzRERGRBSDZuVEhuUTJZU0FtMTZWQktrcnNkSUNScF82R2dIQ0kyeFF1TVJsTzhseU81Q1JGaHBhN2N1TXVkXy1hLWdCVHAyLVdReFhqbGh3MVpo?oc=5",
+      "source": "Szombat Online",
+      "published": "2026-12-24T22:31:15+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
       "title": "13 embert vettek őrizetbe a jeruzsálemi jobboldali zavargás során, miután a tüntetők rendőrökre és újságírókra támadtak",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdDJoTDVmVUc0cDl6SDdTOGlpTDh4RFhDcDE0MmQtZkUwbk1JQmQ5WFE3VnFUX3lLSjliWExEcG1qZ1Y2ZFJzNV9GR3RJRVMyczlzaWdKT0x4d2xDWTdOWDMxUFo5MjRVWjIyNEJlYTBtMmNYZW5iTkFMd2pJbDdZSGF0X2p1Ujg3bXI3ZlFISU04ZWVUMXBjZGVEeGZybDg4MXM4bmYxcU5GMk92ZFFxOUw5bmNMeGQzdEZ5VTRWR0huNWQ5aElnNXpWZXdBeTVoVjV3RFV4cEZnc0NUNUZZMTV4SVpfTXVHYXB4TmRVWUw?oc=5",
       "source": "Szombat Online",
@@ -556,6 +664,15 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONEdPaFYwOWFCY3JveFlNZkRyb0JVYzBlTGVzZU9TNTg3eEU3UHBGWW80QUk4TUVBcEFfOHBIakFQWVNEbXZEX0hkbGludF81ZUZKX3JyenhRMDh3ME5oSzFFRkpIOS1BUE16d09yVUJPc0d3WGh0WHZCNTVMLTE1UU1ZelZaYU8xcm1xXy1RR2pfcWR0Q09acWhB?oc=5",
       "source": "| hvg.hu",
       "published": "2026-12-24T17:43:39+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Pilis kimaradt a BKK várostérségi közlekedés Paradicsomából – kiakadt a polgármester",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSi1TT1VVNVhQZHlVY3IwdGhqTms2UDRlbVZoRmdxM0gyM1piWmE4RmR0ZnBwZmFBS0VLWVNCZVE2R19lSzJwYVUwYnlqdjcyVVh1WmY4VjJKSEdiUE5GdkYwT0VocGdEWGNiaUczQjA2cGNpQkhqcS0zZDltS1dYalNSbnFVY05tMEhWZUZyS2I3SXZxRDU2dUs4b3lnTVk5S3A5bXpjVlhFT2stZVN3?oc=5",
+      "source": "www.pmonline.hu",
+      "published": "2026-12-24T16:47:48+00:00",
       "summary": "",
       "image": null
     },
@@ -2131,123 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWhmQzAxYUloWGRZYWdVa3NyOW4tQVB4cE5xU3ppdkZnalZIdXNiR093ZlBrX012YVZFb1lfWTVaMUNXTDg4cEpJOWlPclVRVlc2RmFhMUNhcDQya0NqSDJZdWxJbG5CbS1mZ1g2N0hCekF3d29HZUN5WHl6WHZiYXJsb2xjYWRyZXU4cEFSdmI3elJFd1MzUHZ0R0pjZTEzWVJfZDBabW8?oc=5",
       "source": "https://www.globalhir.hu/",
       "published": "2026-12-22T17:49:06+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Belenyúl a kormány a magyar médiapiacba, itt vannak a nagy felülvizsgálat részletei",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUF9LeFZ2bktIYU5KaG1ubHRCM1NWSHBiZU1XMm1paHd3eXVWcmlFYS00NTV0bDJ4RFFQal9XYWE2UHVDZV9lQVZ3N2NHaHFUMnZORl8wVjdwT1hwbC1SeXd2NDQ3Y3lTOHB6U0hsTlpVVEhTbGZNODY1UG8zUktBVzlyNTJ1LXFaNWVJMXhlZW84cDlBdEh6VmRLQkRHeDJVeEluQjM1M1BVd3RBTkdYdXBUNktZMWc4dTAxam9HVExFbXo3ajJrQm5aYmE?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-22T16:47:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Zajta > Mátészalka: pótlóbusz kora este – MÁVINFORM",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUGV4Z0lud3ZOVERqUFlVOWE4M2V1bnAyWGFROGVkNFFwdU1iQnJWYnREWjYwdUw5bDQ2NEdvbWJwYWVEeWFTbFlCWE96UUg5Zk1sRkFEU3pqcW01MVlIdTZOT3hkekFiQ2NZdTZvS3U5RzV1bnIxZlBBQzhOUllMSEhVRU5peEpaamJnaXlrYTF1WGs3?oc=5",
-      "source": "https://www.globalhir.hu/",
-      "published": "2026-12-22T16:38:28+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "Hírszerzési jelentés: Magyarország szomszédjából irányíthatja az Európa elleni támadásokat az orosz titkosszolgálat",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOUhETkxxSWhZRjdvX3ZHRmJlWDJPcFN1ZXQtWmw5QWZ0aFh1eDR2WUVLa29nbkhWYzdEcFV0NzZ2b0lYTHFoT2h6dHY0SjAxMUFfN0hIenBMYkdOak5FNmZ3Y3piM2Q1Z2tfbkFxTnZYTWhhblVRc2l1UUQ5N0ZwbE1fSWw5eG1ONC1DMk1mMVhXU21Zc1ZZUC1jWWRoYVBHWmtXc1NBbDl1TEJZbUZ6WTlmcUd0ZWNVNm9obXRId055Rm1iTzQtRDF4SExVQ01GcDVuc19oTGZRWnlfNFhkQUFGdGswNVZlTlRfS0hENEpoX1c4?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-22T16:18:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "MÁV",
-      "title": "Ózdról 16:00-kor Miskolcra induló személyvonat nem közlekedik – MÁVINFORM",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzF2NG5GUEFPUGFKM1FkMkhXUVdDeWpNNVNkbUlxY3l3UFpNaFBOVjlGeHhMQ2F6LWMwMEtZX21mUGFnZG1Qcld5MTZLQUVPQVZVTnVrdHNidkJ3eG96Nm5HWGZWOWo4c1Nrd0k2WG9XMTJMbUFvcUotamhZd3B4QmpuX2MycFlGMC1TQUlJNnpYc2dMRWxXSXhhN1lCYm9EajRKWi0wV1FvaEstaU1xQjA3RGk?oc=5",
-      "source": "https://www.globalhir.hu/",
-      "published": "2026-12-22T15:28:02+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Így hitette el két űrhajós a NASA-val, hogy a Mikulást látják",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQ1lnRnBBdlV4M3A3Z3VSdm5QZHJRWDZITkdGSFpTVXR0T3p0OGY1QmowTVdDbWcwcG12OEZWeHVDZUpCZEJwcTFZYUNvaERPV01JY1RhaVctWnYxdzIwMkxuOVVUb29N?oc=5",
-      "source": "Hamu és Gyémánt",
-      "published": "2026-12-22T15:24:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Szarvasi Jégkorong SE U10: év végi torna",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN1kxVEphampSSWIyTWlTbXNKWjVFaFFxc3U2UUxwWEhabi03VHV2UlNPbEZDQjVwTjZUV3g5TmtsUTdyVFV0Tm5ua3VjaGpodzQ4a1RxZk8xbkpxRnhqXzZNZXJmWWN6NVdjaXJfb3hzLUFCZldNbXhFc1BBV0ltRGNwVzBNNVItcDBwWg?oc=5",
-      "source": "Newjság",
-      "published": "2026-12-22T15:22:56+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "A Mészáros-féle autópálya-koncesszió után a koncessziós szerződések szabályait is átírta a parlament",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kUDZCaHByN2kzUUlKQUNEOG5FRXoyRVM3bTFUaFlldU9CMzNjNVBZTUN3RTZKaUdUYllHc2NGeUVoNDllYjJtT1dpNjFyWEdGM2l5bTlmbGdKeTdzTnRzZVEzLTIxalB2QkMtUVJxVXpKMDhMeHo0VjR3?oc=5",
-      "source": "Forbes Magyarország",
-      "published": "2026-12-22T14:51:01+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "A Christmas surprise: California’s high-speed rail develops another costly problem",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSndVRVZFZDBBOGpfb3FKNTEyYmtIRUxhT3NYMy1HZS1mczNJVEx5Y00zMkxvLXdobWVSVUg3aGxpOGFlU3plc29WZ0dFQXJycjRONk5la0dVOXF3ejBNRkJKYng0dnFIZVA3UXV6OUh2OW5HZWFYbmNIekFQUTNQSmVEYmdid0QtbG42MUVyTTB3RjQxZllDaE9QeVRKd3RNX0JjYjZSb2dHSlRkSTNPU0JvVmxzUk0yQ2t6US1DOGgwSEJ4Tzhvb0tMRWxaaVE1?oc=5",
-      "source": "Los Angeles Times",
-      "published": "2026-12-22T14:30:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Elfogadta a parlament az oktatási rendszert korszerűsítő törvénycsomagot",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNVVWOHI5dEVHQ0c2NTJwRUtPWkFKb0NxYjRtM1dfUzh6UllOamlOVXNrSDA2azNQaFphVHE2T2hWUTZiWjNRVlZNeUFVQm5NazNFUlhGTXdFZ05ZWFQxSzROVTNOdy1zeFBPR0Ntck9VdEdtMnFab0g4VGJPTVdnZGhwQzFKd0RDM09HRENvOTNqRklpd2U2dzF0SUw2dw?oc=5",
-      "source": "Magyarország Kormánya",
-      "published": "2026-12-22T14:28:28+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Tisza-kormány: korlátozta a parlament Magyar Péter szónoklatait, több fontos törvényről is döntöttek",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZDBadHJjZ2RNM0pCZUlxTW5sdDR6ZGNMaVZNdG5zdVNuOUh0Y0M5MkFFUTRUeGxENFd5bVN0Vk1DeEt0Xzhqd0dkUV8xa2VMS1FhREN0Qm5OV05WN29fUG9vQW91M2lCM2pHU292MTJLREFtOTVjRzkzdmJpOE13eW5kRzBIZ2Z2akJERE9UT2pRWGpxXzJoOHhWN25FRjhPUzZTRnB1QUhNZG5XcHVpM2wxNGJlejVhcEduS1BJdFI1YS1jVGMyRVJlbTdKdmQxTW5sYTNuLVNWTURkeDhBeEhR?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-22T13:59:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Megállt a kedvező folyamat Magyarországon: egyre többen készülnek nehéz évre, ettől tart most leginkább a lakosság",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmZUUlpTNnd2Sm5hRmhUb1VBTEVlYkpydENnUFNrTzVhRzRMVk5kTThtaVpfRzhwUS1jVnJvOUpKM2JiT2pBaUFXTGZKX01tZjY4LXRLOE0zRWdSd21oc2U4N0d1X25ENVZrdkJVSUQzMXZyRmE4RFRBellUYXhxRk9hZ2NtMXAteWxaT05tRjk5c1F0aTJySGNWaFJhSE5IbHdzX2l5NFhyRUdJOG9lNHp4OTFRcFUyaGxMQmdxSnVOalhwV1czemJ5TkFLWnhYWHpHVU9nYXRpZ2N5cHNlMEdpaXNDN18teXQ3VWhXaw?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-22T13:54:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Magyar Péter váratlanul szót kért a Parlamentben",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDlLd3JfY1ZjRlVqeVAybXlIZHpmakZMZHlRU1BEMXVrNnNNTlVfWk5pZkVjVFlrZWVJWnI0MzZzMVppcWhaNDZPMmVJWUJDc01mUTdWQkt0S3N6Zk9TVC1jdFVaYXpLXzE1Q0tmclFoV29wVGRPQmJBTlNiRS1Zc1VrOEZva0NONnFyZ09RZV9Rc1dYR2hNSWhMSmpaSjNoRWdjODE0b0x1bnA1RlhPNmdPaU5kQXgyeGc?oc=5",
-      "source": "Index.hu",
-      "published": "2026-12-22T13:51:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Bejelentették, így változik Budapest közlekedése karácsonytól",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE9zMzVpR3k2VEhPTDA1aUZZR25KbDUwNmlrYmE2cndkZHdqVHJiM0w5cnVFeHo4b1RvZHB0OG16S0hyU3cyWFA4cGM0aC1Hd0hjcHBaaWE4Q2JhUVJseTREMk9oclMxNHhqSDdGSjlXNlRFSEk0RVNQSk4zelN2OTM4XzJ5YVZhQVhKY09CZ1Y1cS1taDZRQmlzNGplUlA2dWc?oc=5",
-      "source": "Vezess",
-      "published": "2026-12-22T13:44:01+00:00",
       "summary": "",
       "image": null
     }
