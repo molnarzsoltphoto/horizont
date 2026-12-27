@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-27T16:56:32.719264+00:00",
+  "updated": "2026-12-27T21:24:18.137794+00:00",
   "articles": [
+    {
+      "category": "MÁV",
+      "title": "Debrecen – Tiszafüred: pótlóbusz este, éjjel – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXFrMjlDY3duRDd5UllrQ0RORi1IQmx6TDM1ZDBZNTU0aDJsbFEzb0J3LUVKRFFldkVDV1BDczR3QkdJLWgtdXBBZ21Ra0NnRkl1SXZiMkZSRjRMS05pWUYxUjdkQXJRV3RYUjNGRXN3ZmFXOEw1aGhLaWxIYS1GTWlQV1piX09Qdmc?oc=5",
+      "source": "Hírstart",
+      "published": "2026-12-27T21:08:57+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Debrecen – Tiszafüred: pótlóbusz este, éjjel – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2c1aG81dnQzcFdRcmN4MlJyeE9fTFZReWpDb3g5OVU4QUpWdThMZ3NHZVpNX1BpbHl2TjZkR09iTTEtRW1Bd0lxdm9pN2FjS2JGWjBJaFJ2NDBycWZ0em5hRF9qdVZWa0ViS0VKV3pqd3o2WG56WlZkUTBJZUtrWUZfZFVjend1cGtIZVMtdlBIRDZZdXkwcEFR?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-27T20:48:02+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Miskolc – Tornanádaska: pótlóbusz este – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzRXWFAwanpyNWZfODBvZXFMOTJ6N0EtSjFGWTRMQUJiS2pWNkczWU1aeklsLUI2ZzFBejR3NmxRZmc2NVdrVXptVnd5dUhKV0FadVZ3RVdqakswWUhsdlJIeS1Xejk2M0VjR2sxd0phakVLTk1YNXlIamtMN2ZJNHR0d3dGZmY1eXJqRVE3MHpBbjg?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-27T20:33:04+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: a tervezettnél lassabban halad a törvényhozás, de az év végén sem pihen a kormány",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaXpyS2ZaVTRBdVFUUTFOeDFLclRfWG1TNnZpN21OVUxsM1U4Q1RZUDEzV2w2eEZtOUhSS25Wb3dlWHduVVM3cVZLNmhKRjFGZFJqdDB6WE5YOTlNSWNfc1gxNDBvWDdyTHBENlR4QXNkaVNqQ1M0NERIenRkVlpvNUVnLVNWNUx4REFOYWFJbE1DdUVVRDg4TlBRWEZvV191ZDdlbElFbHdUOTdDUDgzbFlQeml1RDlkM2NQRmwxTUJJRmEwTkdJa0RsWG5EelgxTnl1c2k1M01CaWRJ?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2026-12-27T19:24:25+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Szolnok – Jászárokszállás – Vámosgyörk: pótlóbusz este – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMC05bVpobm9Nakl5dV9KTERtc2ZXc1M4WEIzWE9sVy1LRzA2RTgwZlgzeloyaGFOY2ZQS1Rha0xjbDNTd0VLcDZVcjBmZWQ3VEZNUk9RcnNKOGJiMm04ZmZ4UzhoTlUyU2Fqd09qMlgydE1RRXhFcFVmTmRLWEJoU3FYQXJYWHRueC1oMjE1c0p3eXVIeDhNWjhTRDcwdTFTVm54aVh3?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-27T18:03:04+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Kötelező helyjegy Volánbusz utazásra: mutatjuk, mely járatokra kell fizetni",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE5zbVcwd3FlNzd1MjVGU2daV1pmRkp2X0l5dThNMXhJMzhZOE9HeVVMU0JFVV9GRjl6T1FDRmRvZjFQa2FITk8zcXhyblpJU1U2M2NqV3RVNFljcXdKRnlzUEdmeDdhV196allYaFlockZucGpSQ1ByM3lTYlQ5SzNFUV9PX0pZNW5tSV9rTk9LbDgwd29YOTNhM2VVSUtHVVlNbTlNMGw1YmJaV2dJ?oc=5",
+      "source": "www.pmonline.hu",
+      "published": "2026-12-27T17:00:17+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Jászárokszállás – Vámosgyörk: kora este pótlóbusz – MÁVINFORM",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYlA2OHBvalhlMWszSUZDX2ZzZG52YWNvVG80RnpfT1Rha1Rrc0JjbkZrOEZkSEVpOWVxNUNSNTgyN3FFWDJTTGlCWFdIVjFBX2tDMUQ0N2ZsWGRlZmdoSFNDU0ZOSjhnMkFpQmpQel9jUDlEOGY3M2hjbURqX3VRLVFXbjhPSWNZT1Zuc1NDRVo1b1Vyak1LNFhzVnJ3Q2lsYmc?oc=5",
+      "source": "https://www.globalhir.hu/",
+      "published": "2026-12-27T16:53:07+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Csillagászat",
       "title": "Videó: kritikus hiba a Nemzetközi Űrállomáson, élőben közvetítik a javítást",
@@ -20,9 +83,27 @@
       "image": null
     },
     {
+      "category": "MÁV",
+      "title": "Nyugdíjasok, figyelem: kellemetlen meglepetés jöhet a busz ajtajában, januártól már az ingyenes buszozásért is fizetni kellhet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHltSkNzNGwtTWZyZGZKd2FqY2ZnTXV4Qjd6TV9fdzhpeHBTZ2lJbUxzMEI5Z3RMeEwzZjE5QW1mcHRBeEpCN21BMlNwdkNXRHFxamF6WkFhRzJJWE9CUVNUajdYZjBLMlFRY21CS3AxLUNXUUFydVdZQUJHY1dVdWdTNGhBOWpTN3NqUS1hQS1uT1JZUVM1S3lHSXowbXJhRlhxWHFTWmdsQUU?oc=5",
+      "source": "Economx",
+      "published": "2026-12-27T15:49:44+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Csillagászat",
       "title": "Második űrsétán javítják az ISS hűtőrendszerét a NASA űrhajósai",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXk5cDk0Q2pDV2VxY2ZYV1pPVGw1TzFuZ0dQSi14c253aEd3YlVjT3VWeXZ5Z0Y2TlJueV9mYlhWLURKVVVqN25MLTdZd1hNNzRiekRPTU41d2RXdEVjWWVYc2tjX0E4NjlRODlPcG9fSU14eWhMUkZJQXZZM1cyTDNGS3BaREtZbkItWnpqRC1Wbnl6cEItM0lYMGY2bnc?oc=5",
+      "source": "Euronews.com",
+      "published": "2026-12-27T15:04:38+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Videók. Második űrsétán javítják az ISS hűtőrendszerét a NASA űrhajósai",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJBSU5FN0Item9OQ0h2SGcyZkMtbThNZFZNOEpJdUhLMG5xc3l5NUdraDlxV0QydDVaMGNJY29iVHVSRmdPRzdNN014dnF4TXA3NXVPV1dIRnFHZ052alRsS2pPRXlNM3VGTUczVTBfOUlhMW9UUDNISkZBSkFPY3BISktTY3lqS1l1WUpSTWJBTm9sOU9jZTQ3Si1uaDFyQkgwWG1Zbw?oc=5",
       "source": "Euronews.com",
       "published": "2026-12-27T15:04:38+00:00",
       "summary": "",
@@ -79,6 +160,15 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQkI0ci1HSzJpWmo1SmJ3WTRmSnVuV2l2QnVGaGd1R3EyUTNoaVhqZGxRVGliaktJZ3JOSmpNaHpRdUJ2bnZaUkdkQkkzTWxTbGk3UkFfcTlnUzF6SldETW82cjZjLUhSeXlWTzFDR0tGM3luMlY0N2s4dDVlU1phMmc2T0FMQXpDOF9zUVdxUlByVHEybVdUVXJTcGl0ak00LXhlUnA3LWI1ZHZQZTV2R2NoQWF5Y1UzVFhaX0VLVDdPQVZuUzc0NFdmWHNDRXZyclRzLXRtTDBMd1otT1FRdg?oc=5",
       "source": "Szombat Online",
       "published": "2026-12-27T12:44:32+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Jégkorong",
+      "title": "Jégkorong: U18-as női Világbajnokság Elérhető élőben, illetve visszajátszható.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHhFY1VONHl0Snd4ZXVrTTBuWW5HakZWalA4andXblpvWmY3Z1VxYS1FWVNUVEdWWDNHbE04M2dNWUlNRjRCY1FNSWhMeHVGdUtpZ0FNVVlfcWxNVDlITThSN1hoeURqY1ZBSkVhSnZEb0ZzMGYzQWVZXzZuMTEyREYwbDZ5VU5jLW1JLWtJLXZwSXdRZVE?oc=5",
+      "source": "CANAL+",
+      "published": "2026-12-27T11:44:45+00:00",
       "summary": "",
       "image": null
     },
@@ -1667,6 +1757,15 @@
       "image": null
     },
     {
+      "category": "Belpolitika",
+      "title": "Kiderült, kivel és mikor alakulhat meg az új szerb kormány",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSElZM1FlOXhwMlFLSUI2TWpDN0NSeHhtRmUxT3pVOVJOdFdEd3dqeFJwVG1LaUVScUVRUkIwbzRpNEpnbktYZXN5ODI5NDZNakJSbXZRNEFxUkx3blEySlZocDR2OXdrbC1pdnVnMTVUZW5JSHliZ0I5OG1oSVJFeUdEUlE5dzZUT2F5bXlfTXlYQlpLQ05hMHM2UHhRdw?oc=5",
+      "source": "Infostart",
+      "published": "2026-12-23T21:25:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "Náci szimpatizáns fiatal késelt egy német iskolában – három sebesült",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXRyMnpCUTBETzg0ckFEX2dTS0RVX2hSN3BGNGYwcS1fYzN6cTRYSG5UUVVNemFZVFJpbVE4aXJBdTdKcW5RN0dIOW9nUmJvS2Y3YnpRdWhSVzljT3J5YnQyZ2tIZzJKWjdKUl8zTEwyc1Y5MkxZRVRtVElFck9lRFNLU0lYVm1PZWxtZ0huYzBISk9PaTF6cTZWVEpIZUZkc1RVUVhn?oc=5",
@@ -2149,105 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkxFRFNFQ1N1X3pXV3JmRE5hbjI2TVBiYXdueS1ra0pyQW5MMGpZQjh2Qm4tU1ZfWjQxbGhzTnBGRElJZWNtQ1FpZVJZT0ZHYXRNZ0gyek1BcGFOa0lCX0xIajdlV1pyRzI1bjVQblQzN0ZNdDFjM0xlX284NC1odzJxR2dKVnNPaGJYdUtOcnZ5N0RKLTdhdTU5bw?oc=5",
       "source": "Magyarország Kormánya",
       "published": "2026-12-23T11:31:02+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Vitézy Dávid: új tarifarendszer jön a BKK-nál",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TN28wWnFaNEFnYXk2amhKaG5Za1VZM0g5Z21icEJRWk5pZk1KdUNSUnhlb1ZzMWRjQVJILWFZRlEzQjh2aTJKRTZid0xVUG5qRU05Wk1kaDdnN3ZCaEctR0Zady0wTFkzQi0xb0tvN1M5S0llMDk4OVVGeVFQRWlGSDRtVU54RjVSQnZqcG00UGpRNF9CY2ZnWQ?oc=5",
-      "source": "Pénzcentrum",
-      "published": "2026-12-23T11:29:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Színt vallott a magyar gazdaság kulcsintézménye, amely Szíjj Lászlóéktól is szedett vissza pénzt",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUJUSl9JTkRQbWktVzRidFc3eGI4bm1KTE84d2RYdmJqOEVOYXBDZnllajR2ajRPYm5PN0hMenlPYXU3V1I0SnROa1VBZVk2MHcxOXlObXBkM01wazlKZ0MxeGRWc2NIOWZPOEwyN20zS0Joc1B2bGphd1ZrOUFHSVlOTzNCM1Fjejhad19JMm5IUHpXOTlTMnNDUWZkLU41M0hubWx6ZDREMFpNcVZFRUV2OEdpYVBxZWFlcHBGeTFBOVRGeFFqSg?oc=5",
-      "source": "mfor.hu",
-      "published": "2026-12-23T11:25:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Nemzetközi vasút",
-      "title": "Americans love trains. Imagine if we had good ones.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUZvLVhpTWg3M25aUzlLeVVZQ1pLbE00NGMwbVdpN0pwRjBlZEhhMXFYUlRzZC02cWpOQU05SXBJQ05XSTAydFhMSmFpTGI1UjlWRnJSVnRncFZ1aGdrcjIzZUNFd2w0WEQyZkMwN2FRdHpwSFJzVWFPUEl0SXJ6UUFFWElNSVVuTmJiUlVtaw?oc=5",
-      "source": "Vox",
-      "published": "2026-12-23T11:22:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Hivatalos: két kedvező változás jön a magyar autópálya-matricáknál",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDZJMmk2NmE1WDJzczFFOGx4MFhTNk5xWnUtSmlzRlNKd0RtdHNNUnlod0RGbDFuR21laFJ1QlJWRFdaU1FaZTY5MFNKNVhYSENlZmMwREVCNzk0WHpHOXJHdm9zS0lKaUhKUmZXZVpJOVY0UWpCTWFuc2ZBQVFoZkJZTlQwNjBLOVlNNGhjaklLNmF5czJGM29VZFhzMDZjYzBYYno3VUo?oc=5",
-      "source": "Vezess",
-      "published": "2026-12-23T11:18:44+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Mi lesz, ha az AI mindenkit kivált, de senki nem fizet többé adót?",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3c0X3JsXzg1cDdYem96N3ZRbllrU2lmYVVhUkdNZUZ1aUtqYzR6d3Nid2VTVHp4c2VVSU5IcU5kYVFIczFFdXkzcE1RU0lXa01RdXRCSDcxSHk4MkpsczZKbVJGZmVqQXhvMkdDemZKdklJS3JtR0xncTRLeUhhV0pkRkRQb2tJUjUwbmZsQjd2dW1xcU5ocGFxZG5ZMmMwZ0JpSk5oTQ?oc=5",
-      "source": "HR Portál",
-      "published": "2026-12-23T11:12:45+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Átlátszó: közvetítők nélkül szerezné be azt a kémprogramot a Tisza-kormány, amit még Orbánék alatt is használtak",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeWphQWpVRnBiY1VjclV0ZkRPVVYtdHBDSS1VaTh2TlVYcG5kSnVKX2k4ZExDaEppdmx2TnpLOHptMGlSWnRkY2dfdGJiaFRpdkI3R09UUnpEY2dfbnpQMVdiM0Q4eEtOVGdLaE5VOEFpWXhKcnQtSUY4elRMZw?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-23T11:04:12+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Magyar közlekedés",
-      "title": "Változnak az autópálya-matricák szabályai, újabb útszakaszok válnak fizetőssé",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUpPMjZYVDVIV2RsTjkzNzFHbUREeXl5aE11UW50S25HVm1zMmM5WTcxOWJlTTJlVlFVWTRXRUc2bEFnUkRWdElvWHhVQ3JQT2tzSjlPbDJKMUFIcFlsWWhEWXVMV3laU2VQZ0JYN0RHM1NEbTI2T0o2UmM0Z09LLVVvQjJldHlmenhOX1ZEc1MtX2hGdHR3YS1hZlZMaWswSHN0ampWaHprdkdyTUtRdlBvMnZSX0k?oc=5",
-      "source": "Infostart",
-      "published": "2026-12-23T11:04:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Csillagászat",
-      "title": "Tech: Baj van a Nemzetközi Űrállomás hűtésével, űrsétára is szükség lehet a javításhoz",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbV9DemNUbGdPY05qTGlBTUZWSUhpOHJ5SHVid2J4U25qWklmRGpMSTZXNF90UzVYQThqWmgwV05Nek9WaGY4a1dhY0xLODRuQWFPQm1WT1JFY3N0V2VHNUp5WXY4d2tQekRVRjBNOHo5VmNHQV9IdkU0WHlxb05TbTVZQzJIQVdXYWNmc2FjVTNwZ282V1hsNg?oc=5",
-      "source": "| hvg.hu",
-      "published": "2026-12-23T11:03:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Belpolitika",
-      "title": "Tisza-kormány: 3700 milliárd forintos bejelentésre várunk, béremelést kapnak a pedagógusok",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjVJTDUwZEkzNDE1Y0UzUTBTY0FLcHlxMlVaaE94Y3c3N2xSWEVVN09GUVRPcVkzaDRHdThJdkJXaEFYdUE5dkpoRmhUUll4Rmp4cFRraGk2dkVhQ0lGZ2x3LUxmYWhqM1oxaXRTaVJTWHBDamNCTnZFYlkwVlFDRWtUMFRjamxDd0t0LV9KTGFEQjBWdUlOU0lRcEw5ektBMGs3MTdJVktNN2t3VDdBQkxnRTlxd1psRGhBakhRRmxWaF92d3JrMVR5Z3c5TW1rVkJrMw?oc=5",
-      "source": "Portfolio.hu",
-      "published": "2026-12-23T10:28:00+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "A zsidó identitás válsága nagyobb fenyegetés az antiszemitizmusnál",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXNobmdZOUkzelFOdTRTa3RmREFIQmNQNlhkLWJZVVBjYkVLUldqcE13dE5iaENNczdJNkZQc00tTnQzZnRMYmRQLUxBTWdiR3oxTFZnQmNRTEYwWDVwWGR5dTFzVzFFbUZFbmxZOFFKRVRXd0t3WjhHRTVKSTdSbFFjOFotRTBQTVd6cHJCQzUwYjV4cXloOEdFQkN6U2JueHc?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-23T10:25:09+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Külpolitika",
-      "title": "A zsidó identitás válsága nagyobb fenyegetés az antiszemitizmusnál",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1MxUWgwakw3WXB2OWljOTlsMzV6VEh1RHVGV0ZWZ1hQbWlrX21LeEhtajF4NE1rT1Z3WGZ6OEVacl9lM2N0dWtxOEFSQlU1eE5WVXdfQUx5Y1pzVWhJa1FUdDlSYzMyMzVzOTFVQXFRQmhJem45aFMtMUlNdFJJWWp1OWFMUmR4SGh5RTlVUUNlNF9TYzZzaFpKMzU?oc=5",
-      "source": "Szombat Online",
-      "published": "2026-12-23T10:25:09+00:00",
       "summary": "",
       "image": null
     }
