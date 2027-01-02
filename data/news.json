@@ -1,12 +1,129 @@
 {
-  "updated": "2027-01-02T02:53:55.262113+00:00",
+  "updated": "2027-01-02T10:11:48.952323+00:00",
   "articles": [
+    {
+      "category": "Magyar közlekedés",
+      "title": "Drágább az autópálya-matrica és a Pest megyei éves is többe kerül",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHRjajlVcHg3am9oLUVrRDBEV21lY0RiQVpuRTl4Uy1PLTFnckptRmxDbHlXeWROQ1dMeTNnWF9lNXZDTC1mOHdxTGhCZTE3bVoxa3Bwb1l4d1lZTms4VDlLZUw1SmdvblpDZm0xZmRJVmY3UXprSjdsWmhIaEcxWXRPZmpVUlFFbHp3eHNwVWQ3RFA1NkJB?oc=5",
+      "source": "Budakalász -",
+      "published": "2027-01-02T09:56:25+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "MÁV",
+      "title": "Török feladóátlót igazolt a MÁV Előre női csapata",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFpVT2RTNlRzWmsxQ2VCR0tuZGg3Y3g4akxESFM5RmJTbHJZM05yTzB5c0JYQm52cWtHalp0NjFqSk0tYjdFQXoycjYxazZxcFNJa05ncmczR3lrMUlNT1UwTmo0OWNDNHFYa2ZCREtVQjdhaFp4czU4Rm1fVGZuUw?oc=5",
+      "source": "fmc.hu",
+      "published": "2027-01-02T09:36:32+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Az USA legnagyobb nem nukleáris bombáját is bevetették az Iránra mért hajnali támadásban",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVBvVTljWGNULVRUQU9DWTVSSVc2U09kUFNxVFVKb3Q2c3NZbzlIbDRBdWhBVjVqcEQwTVZZS0lhTFI3Vl9IekdHYzNIaWUwZVNFV090Qmk5cG5WdmxjWUEwZ1N3S3UtTHVNaVlkVmdiTW5VRm5BRHBXY3E3bm9CTlJqcU9iamsxLVVQcDlfeEUyVmpUb3B6U0E3bFU0Um5tMExETTJHc3dNREpxdy1pYXZqOUJGR2VOM2ZWV04wR1ozdnhjUjI1ZQ?oc=5",
+      "source": "Szombat Online",
+      "published": "2027-01-02T08:06:59+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Mit nyer valójában a magyar gazdaság az akkugyárakkal?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmNLQU5DNGFROXdTQmVESzFyUXAxT2hqMkVOdlNLUzJBR2RDUWpRajVaZ2IzcEE4ZE5KbmNWU1E1VUhmcVVMTGoxQ2Y5bWlQZ2toTThfTG9aV0Q1SVpwWDNRRVlsOTh3VXBRLTFVSG0zWWhxQmhoMkFiYmEyMzBNaUhlUzdORGpsTy1vM0FCendXRDlGVk9FUl9Mdl9pNlNx?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2027-01-02T08:00:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Betegek és szórakozni vágyók vonultak a föld alá, miközben Irán több tucat ballisztikus rakétát lőtt ki Izraelre",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeURXU3VPMVZqTGFZVlNSMkJwQXdlbTRicXZuR2pGeTRqdjVjdk1NLUFrTWEyWHRMYV9UTTQ4MG54cllUWVdhR2RlcjhablE4R1ZaSkhLdWd2Z1FiQWx1WHNON0pZc0pTLXM1VDB3OGtUUXRKVnBKUHVhREpST0w5SWtlcTdpcFdqdzI1SW5uNEdGWEdkM05WS1FnVlVCR2p2V3JDM0dfU0t5RmRkM1R1QUhzNGFtOFFnMWhVV2phZ3FKR0pKQUEtSG90WllsNHRMLVZSRFdqMXFUT3lRMVE?oc=5",
+      "source": "Szombat Online",
+      "published": "2027-01-02T07:54:02+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Az USA és Izrael nagyszabású légicsapásokat indít iráni vezetők és fegyverraktárak ellen; Irán ballisztikus rakéták sorozatával támadja Izraelt",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVUVDMy1xcDJTMEE5RUNrYW5KSjZDQnp5WVp4aVl6a2ZUVlJrRTdGNGJzUUM4emQ0SlJjOHp5Wm16N1k3eWFMY1BKcTFrSlVhM25ySG9ERTVSYW93cHVLRVU3aWMwbXVUeEdfeWRhVGV4VWhuRXFWRm9lVEprd1lkdjlFbWRzVGFBdjZxcmk3Y2d1dlg4S0tEb21RNzkwN1BZWVd0RlVGamh2bGl3aDhvaklfc3FTeHdDMlVCeGpqUFBFXzJRT05SaW03NS1DOFkzVVZUNHVSbEdMaVcwUXAxaHdUT0pZQklVY1h6TjlHQnZObjFtclZISlRidHNxSmxsdUd5bm93?oc=5",
+      "source": "Szombat Online",
+      "published": "2027-01-02T07:41:39+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Külpolitika",
+      "title": "Az Egyesült Államok és Izrael közös hadműveletet indított Irán ellen",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFVRa3hmVkJBeHM4b3FlX1A0ZHlVOXZfQjlDUW5MWFFVNVZ1d2wyd0x6ZFoyaG9WdVNTbHFhRDI0Mk85RS1xVnl6ZnhWb1NuSlJNRDI0NlVfWGttcy1HSHQ2ellhOFRXYUdabXAzSXBIVVZfUkp0SEVuajZDdFh2bkE1WVN3eEh3TlJmcXRUWVUtekhtS0pBMHRQaEtkYXRSQkppZw?oc=5",
+      "source": "Szombat Online",
+      "published": "2027-01-02T07:33:15+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Tisza-kormány: hatalmas változások léptek életbe Magyarországon, újabb fejlemények a gyerekgyilkosság ügyében",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcGJRSGk3NHlZRWo3RnVOLUc5UnNaTEVKRzhGVG1ZMm5DMDRKZEJ6VzZlUGRvVmZuZUZWbGVXQ3had2hZckxNNVFjQ1J1TjVBRGJzdW9LcloyU0NyVUZDdEJxRFl4Q2hWeVhfcmVEVGR5RUY3c1ZBTnZwU1EwOEdjcUc3SXRndnFCQkxpTE4zSTJtcnVwdmNRSGdydkI3QVRGLU5oYVBrWDJmbUxNWWxONC00UXNWN3g1NzJfZVVIVG5fWmpuMDQxNXJjbk13bDlQMWhObkFUQzF5eFRLV3UxbWFPRWRlTnZ6LTgxWjNn?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2027-01-02T07:19:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Belpolitika",
+      "title": "Belenyúl a kormány a magyar iskolák működésébe, a pedagógusok kényszermegoldásról beszélnek",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVFqci1ndWlGQmpUdERQOE5tS0J2ZG03dGpNU2Nxd290anRlSDF4aXBaWmZMY0xrNURWNHhkOGJUUEVoNkh2MElpdzVUaGJIR3BaS2NLNnZfbk9WUDBnampqVWJoSUpRMzlCN1Q1cWNzZ0xhXzQxdjdsczFMT0ZhTElDM0t0ZmRDZGpLR3pEMFVreHRWdWpZbFZsYVdmb0ROREV3clVtdDNpNkVWdHc4RlYxYUI2c2FRaG92OXlaT2RuU1ZLczlBQ2VrMUZOZ1lOd0Jnbjd1VQ?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2027-01-02T07:10:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "Az év, amely sosem ugyanaz: csillagászat a naptár mögött",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb09lR3dSa3p3Tl9NbG5OdUVXbTBBbi1IZEdtbGFJN2lGeG5ORXliWlJITDNTSk1nU09scC03enhNX0pkbUlyUzRQYVRzSVh0YmNIUUpMd3g1OTUtdEtwbG5jWUFLTlFNSmR3NTJvM0JFMWR3MGQ4Q044SlhRV0hFQnNBOHRrSmhhd1ZGWGMtQWxjb21U?oc=5",
+      "source": "Hírstart",
+      "published": "2027-01-02T06:57:18+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Csillagászat",
+      "title": "16 milliárd dollárért épülhet meg Amerika új Űrakadémiája – a részletek egyelőre titkosak",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX01mOXBoSWZXQm1JeTkwS3ZYc0hYLXNPT3Qtc2w4WVdmVnFVRmJDLU9YNlQwZjJfWUZtcUNCbkRKX081bktuc3JVdVhjOGFUY2FhVDhXUXI0N2NqM0Uxd3pwak9WaUNXSU9QZE1iUnNsSUZJYkhSOThHdW1qVTNwRXVzcVVISHV3U1VMMldQeW5tTTJrbFl6MHlyd1NncUdlZ0pVRXBGNWFjajZ3XzBJZA?oc=5",
+      "source": "Spacejunkie.hu",
+      "published": "2027-01-02T06:38:28+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "A repülőrajt elbukott, 2027-re tesztüzemmódba került a magyar gazdaság",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2tkZlJjWmh0cFZORXVfdjZ1eERhR0xIX2Y3WmZwTlgzZjVXM1JfVkRSUFFvaF9PMFprQklpUEd0ekN4NzlFR3lPRVd2QnYzMVZ3b2t0UmcxQTFZY3pUNTJaeUVQV1pXNW5GQVFrNG1BUG10bi1ZdGUzU1BJanhvYXpqeEo2ZmVlRHNEOExB?oc=5",
+      "source": "| hvg.hu",
+      "published": "2027-01-02T06:00:00+00:00",
+      "summary": "",
+      "image": null
+    },
     {
       "category": "Gazdaság",
       "title": "A GDP 7%-ának célkitűzése: Hol van szüksége áttörésre a kulturális iparnak?",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnNHMGtWckktWE5sQnVlOENMdmk0SXZCUkNmenBoeV94S0VJVVhjNmYtVmViZUFaMnBVc1JPRDBkT2VYNDlLNVZCS285bTFQZWRDTzgyRG8zalRIVlhuT0MtS1RYeU5VbTBBOGhGVVFwcHFTN1NSeXRFYlVaNXNZZHRWUEY?oc=5",
       "source": "Vietnam.vn",
       "published": "2027-01-02T02:34:24+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Gazdaság",
+      "title": "Kína GDP-je a becslések szerint eléri a 22,2 billió dollárt 2026-ra.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRUFKS1NmVl80SGlENHVMRVkxTHNxWDV0TGVvV08xdDRTRmVGRjF4b0lYTVFsczdUeGtTZi1iRTZNaVNLLTNNRjlvMHRBVHZDelR2dXlsUk5haW1taXF1SUtrYTB0UWh6Tmo4OVJDVkVqT0FxM3IxbXcwbw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2027-01-02T01:53:44+00:00",
       "summary": "",
       "image": null
     },
@@ -34,6 +151,24 @@
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVWhsYU1ZcE1WNTI1MjYwYlkxbTVVUDlKVXRlWXRRY3pFLXI3RGNjZGRjS2pmcmNRdXpWbXk0aUtsWnZDbkoxQktudU9CY3ZMQWVySTJHajhCNDZwVS1uSG55bWIwNWhibnlYT3Q3MGpLU2gyajhObWtiWXowU0VLWDBDWGUxanUwUTVXMm9IMnlUSEVyXzJzUVZ0NHVQRFdaUThnR2EzenpCYWdQTE5lT1ZzVFJxa2xYQ1RubGlabHFoZy1aVURUMWxvSmRmTFNpRHZOWUM0RUFZQXZCdndkZF8tTkNmY3RzYUtETEduUkZHdm1vMHpseXVJemd4WVJoTno0RWRR?oc=5",
       "source": "Notebookcheck Magyarország",
       "published": "2027-01-02T00:40:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "Eurostar: The high-speed rail link turns 25",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFRGNjlMRFEwOXEtdlpiYjJnNy0wQzBQVkZjdmdGemJpZjZTM1BKT0gzazBYRDJIMm94M2J6dUFyOFVRUnBhd3dFRXBzemJJQVJsbFREQTZVLVpYczB4bi1yNUZKQW1Gc3g5VzRwSER2ZVlVcWNaOWR3bks3aG5NZQ?oc=5",
+      "source": "DW.com",
+      "published": "2027-01-01T22:21:48+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Nemzetközi vasút",
+      "title": "High speed rail corridor construction work to start in 2017",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2FsY1NGMld1YUxSQjVOWjBTcXB4alI2S1lWOUxlaEFrZlNFLWJENVpCbUxESVRzc1lleUdscmg5bFJwbjg5Mm0tMlA1c1dENWktMjlDRlNCdHhFUlFneXVXdHRoYS1Db3NXbW9fZlVKRnIxSEh6bl84X19NRFZXSktfQ3poWUxQNGNzQU5rMURTdkVBbXVrYS1IYXVGdw?oc=5",
+      "source": "Projects Today",
+      "published": "2027-01-01T21:52:44+00:00",
       "summary": "",
       "image": null
     },
@@ -128,6 +263,15 @@
       "image": null
     },
     {
+      "category": "Belpolitika",
+      "title": "Lépett a kormány, jelentős könnyítést kapnak a bajba jutott gazdák",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0otWGlMS3hhWXRaLU5ORGdYM3JKdmhWNjZROGlFRDEtNUhwckZ5cWNzSGFxMFJjYVVpdTd3REFpRjY2dVhpdi1Fdk8yOTdvZTdmME1Nd1JHdldqMW1UeDhnUW1ZdHN6NF9IODJBcGlIX2dTWG55UURiZ1BTMHhtWElBNF9qcUJFVzVTTURnS25EejVFSXQtM01WeGhFSFBQaWI0NHpWbzlXVWhfSEVEOFNxRU92bmVYaEp3?oc=5",
+      "source": "Portfolio.hu",
+      "published": "2027-01-01T15:10:00+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Külpolitika",
       "title": "A Kazán István Kamaraszínház vendégjátéka a Nemzeti Színházban a Nemzetközi Holokauszt Nap alkalmából",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEVXc0c1Nnd1TFB4NFpVcWZRellvTEFuNU5oS2RxZE1yTTQ4MENjWnI0YXU3NTVTVjdtQUJObVR1Y0tiaUtLa25GVW84ckV3UEE3S05samVMam0taThuVU90ZExpbHYtUE9pMUIwb3lpcnpHZ2xnaWNXYXFXV0haMUluZmJfU1NFME5oZTktR1ZtQ3lLNWVMLVhjYXI5Rzl0SDZaOWxfbzRNQ1VPOHNCanBFcjFzVG9LcEw1NTZfSDhEd3dXRUdqa3VVd01BNTMtTGxoYVU2MWF1MUtHdkE?oc=5",
@@ -196,6 +340,15 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3B2LWhBdjJpeVVkSnEwWktXaFNRSnR6MDBsOW95bDVpbVNaUGsxeE9UMFowbUdpOHR1Umoyc012a1RoSEo1ZFlMdUhoZHNiSzVscGpHRU5QU2pMTXdfU1dxYVV0U1VDQnZPVmZIc0FocUhjZjM1X19tMHBHMDVhZHNzU0lLSUxsU3FSa28yWkFFTlhWNm1wZ180NjFlNE5PZldPOXdxNjN4amo1?oc=5",
       "source": "Szombat Online",
       "published": "2027-01-01T13:59:40+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
+      "category": "Magyar közlekedés",
+      "title": "Új korszak kezdődik Budapest és környéke közlekedésében",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdwZkg2NC1hQ0tSTXhrOWdCcFhXQlBzRGJjdVV5bVRUSVhRaXU1aDFUYjNOeXNiMGpyMGxlTVdHYUFrQzFFbW05cEZlWDRSSVhBakVlZ0xqT2M2eXZUbkZ1dGQ4NzQtMFBoUGZZd01obng2bUMteDE3dURnTXFYN1lLc1J0Wi0xZi1la09hX2RBUVhEUHFvZg?oc=5",
+      "source": "autoszektor.hu",
+      "published": "2027-01-01T13:13:44+00:00",
       "summary": "",
       "image": null
     },
@@ -1469,6 +1622,15 @@
       "image": null
     },
     {
+      "category": "Jégkorong",
+      "title": "Calgary Flames - Montreal Canadiens vonatkozó mérkőzések: Élő Jégkorong Frissítések",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmlYVFA1X0k1SW4tOFlaREoyc0pwWHdPamxRaEdRZnNucHB6bUYwOGlUcXBGRjUxaWNJT0Rma25aYTBZRzR5Zl9hTUhlVTd4R0xHWldEUDBaZ2RyMkwySFFKcGE2UUs4RjVFaUpiM0I4a3JxQkNWSS1RZFRlbTBjVE9lZW1MbDBPcnVQVDJaaUxTaTJrWUk2MnZzWFR3RGNmUElWZjNpRXIyVlQ2eklIOExVVQ?oc=5",
+      "source": "Eurosport",
+      "published": "2026-12-30T13:20:23+00:00",
+      "summary": "",
+      "image": null
+    },
+    {
       "category": "Belpolitika",
       "title": "Súlyos energiaellátási zavarokra készül fel a kormány: kijelölték a készenléti benzinkutakat",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVllmZjUzdEt5eU9hTWFseVEzRndKRElFZExTNDVLOFNPdWdpNzZYem11WVIxcDMxcEZMTUYxb0RjdFhEWEtvVmN0UlFlWllQTGtnWjA3aXkwSmVHNFZaWndTV2JHd0dvRWhMN190ODhKTTVxeWdhX294UGVVQ1hmSUZ6SFZ2TjRfbFJ1WHE2cWtHT1BtWVdvTEVMcFNNT2ZWWUZJVlFGTV9oRHpLUHBhNXliUGhJTFNTMU9XbXVSdFNPNlVpTlZvUHVfLWpXcHdiYUgzZ0pnVGc?oc=5",
@@ -2086,168 +2248,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVA2S0ZXeTBsX1hwb2F1WHcxYVRsQmlPNmVpS19ndGFPdV9DZURoS0pBT0lVWldHNjQ3RWc5dURPQm5NYVkzV0NSa3pJM2swbW1Ta1FzRFpRejBscmtidUlyRmFlVF9NRWF3R3JJWHBMQzg0X01KU2o0VUVNbGdkMGt0Vy0yazFELXZuZU9rSG1LcGpzMERzU1hoeHRNb1hRVDlmbDM4SjhOckptZk11QW5CMzVONFBlVDFKYWl3?oc=5",
       "source": "Eurosport",
       "published": "2026-12-30T03:02:58+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Seattle Kraken - San Jose Sharks vonatkozó mérkőzések: Élő Jégkorong Frissítések",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVZpU1Rfd0ZuTG1nekJZa1N5dDRacGllRG5HSGlpN2JwT1c0YlZ3b2gtWi1MU3l5b0gtcDg2OTBpdWNMMlAyY19OdHNGSktCREsyLUl3cDJrcmFBZlBiejVMNEJTamJuSFBUR2h6bDR2a2l0MFB6ZmYzN1VSTFMwS0xkMDJVaTkyNG5GM0YwMVNOMS1sX3FUU08teDhmS2pSSU0yREExQkpuTVl1SG00?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:59:50+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Dallas Stars - Ottawa Senators Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGpaeUZJOHotT0hrVWt5dWNyeGluMjAxUkEydnlHTGthT29sSVZ4Ujd3NFhYMlhWeGo2amxRVjFKN0U4dkFEYlhNZ0tkZ2VReHl5elpIWW1IRzBTY3c3WFNHZy1YVTRObWFlWTRIVGNKTHRrVmFmSGdfUU5rMk9QWF9YREhadldhODRGSTFsTlNCRXJaU05maTV3ek5VOVJPVE9kRmdsYjJ6Zw?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:33:22+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Anaheim Ducks - St. Louis Blues vonatkozó mérkőzések: Élő Jégkorong Frissítések",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjl6aTY3cGdBRnFwTXo4dEhhWTh4bEM3c1JGcEYtakVENF9iMFZsZkU0QjlPYWNtWElXQWlZNHZoNlBOeC1GZmEta0FsbG5UTkIzaDhQYkM5ck5CcEpGeExVdzYwVXJ5MEtiZkh2a2F5Wnd0RU0wYUtvX0llS01KRE5Ydm92b3ZoanY4cTczaWgtTDFZejgxbkFycVhyUTBqVkdpcS1xWHBsYnha?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:33:04+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "New York Islanders - Seattle Kraken Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPellBd2N2M3NRWUp0aHQ1WWt3QkhrV2NZUWQ5cmJqY24yckFOMTBpckNWWnpNcXo1LU9YX3ZpTU9jRUFOR0J4LTJOcWh1U3NGV1gtd2pxSloyRklQSVVXa1Q1WVJOMWFzQTJ4dDhoazBBOFc5U2ZCcUhPYlgzWjc4VFRfV0RXcWhoQmx4S1VJNkdHbENvell6djM4VFVLZzdYNnRScWJzUG0?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:30:34+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Seattle Kraken - Philadelphia Flyers Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWdWbjRTWldqS3NiX2Jmd3NEanJpbnZ3SE1OZFRrV2N3UTZzSDJta1lGTm1zMGVxV3ZaR2I5T2p6bEtNLWFYYUVXM0w1WHd4T0hmZ3V0TzlDc3J5TTZfSEstMVBmZElYSWlFalJNZ1NjRFFGdWgtY3BLekpCS25wREZyWXM2amFjQkhuaUtQSWVjUTJiN2xkNS1PWWpJQm9qQzZNZHlYM1RiZw?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:17:40+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "New Jersey Devils - Seattle Kraken vonatkozó mérkőzések: Élő Jégkorong Frissítések",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1F4NXFZQnc1MmdhYURMQWJYVFpYbjREY3E3QjVhWWtqaGlMN1E0dDI4cHNLclFGbjdhY0ZyTUJIVWFCWGllVUJDdzFUejN4VE1EdmV0OGlway1iZ2RBQlhncGZTZUlGYVdUZE5LY3ZDVjdUREpjVVMtczFody1XMFE0cXRLYmFoVVVSMXE1MnU4MlZPd0prMzNUbmdud2JXOU1tTzVQQi1xb1BleUxra1R3?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:03:38+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Anaheim Ducks - Minnesota Wild Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1M5cHZtd1drOWxBSjRPbW40bGRuZWdGa3c3eHhRaDJiam1rOGViZ1poOGVWTXpGZElBNWMzV1kzeVMtV25sR1FhNUtmeVp2WDlRNFZPOHZ5SkkzWW9CZHFlNDl4SlVWYUZXaHU3S2l6VmY0MGdxb3N1bllwekM0ZWlZd3pGaUJ6bGJqbEFnM3VvVDQ5YjU4MnlmQ0FMQnRkdk1lSmtCNWtudw?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T02:00:53+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Boston Bruins - Buffalo Sabres vonatkozó mérkőzések: Élő Jégkorong Frissítések",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmxrLXlPSUpiODFaYUFXc3BJY2FHUXRxblZzbTJRNG9Zd2toaVFPWEQxOWZYNWU2R1VZLU1Ka2p3dkVlY1lnUllhbG1kRVd3YXA2T0R4Q1l5bzhYSmhYZGpQYjBNOG9mWDdSUTZyX2dYaEVKdHNtRzVsMnVvYmRESWgxaXB6NVNVTVBzTGVraHVPSnB4SlVndGFxRUtvUTBiTjFVTElQWGlMd25M?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T01:31:28+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Nashville Predators - Florida Panthers Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2lWck1WUENyM3pkbjhmcndrbFZmWUxCekctLU9KUUlnOTZiand1UGdoVUJrZTdOc3lrWGVZNkNRZDZHd25jZzNqVjU1WXVEcnlNUUVXeElZYVQ4clRGQS1UQUJXODN5aHEzYmpWRlB3aWZGVnRSVlpueUowUFRwdVFMampCdXA2NFpIY2w3cEhyVUYzVDY4a1VEWW1NTVNITi02VXE4azBrX0Vi?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T01:05:10+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Carolina Hurricanes - Vegas Golden Knights Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWlk5VlVGWGVzZFVkcG52b3piREswMS1RdGJ4Wm9pa3NkNEhraEZLdlJyYzBKb2luN1h5SXp0Q2RYMHJ0X2V0WjNzV3c1aGpfLXRhZkZCc3pXbUhFNDBXVlp2Vy1lLUlUbk5Ca19FRm1ZOWJSOXlNclFtQ3BWdXN2bm5leW43aHdNcHE4ZXVKNFVudDhyeDVrWU1PMGV4NGlRb1NWU2pua0MzWmZjR08zS1FfY2pheENQMUE?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T01:03:24+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "San Jose Sharks - Philadelphia Flyers vonatkozó mérkőzések: Élő Jégkorong Frissítések",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXI1MXNmTHV6MU40aVZpQ1VtTU0tVy0wX2JHZzgtUDlUNEEtVGZVUk5sT21fSWwzWmhKaTFkTGJhREV1YU9LNEZnTDZaWW1JVVllbGN5T3R0ajB4dlhNRVgyaWZycmhTYjJ3VGZMTkFJNVl2YTBDQ2JacE5MTWpqUlVLOXlTSllxWUJGdENOaHZZazhHYXRkWWptc09aT3NGLWJWZGhmTE1FVDBSVV9la2lxTXdjdw?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:31:04+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Calgary Flames - Columbus Blue Jackets Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHFiQmdFdTF6TENnMzZRNWNHeGFNTXl2VXNIdEE5aWhqWmg3dmhSSldJSFN0alZIeWJNOC1pMDZBUm1UVVF6SERRcGVDUVFUQURORVk3bk9pdjk4OHBGQm95dVRXbHl5SGpoVVp5WXdiYXViYlZKVEhkck80eDM2RU1mb0I4a3g0VTNGSjhnTzhwUzkzODNPNzZ1dnNRWXBLeVJYbk1JRU5QYktD?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:24:49+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Washington Capitals - Colorado Avalanche Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUNsSmJxeU5UWGNwSWJiWUF6bzMxcTIxcWZlWkZjY0dscklFaXhMWTd0TEZ0TWgxdDdVNHQ3Rm1vRGNGYnNUQ3ZCaDZEUnlsVE91bkl0NkNmZFp0aUI1cTRDZlg2WlRNREcxczFsdlE3T21IclFjQlBHdFZUSWpOZmk4RGpYWkI5WkhSdjdBVVJ2ODhrWU91Zm9ENXRBNm5LOUxWcURCaC0yRUNpaG5n?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:24:44+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Utah Mammoth - Washington Capitals Összefoglaló: Jégkorong gólok & Összefoglalók",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUtKejFTZ2duczJPcHlxb2NqS001U1hKLU94Y0I0dmxWZUMxVGtfYmQ1eUZwaDhpRjVfTDVGZVFQVEZJa0lkTVFyakRXbll1bG1qUGVTY1Z4aHdOVlB2dmtBSF9jcXEydjhyY3YtVXBBbGdZS1B0YUxva2tUVFdhRXRJMHhPQTU0V0tEaHBEQ1l2T3U1a09SYUc2a29yMW1ybFhnZVpyRQ?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:24:39+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Gazdaság",
-      "title": "Vajon Vietnam megelőzi Thaiföldet, és Délkelet-Ázsia második legnagyobb gazdasága lesz?",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzR4RmlZZXVfTUhOTGZnUi1qWDFzb1hEZXdLUVUzUnJxNURhZDZNcVNnYjdvUFJYZTc4ZFR2dzNaTnFQSmVXZzZGOE9ZRUZBNTdIUGRoaEZZYXh0SVR0aDFueFdOdGhYUlhtMTNjQkdVRnZsYVdUSjFkWUlOUWVWQ1lOYTdRbTlCQWMyX0xuNjVZRkJCWXc?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-30T00:19:03+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Philadelphia Flyers - Toronto Maple Leafs Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2R6NzhKTmlMRjBqMkRfSEZIWjZrWWRfdDlhOXp5QzFObTJUQlRXLVFDbUEzS1Vwc1hNQlEyRWVTVGdiMGRkZkIxZy1kSjlvZTZDMkNXeGpoWmRvQ0JMQTRxbDNMeko1Z2tkS1pXa3lRdkg0bUc1bERjejMtbEl6ZW5fX3NXUFgxMUowV09iMkk3ZXFQdHI1THMwak96d1RUVWF2Ymttb1FYU1FkSXBURDQ0VUJHRmZS?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:10:53+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Anaheim Ducks - Dallas Stars Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHZmUy1mdW81RlJDOExQNkJwU2ZmcUU1LVRSUHk3WVgyY0YxX2QxbUZoV3ZsbUhLV1pObHI1U2IyYVIwU0RDcXFUMlRuUklCSk5zdlRna2Eybm80SmZCbjRRYnBUUTRsNTIycmFkNC1WSEN4dHdULVdsWnNLZUxzNVV3VVBrOGQ0SUIxMmpXdTQwdEI0WHNxNzFRTVVZSUlmSUtPR243bw?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:10:45+00:00",
-      "summary": "",
-      "image": null
-    },
-    {
-      "category": "Jégkorong",
-      "title": "Minnesota Wild - Detroit Red Wings Statisztika: Jégkorong gólok & Eredmények",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU90bEN5Wm1TeFI2cl9lRTl0bmdoTEhtdFR3UmpRVk1tdFVJXzUxZlFtZU8tNU9aNWFEUHVCMTlIakROd1ZxaHFfSXZZa0NydThaZzZRckVwVmFWU2ZMbnNTR0Y3OUNkbVpiMDlzUWJQLUlMYUxqODJTbE1SVEJjWGtzYXhiU0NkUklKSzdaUDNUUXhncFRveEdZTGZGWWh1bEdMUlRydzZRZnJzazBr?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-30T00:10:40+00:00",
       "summary": "",
       "image": null
     }
